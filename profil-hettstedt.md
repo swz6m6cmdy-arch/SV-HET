@@ -722,6 +722,34 @@ Mehrheit. **Die CDU-Fraktion ist zerstritten (Stand 11.10.2026).** **Sven Schulz
 
 **Sitzungsplan des Landtages (Stand 12.10.2026, belegt).** Plenartermine 2026: **06.10.** (Konstituierung), **Sondersitzung 14.10., 10:00 Uhr** (2. Sitzungsperiode, außerhalb des vom **Ältestenrat** beschlossenen Plans), **18./19.11.** und **15./16./17.12.2026** — **die letzte Plenarsitzung des Jahres**.
 
+❗❗ **BSW-Bundesparteitag Dresden, 28.11.2026 — die Enthaltungslinie ist jetzt bundesparteilich
+gedeckt.** ✅ **Die Mehrheit der rund 600 Delegierten stimmte gegen einen Antrag mehrerer
+Gründungsmitglieder zur schärferen Abgrenzung von der AfD**; der abgelehnte Antrag wollte zusätzlich
+**eine formelle oder faktische Tolerierung, eine Stützung einer AfD-geführten Regierung und auf Dauer
+angelegte Absprachen** ausschließen. ✅ **Erlaubt bleibt dem Landesverband Sachsen-Anhalt: gemeinsame
+Anträge und schriftliche Vereinbarungen.** ❗❗ **Ausgeschlossen bleiben: eine Koalition mit der AfD, die
+Wahl eines AfD-Kandidaten zum Ministerpräsidenten und eine offizielle Tolerierung.** ⚠️ Proteste und
+erste Austritte; **BSW-Vize Christian Leye und Klaus Ernst** kritisierten den Kurs scharf.
+
+✅ **Damit ist die seit dem 16.10.2026 hier geführte Enthaltungslinie durch einen
+Bundesparteitagsbeschluss gedeckt — eine stärkere Bestätigung ist nicht möglich.**
+✅ **Und der Beschluss erklärt präzise, warum beides gleichzeitig gilt, was hier seit dem 02.11.2026 als
+Unterscheidung steht: Gemeinsame Anträge sind erlaubt — daher die gemeinsame Abstimmung zum
+Kita-Antrag am 18.11. —, die Wahl eines AfD-Ministerpräsidenten ist ausgeschlossen. Die Unterscheidung
+zwischen Sachabstimmung und Personenwahl ist damit nicht nur verfahrensrechtlich begründet, sondern
+parteiprogrammatisch belegt.**
+📐 **Eigene Folgerung, keine Prognose: Die Wahrscheinlichkeit, dass Siegmund am 08.12. die drei
+fehlenden Stimmen erhält, ist durch den Beschluss gesunken. Damit steigt die Wahrscheinlichkeit des
+Szenarios „zwei gescheiterte Wahlgänge, danach binnen 14 Tagen die Abstimmung über ein vorzeitiges Ende
+der Wahlperiode" — und das ist das Szenario mit den größten Folgen für den Landeshaushalt 2027.**
+⚠️ **Einschränkung: Die Wahl ist geheim, und ein Parteitagsbeschluss bindet eine Partei, nicht die
+Stimmabgabe einzelner Abgeordneter.** 📐 Bei fünf BSW-Abgeordneten und drei fehlenden Stimmen ist das
+kein theoretischer Punkt — **aber der Beschluss erhöht die politischen Kosten eines Abweichens
+erheblich, und die berichteten Austritte zeigen Druck in Richtung strengerer, nicht weicherer
+Abgrenzung.**
+👉 **Praktische Folge für die Stadt: Die Liquiditätsplanung für das erste Quartal 2027 ist in der
+Variante „kein Landeshaushalt im ersten Halbjahr" aufzustellen. Instrument § 105 Abs. 1 KVG LSA.**
+
 ✅❗ **Amtlich einberufen — belegt am 28.11.2026 durch eine Agenturmeldung vom 27.11.2026.**
 
 | Angabe | Status |
@@ -1140,6 +1168,32 @@ Konfliktfeld mit unmittelbarer Haushaltswirkung für Hettstedt:
   ⚠️ **Landesweite Größenordnung, ältere Angabe des Landkreistages:** **46 Verfahren** von Städten und Gemeinden gegen Kreisumlagen, **Streitwert 114 Mio. €**. 📐 *Eigene Einordnung:* Das erklärt die Verfassungsbeschwerde in Karlsruhe besser als jede Pressemitteilung — **der Streit ist ein Systemkonflikt, nicht der Konflikt eines Kreises mit seinen Städten.**
   ⚠️ **OVG Magdeburg, Dezember 2023:** Nach einer späteren Meldung hat das OVG entschieden, dass der Kreis **über Jahre** zu viel erhoben hat; **Datum und Aktenzeichen unbelegt**, Verhältnis zum hier geführten OVG-Beschluss vom 26.05. **offen**.
   ✅ **Der konkrete Abwägungsmangel, belegt am 25.10.2026** ⚠️ Einzelfundstelle, Regionalpresse, nicht die Urteilsgründe: Das Gericht habe es **als unzureichend angesehen, dass der Kreis zur Ermittlung der Kreisumlage lediglich die vom Statistischen Landesamt dargestellten Steuerkraftmesszahlen und Schlüsselzuweisungen der Gemeinden herangezogen hatte.** → **Vier Prüffragen zur Festsetzung 2027, die nichts kosten:** (1) Wurden **nur** Steuerkraftmesszahlen und Schlüsselzuweisungen herangezogen? (2) Wurde die **tatsächliche** Finanzlage ermittelt — Pflichtaufgaben, Kassenlage, Konsolidierungsauflagen, Liquiditätskredite? (3) Liegt eine **dokumentierte Abwägung** vor oder nur eine Rechnung? (4) Wurde die **Mindestausstattung der einzelnen Gemeinde** geprüft oder nur der Kreisbedarf? **Bleiben sie unbeantwortet, ist das selbst ein Befund** — eine Abwägung muss dokumentiert sein, um überprüfbar zu sein.
+  ✅ **Zahl ergänzt am 29.11.2026: Der Vergleich umfasst eine Verrechnung von rund 8,34 Mio. € für die
+  Jahre 2018 bis 2021** ⚠️ **dieselbe nichtamtliche Fundstelle; Bezugsgröße nicht eindeutig.**
+  ❗ **Zwei Lesarten, von hier aus nicht entscheidbar:** **(A)** 8,34 Mio. € sind der **Verrechnungsbetrag
+  selbst**, also die 15 Prozent — dann lägen die **Streitwerte 2018–2021 bei rund 55,6 Mio. €**;
+  **(B)** 8,34 Mio. € sind die **Streitwertsumme** — dann wäre die **Verrechnung rund 1,25 Mio. €**.
+  📐 *Eigene Plausibilitätsprüfung, sie neigt zu A:* Das Wort in der Quelle ist **„Verrechnung"**, und
+  die Größenordnung passt zu den landesweit berichteten **rund 39 Mio. € Rückzahlungen für 2017 bis
+  2023**; Lesart B würde bedeuten, dass vier Kommunen über vier Jahre nur 8,34 Mio. € streitig gestellt
+  hätten — **auffällig niedrig für zweimal gewonnene Verfahren.** ❗ **Entscheidungsreif ist das nicht.**
+  ❗ **Und in beiden Lesarten gilt: Die 8,34 Mio. € betreffen alle vier beteiligten Kommunen zusammen,
+  nicht Hettstedt allein.** ❌ **Eine Aufteilung unterbleibt — Schlüssel sind die Umlagegrundlagen, nicht
+  Einwohnerzahlen (Regel vom 13.11.2026).**
+  → 👉 **Frage ans Haus, in einer Stunde zu beantworten: Welcher Verrechnungsbetrag entfällt auf
+  Hettstedt, und auf welche Streitwerte bezieht sich der Prozentsatz?**
+
+  ❌ **Verworfener Fehltreffer, zur Warnung festgehalten (29.11.2026):** Eine Recherche lieferte
+  Kreisumlage-Erträge von **201.498,4 Tsd. € (2025)** und **205.528,4 Tsd. € (2026)** aus einem
+  „Haushaltsplan 2025/2026", in der Suchzusammenfassung als **„Haushaltsplan des Landkreises"**
+  bezeichnet. ❌ **Die Zahlen betreffen den Landkreis Groß-Gerau in Hessen, nicht Mansfeld-Südharz.**
+  📐 **Aufgedeckt durch zwei Prüfungen: die Herkunft der Fundstelle und eine Gegenrechnung — über
+  1.500 € je Einwohner wären für eine Kreisumlage unplausibel hoch.** ❗ **Zweiter Fehltreffer dieser Art
+  binnen einer Woche** (nach „Stadthaushalt 2026 am 20.11." vom 22.11.2026). 👉 **Verfahrensregel ab
+  29.11.2026: Bei jeder Zahl zuerst die Herkunft der Fundstelle prüfen, dann die Plausibilität gegen
+  eine bekannte Größe rechnen.** ❗ **Das Kreisumlagevolumen des Landkreises Mansfeld-Südharz fehlt
+  diesem Kontext damit weiterhin.**
+
   ❗❗ **Korrektur am 28.11.2026 — der Vergleich entlastet, er belastet nicht.** ✅ **Belegt durch eine
   präzisere Auswertung derselben Fundstelle: Für die Jahre 2018 bis 2021 werden 15 Prozent der
   damaligen Streitwerte mit der Kreisumlageschuld für das Haushaltsjahr 2027 verrechnet; eine
@@ -1299,7 +1353,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 28.11.2026)
+## Laufende lokale Vorgänge (Stand 29.11.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2460,9 +2514,13 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 28.11.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 29.11.2026)
 
 | Prüfpunkt | Anlass |
+|---|---|
+| ❗❗ **Bezugsgröße der 8,34 Mio. € klären und den Anteil Hettstedts ermitteln** *(neu 29.11.2026)* | ⚠️ Zwei Lesarten: Verrechnungsbetrag (dann Streitwerte rund 55,6 Mio. €) oder Streitwertsumme (dann Verrechnung rund 1,25 Mio. €). 📐 Plausibilität neigt zur ersten. ❗ **Die Summe betrifft alle vier Kommunen zusammen** — ❌ keine Aufteilung nach Einwohnern |
+| ❗ **Kreisumlagevolumen des Landkreises Mansfeld-Südharz beschaffen** *(neu 29.11.2026)* | ❌ **Der Treffer vom 29.11.2026 betraf den Landkreis Groß-Gerau in Hessen.** 📐 Ohne diese Zahl fehlt die Bezugsgröße, um den eigenen Umlageanteil einzuordnen |
+| ❗❗ **Liquiditätsplanung Q1 2027 in der Variante „kein Landeshaushalt im ersten Halbjahr"** *(präzisiert 29.11.2026)* | 📐 Nach dem BSW-Parteitagsbeschluss ist die Selbstauflösung wahrscheinlicher geworden. **Instrument § 105 Abs. 1 KVG LSA** |
 |---|---|
 | ❗❗ **Verrechnungsbetrag aus dem Vergleich ermitteln und prüfen, ob er im Entwurf 2027 steht** *(korrigiert 28.11.2026)* | ✅ **15 Prozent der Streitwerte 2018 bis 2021 werden mit der Kreisumlageschuld 2027 verrechnet — Entlastung, keine Auszahlung.** ❌ Keine Rechnung möglich: die Streitwerte sind nicht belegt und liegen in den eigenen Akten. 📐 **Ohne den Betrag ist bei der Prüfung des Umlagebescheids 2027 nicht erkennbar, ob die Verrechnung korrekt berücksichtigt wurde** |
 | ❗ **Der 30.11.2026 ist ein Montag** *(neu 28.11.2026)* | 📐 **Der Montag ist der einzige verbleibende Arbeitstag vor Ablauf der Städtebauförderungsfrist.** 👉 **Die Gebietsfrage muss vormittags geklärt sein, damit der Antrag am selben Tag hinausgeht** |
