@@ -1353,7 +1353,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 29.11.2026)
+## Laufende lokale Vorgänge (Stand 30.11.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1630,6 +1630,28 @@ Bekanntmachungen der Stadt; für Vorlagen ist stets die Beschlussniederschrift m
 | **15. Stadtrat, 05.05.2026** | ✅ **Jahresabschluss 2025 einstimmig gebilligt**; **getrennt davon** die außerplanmäßige Auszahlung, ebenfalls einstimmig — ✅ **präzisiert den Befund vom 23.11.2026: zwei Beschlüsse, nicht einer**; dazu die **Klageermächtigung Kreisumlage 2026** | ⚠️ |
 | **16. Stadtrat, 23.06.2026** | Beschlüsse amtlich bekanntgemacht | ✅ |
 
+❗❗ **Ergänzt am 30.11.2026 — und es relativiert eine Risikobewertung dieses Kontextes:** ✅ **Der
+Haushaltsplan 2026 und das zugehörige Haushaltskonsolidierungskonzept mit dem Zeitraum bis 2034 standen
+in der 14. Stadtratssitzung am 24.03.2026 zur Verabschiedung.**
+📐 **Eigene Folgerung: Der Haushalt 2026 wurde im laufenden Haushaltsjahr beschlossen, nicht im
+Vorjahr. Von Januar bis März 2026 lief die Stadt damit bereits unter vorläufiger
+Haushaltsführung.**
+→ ❗ **Damit ist die hier am 24.11.2026 notierte Erwartung, der Haushaltsbeschluss 2027 sei „nach dem
+Sitzungsrhythmus im Dezember" zu erwarten, wahrscheinlich falsch. Das Muster ist ein Beschluss im
+ersten Quartal des Haushaltsjahres.**
+→ ❗❗ **Und die Folge für die Risikobewertung: § 104 KVG LSA ab dem 01.01.2027 ist für Hettstedt dann
+keine Ausnahmelage, sondern das gewohnte Verfahren. Das Neue im Jahr 2027 ist nicht die vorläufige
+Haushaltsführung der Stadt, sondern die Unsicherheit beim Land und beim Landkreis — und ihre Dauer.**
+→ 👉 **Zu klären, und es liegt in drei Satzungsbeschlüssen: Wann wurden die Haushaltssatzungen 2024,
+2025 und 2026 jeweils beschlossen und wann genehmigt? Ist die vorläufige Haushaltsführung zu
+Jahresbeginn in Hettstedt der Regelfall?** 📐 **Ist sie es, gehört die Aufmerksamkeit vollständig auf
+Umlage und Landesebene; ist sie es nicht, bleibt § 104 ein eigener Punkt.**
+→ 📐 **Was sich nicht ändert: Die Liquiditätsplanung für das erste Quartal 2027 bleibt richtig — gerade
+wenn die Stadt das Quartal regelmäßig ohne Haushalt beginnt, ist die Liquiditätsfrage das eingeübte
+Problem und nicht das neue.**
+✅ **Nebenbefund: Die Laufzeit des Haushaltskonsolidierungskonzepts bis 2034 ist damit aus der Vorlage
+zur 14. Sitzung bestätigt.**
+
 📐 **Sitzungsrhythmus: 24.03. — 05.05. — 23.06.2026, also etwa alle sechs bis acht Wochen.** 📐 **Seit
 dem 23.06. müssten drei bis vier weitere Sitzungen stattgefunden haben; zu keiner ist etwas
 auffindbar.** 👉 **Frage ins Haus: Wann ist die nächste Stadtratssitzung, und steht die
@@ -1832,6 +1854,7 @@ Rechercheproblem.**
 | **Stadtratsseite mit Unterseite Beschlussvorlagen** `hettstedt.de/buergerservice/stadtpolitik/stadtrat/` | ❗ **Beschlussvorlagen** |
 | **Eigenbetrieb Kindertageseinrichtungen** `eigenbetrieb-kita.de`, Seite **„Nutzungssatzung/Kostenbeitragssatzung"** | ❗❗ **die Kita-Beitragssatzung selbst** |
 | **Satzungssammlung** `hettstedt.de/buergerservice/satzungen/…` | Satzungstexte, belegt an der Verwaltungskostensatzung |
+| ✅ **Geschäftsordnung für den Stadtrat und seine Ausschüsse** *(ergänzt 30.11.2026)* | ❗ **Ladungsfristen, Sondersitzungen, Eilentscheidungen** |
 
 ⚠️ **Einschränkung zum Ratsinformationssystem:** In den Suchtreffern sind **nur Auszüge aus etwa 2002 bis
 2014** indexiert. 📐 **Das heißt nicht, dass neuere Sitzungen fehlen — nur dass die Suchmaschine sie
@@ -1858,6 +1881,18 @@ Wirksamkeit elektronischer Bekanntmachungen ist der maßgebliche Pfad aber kein 
 2026, darunter die **15. Sitzung des Stadtrates am 05.05.2026**. ⚠️ Zum Haushalt 2027 enthält sie nichts.
 ⚠️ **Prüfhinweis:** Ein Verlagsportal für amtliche Mitteilungsblätter führt einen **Hettstedt-Eintrag**;
 ob darüber Bekanntmachungen laufen, ist **nicht belegt**.
+❌ **Verfahrensregel ab 30.11.2026, nach dem dritten Treffer derselben Domain binnen einer Woche:**
+Dieselbe Website lieferte „Stadthaushalt 2026 soll am 20.11. verabschiedet werden" (22.11.),
+„Finanzausschuss beschließt den Stadthaushalt für 2027" (06.11.) und „Stadthaushalt 2027 auf den Weg
+gebracht" (27.11.) — ❌ **alle betreffen eine andere Kommune.** 📐 **Das Muster ist klar: Die Website
+behandelt den Haushalt einer fremden Kommune und erscheint bei jeder Suche nach einem Hettstedter
+Haushaltsbeschluss, weil die Wortwahl identisch ist.** 👉 **Treffer dieser Domain sind für
+Hettstedt-Recherchen zu ignorieren, ohne sie erneut zu prüfen.**
+📐 **Zusammen mit dem Groß-Gerau-Fall vom 29.11.2026: Bei Haushalts- und Umlagezahlen ist die
+Verwechslungsgefahr mit fremden Kommunen hoch, weil die Begriffe überall gleich lauten. Die beiden
+Prüfungen, die beide Fälle aufgedeckt haben, bleiben: Herkunft der Fundstelle und Plausibilität gegen
+eine bekannte Größe.**
+
 ❌ **Verworfener Fehltreffer, zur Warnung festgehalten:** Ein Suchergebnis „Der Stadthaushalt für 2026
 soll am 20.11. im Stadtrat verabschiedet werden" **betrifft nicht Hettstedt** — fremde Website, nennt
 die **ADD** (rheinland-pfälzische Aufsichtsbehörde), rund **410 Tage alt**. 📐 **Datum und Wortwahl
@@ -2400,6 +2435,23 @@ mitgetragen — falls nicht, nachzeichnen, es kostet nichts.
 ebenfalls keine Verpflichtungsermächtigung freigegeben?** ⚠️ Dazu liegt nichts vor; **programmweise
 fragen.**
 
+### Verfahrenshinweis vom 30.11.2026 — Antrag und Entscheidung liegen Monate auseinander
+
+⚠️ **Einzelfundstelle, und eine schwache — eine Seite zum Förderverfahren, nicht von der
+Landesverwaltung und ohne Datum: Die Landesentscheidung über Anträge erfolge in der Regel nach Freigabe
+der Bundesmittel in der Mitte des darauffolgenden Jahres.**
+📐 **Trifft das zu, ist die Frist 30.11. ein Anmelde-, kein Bewilligungstermin.** 📐 **Das stützt die
+Empfehlung „beantragen, ein nicht gestellter Antrag ist in jedem Szenario verloren, ein gestellter
+wartet nur" und entlastet die Sorge wegen der nicht freigegebenen Verpflichtungsermächtigung: Zwischen
+Antragseingang und Landesentscheidung lägen Monate, in denen die Freigabe nachkommen kann.**
+⚠️ **Die Fundstelle ist zu schwach für eine Vorlage; sie taugt als Frage an den Servicebereich.**
+
+⚠️ **Präzisierung zum Quellenstatus, nachgetragen am 30.11.2026:** Die ausführliche Fundstelle zum
+**Appell der Bürgermeister** ist ein **blog-artiges regionales Portal**, nicht die offizielle Stelle des
+Verbandes. ✅ **Der Kern — gemeinsamer Appell und Forderung nach Freigabe noch im laufenden
+Haushaltsjahr — ist zusätzlich über eine Agenturmeldung vom 18.11.2026 gestützt.** 📐 **Die
+Detailformulierungen stammen aber aus der schwächeren Quelle.**
+
 ### Präzisierung am 22.11.2026 — wofür eine Verpflichtungsermächtigung da ist
 
 ✅ **Belegt:** Die Freigabe soll es dem Land erlauben, **bereits im laufenden Haushaltsjahr verbindliche
@@ -2514,9 +2566,13 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 29.11.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 30.11.2026)
 
 | Prüfpunkt | Anlass |
+|---|---|
+| ❗❗ **Beschluss- und Genehmigungsdaten der Haushaltssatzungen 2024, 2025 und 2026 zusammenstellen** *(neu 30.11.2026)* | ✅ **Der Haushalt 2026 stand am 24.03.2026 zur Verabschiedung — also im laufenden Jahr.** 👉 **Ist die vorläufige Haushaltsführung zu Jahresbeginn in Hettstedt der Regelfall?** 📐 **Die Antwort verschiebt die Dringlichkeiten: Ist sie Routine, gehört die Aufmerksamkeit vollständig auf Umlage und Landesebene** |
+| ✅ **Geschäftsordnung des Stadtrates auswerten — drei Fragen** *(neu 30.11.2026)* | **(1) Ladungsfrist für eine Stadtratssitzung, (2) Voraussetzungen einer Sondersitzung, (3) Verfahren für Eilentscheidungen, etwa durch den Hauptausschuss.** ❗ **Kommt der Umlagebescheid 2027 im Februar oder März und läuft eine Monatsfrist, muss dazwischen eine Ratsentscheidung liegen — oder eine vorher erteilte Ermächtigung** |
+| ⚠️ **Servicebereich fragen: Wann fällt die Landesentscheidung über Städtebauförderungsanträge?** *(neu 30.11.2026)* | ⚠️ **Eine schwache Fundstelle nennt „Mitte des darauffolgenden Jahres".** 📐 **Trifft das zu, ist der 30.11. ein Anmelde-, kein Bewilligungstermin — und die fehlende Freigabe der Verpflichtungsermächtigung kann bis dahin nachkommen** |
 |---|---|
 | ❗❗ **Bezugsgröße der 8,34 Mio. € klären und den Anteil Hettstedts ermitteln** *(neu 29.11.2026)* | ⚠️ Zwei Lesarten: Verrechnungsbetrag (dann Streitwerte rund 55,6 Mio. €) oder Streitwertsumme (dann Verrechnung rund 1,25 Mio. €). 📐 Plausibilität neigt zur ersten. ❗ **Die Summe betrifft alle vier Kommunen zusammen** — ❌ keine Aufteilung nach Einwohnern |
 | ❗ **Kreisumlagevolumen des Landkreises Mansfeld-Südharz beschaffen** *(neu 29.11.2026)* | ❌ **Der Treffer vom 29.11.2026 betraf den Landkreis Groß-Gerau in Hessen.** 📐 Ohne diese Zahl fehlt die Bezugsgröße, um den eigenen Umlageanteil einzuordnen |
