@@ -1353,7 +1353,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 30.11.2026)
+## Laufende lokale Vorgänge (Stand 01.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1579,6 +1579,31 @@ Frage für das Rechtsamt.**
 📐 **Eigene Rechnung, keine Prognose:** Vier Fraktionen wollen verlängern — **AfD 39 + CDU 15 + SPD 8 + Linke 8 = 70 von 83**. **Eine Mehrheit für *irgendeine* Verlängerung ist arithmetisch leicht erreichbar; der Streit ist die Dauer, nicht das Ob.** ⚠️ **Trotzdem keine Umstellung der Planungsannahme:** Es gibt keinen Beschluss, die Mehrheitsbildung in diesem Landtag ist unerprobt — und 📐 **ein Gesetzentwurf wird im Regelfall im Ausschuss beraten, die Ausschüsse sind aber nicht eingesetzt.** Werden sie erst am **18./19.11.** eingesetzt, bleibt für einen Beschluss realistisch nur die Sitzung **15.–17.12.** — zwei Wochen vor dem Auslaufen, in derselben Sitzung wie Ministerpräsidentenwahl und Haushaltsgesetz 2027.
 → **Die Risikoart hat sich damit geändert:** nicht mehr vorrangig **ob** die Regelung ausläuft, sondern **wann** die Nachfolge kommt — möglicherweise zu spät für Satzung, Bescheide und Elternkommunikation.
 → **Der für den städtischen Haushalt wichtigste Satz der ganzen Debatte** ist nicht die Dauer der Geschwisterregelung, sondern die Forderung der Linken, **die Landeszahlungen an die Kommunen abzusichern und zu dynamisieren**. **Über die Spitzenverbände unterstützen, unabhängig von der Herkunft des Antrags.**
+
+## REGENT — ein Kreisprojekt in Hettstedt mit Umlagewirkung (neu aufgenommen am 01.12.2026)
+
+⚠️ **Nach der Meldungsseite des Landkreises ist das REGENT-Vorhaben in Hettstedt ein „rund
+24-Millionen-Euro-Projekt".** ⚠️ **Die Meldung ist nicht datiert.**
+
+❗ **Dieser Kontext führt REGENT seit Wochen als Terminposten — „Fertigstellung Mitte 2027,
+Umlagefrage" — ohne jede Zahl.** ✅ **Jetzt gibt es eine Größenordnung, und sie erklärt die
+Einordnung als Umlagefrage.**
+
+📐 **Eigene Ableitung:** **REGENT ist ein Vorhaben des Landkreises in Hettstedt. Ein Kreisprojekt
+dieser Größe belastet den Kreishaushalt, und der wird über die Kreisumlage von den Städten und
+Gemeinden finanziert.** 📐 **Damit ist REGENT kein Standortthema, sondern ein Umlagethema: Hettstedt
+trägt über die Umlage mit, unabhängig davon, dass das Vorhaben in der Stadt liegt.**
+
+👉 **Vier Fragen, die bisher fehlten:** **(1)** Förderquote, **(2)** Eigenanteil des Landkreises,
+**(3)** Kreditanteil und Folgekosten nach Fertigstellung, **(4)** **ab welchem Haushaltsjahr das
+Vorhaben in der Kreisumlage durchschlägt — und ob der Kreisanteil im genehmigten Kreishaushalt 2026
+enthalten ist oder erst in der Planung 2027.**
+
+📐 **Warum jetzt:** **Die Umlagefestsetzung 2027 steht an, der Kreishaushalt 2027 ist unbekannt, und
+die Stadt hat eine Klageermächtigung für 2026, deren Begründung die finanzielle Mindestausstattung
+ist.** 📐 **Ein 24-Mio.-€-Projekt ist in dieser Rechnung keine Nebengröße.** ⚠️ **Aber auch kein
+Argument gegen den Landkreis, solange die Finanzierung nicht bekannt ist — ein hoch geförderter Bau
+belastet die Umlage kaum, ein kreditfinanzierter erheblich.**
 
 ## Sanierungsgebiet Ortskern Hettstedt — abgeschlossen und aufgehoben (neu aufgenommen am 25.11.2026)
 
@@ -1855,6 +1880,7 @@ Rechercheproblem.**
 | **Eigenbetrieb Kindertageseinrichtungen** `eigenbetrieb-kita.de`, Seite **„Nutzungssatzung/Kostenbeitragssatzung"** | ❗❗ **die Kita-Beitragssatzung selbst** |
 | **Satzungssammlung** `hettstedt.de/buergerservice/satzungen/…` | Satzungstexte, belegt an der Verwaltungskostensatzung |
 | ✅ **Geschäftsordnung für den Stadtrat und seine Ausschüsse** *(ergänzt 30.11.2026)* | ❗ **Ladungsfristen, Sondersitzungen, Eilentscheidungen** |
+| ✅ **Meldungen des Landkreises** `mansfeldsuedharz.de/aktuell/meldungen` *(ergänzt 01.12.2026)* | ❗ **Kreisvorgänge; vierte Fundstelle dieser Art, die zu spät gefunden wurde** |
 
 ⚠️ **Einschränkung zum Ratsinformationssystem:** In den Suchtreffern sind **nur Auszüge aus etwa 2002 bis
 2014** indexiert. 📐 **Das heißt nicht, dass neuere Sitzungen fehlen — nur dass die Suchmaschine sie
@@ -2566,9 +2592,13 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 30.11.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 01.12.2026)
 
 | Prüfpunkt | Anlass |
+|---|---|
+| ❗❗ **REGENT: Förderquote, Eigenanteil, Kreditanteil, Folgekosten — und Durchschlag in der Kreisumlage** *(neu 01.12.2026)* | ⚠️ **Rund 24 Mio. €** nach der Kreisseite, undatiert. 📐 **Kreisprojekt in Hettstedt, über die Umlage von allen Kommunen mitgetragen.** ❗ **Vor der Umlagefestsetzung 2027 zu klären** |
+| ❗ **Städtebauförderung: Stand nach Fristablauf feststellen** *(neu 01.12.2026)* | **Antrag gestellt → Eingangsbestätigung zur Akte und Wiedervorlage** (⚠️ Landesentscheidung erst Mitte 2027, bis dahin muss die Verpflichtungsermächtigung freigegeben sein). **Kein Antrag möglich → 2027 als Vorbereitungsjahr für Entwicklungskonzept und Gebietsfestlegung, Zieltermin 30.11.2027** |
+| ⚠️ **Datumsangabe zur Geschwisterregelung nur aus dem Gesetz zitieren** *(neu 01.12.2026)* | ⚠️ Die Landtagsseite schreibt, die Regelung **„endet im Januar 2027"**, an anderer Stelle **„ab 2027 höhere Gebühren"**. 📐 **Maßgeblich ist § 13 Abs. 4 Satz 2 KiFöG mit dem 31.12.2026; die wirtschaftliche Wirkung tritt mit dem Januar-Bescheid ein.** 👉 **In Vorlagen das Gesetz zitieren, nicht die Pressemeldung** |
 |---|---|
 | ❗❗ **Beschluss- und Genehmigungsdaten der Haushaltssatzungen 2024, 2025 und 2026 zusammenstellen** *(neu 30.11.2026)* | ✅ **Der Haushalt 2026 stand am 24.03.2026 zur Verabschiedung — also im laufenden Jahr.** 👉 **Ist die vorläufige Haushaltsführung zu Jahresbeginn in Hettstedt der Regelfall?** 📐 **Die Antwort verschiebt die Dringlichkeiten: Ist sie Routine, gehört die Aufmerksamkeit vollständig auf Umlage und Landesebene** |
 | ✅ **Geschäftsordnung des Stadtrates auswerten — drei Fragen** *(neu 30.11.2026)* | **(1) Ladungsfrist für eine Stadtratssitzung, (2) Voraussetzungen einer Sondersitzung, (3) Verfahren für Eilentscheidungen, etwa durch den Hauptausschuss.** ❗ **Kommt der Umlagebescheid 2027 im Februar oder März und läuft eine Monatsfrist, muss dazwischen eine Ratsentscheidung liegen — oder eine vorher erteilte Ermächtigung** |
@@ -2634,6 +2664,7 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | Stand der offenen **rückzahlbaren Liquiditätshilfen** | Präzedenz Gerbstedt: Bedarfszuweisung zur Ablösung einer früheren Liquiditätshilfe |
 | Welche **TVergG-LSA-Fassung** liegt Vergabevermerken zugrunde? | Widersprüchliche Angaben zum Inkrafttreten der geänderten Fassung (01.11.2025 vs. 01.11.2026); Wertgrenzen sollen entfallen, Vereinfachungen bis Ende 2028 |
 | Szenarien **KiFöG ab 01.01.2027** | Rechtsgrundlage **§ 13 Abs. 4 Satz 2 KiFöG**, befristet bis **31.12.2026**. **Jetzt in zwei Varianten vorbereiten** — mit und ohne Verlängerung; 📐 kommt das Gesetz erst am 17.12., reichen zwei Wochen nur für eine **vorbereitete** Satzungsänderung. Außerdem: **eigene Betroffenenzahl** (Kinder unter der Geschwisterregelung in den städtischen Einrichtungen) und **Beitragsausfall ab Januar** beziffern — nicht mit der Presseangabe „bis zu 60.000 Kinder“ rechnen, die die **seit 2019** Begünstigten bezeichnet |
+| ⚠️ **Petition zur Geschwisterkindregelung im Blick behalten** *(neu 01.12.2026)* | ✅ **Belegt: Eine Petition „Geschwisterkindermäßigung in Sachsen-Anhalt dauerhaft sichern" richtet sich an den Petitionsausschuss und fordert die Sicherung über den 31.12.2026 hinaus; ⚠️ rund 5.078 Unterschriften, Stand unbekannt.** 📐 **Dritter Verfahrensweg neben Gesetzentwurf und Entschließungsantrag — aber ohne Rechtswirkung: Eine Petition verpflichtet zur Befassung, nicht zur Verlängerung. An Variante A ändert sie nichts.** 👉 **Für den Elternhinweis im Januar nützlich: Eltern stoßen darauf** |
 | ❗❗ **Wortlaut und Reichweite der Satzungsänderung vom 24.03.2026 klären** *(neu 24.11.2026)* | ✅ **Belegt (⚠️ nichtamtlich): In der 14. Stadtratssitzung am 24.03.2026 wurde eine Änderung der Kostenbeitragssatzung für die Kinderbetreuung mehrheitlich beschlossen** — **fünf Tage nach der Mitteilung vom 19.03.2026.** ❗ **Damit ist die bis heute geführte Aussage „ein Beschluss ist nicht belegt" überholt.** 👉 **Den Wortlaut über den Eigenbetrieb (`eigenbetrieb-kita.de`, Seite „Nutzungssatzung/Kostenbeitragssatzung") oder die Satzungssammlung beschaffen und die entscheidende Frage prüfen: Nimmt die Satzung auf § 13 Abs. 4 Satz 2 KiFöG Bezug?** ⚠️ **Offen bleibt, ob die Änderung den Einrichtungsteil erfasste oder nur die Tagespflege — der Einrichtungsteil ist der größere Posten.** 📐 **Diese Unterscheidung stand seit dem 09.10.2026 in diesem Kontext und war die ganze Zeit mit einem Blick in eine öffentlich erreichbare Satzung zu klären** |
 | ❗ **Satzungsstand der Kostenbeitragssatzung berichtigen** *(neu 25.11.2026)* | ⚠️ **Widerspruch, von hier aus nicht auflösbar:** Dieser Kontext führt seit dem 09.10.2026 die Satzung vom **19.12.2017** (SRT-1150/2017, in Kraft 01.01.2018) als geltend. ✅ **Eine Fundstelle vom 25.11.2026 belegt dagegen: Satzung von 2019, 2023 geändert, Gebührentabelle in Anlage 1 in Kraft seit 01.06.2023** — dazu die **Änderung vom 24.03.2026.** 📐 **Mindestens drei, eher vier Stände.** ❗ **Der hier als „geltend" geführte Stand ist nicht der geltende; jede Aussage über Beitragshöhen und Satzungsbezüge hing daran** |
 | ❗❗ **Anlage 1 der Kostenbeitragssatzung beim Eigenbetrieb einsehen** *(neu 25.11.2026)* | ✅ **Belegt: Die Anlagen liegen beim Eigenbetrieb Kindertageseinrichtungen, Fichtestraße 28a, zu den Öffnungszeiten zur Einsichtnahme aus — sie sind nicht im Netz.** 📐 **Das erklärt wochenlanges Suchen ins Leere, und eine Geschwisterklausel steht typischerweise genau dort.** 👉 **Die Frage „Bezug auf § 13 Abs. 4 Satz 2 KiFöG?" ist ausschließlich im Haus zu beantworten — an der Anlage, nicht am Satzungstext allein** |
