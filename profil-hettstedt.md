@@ -722,6 +722,22 @@ Mehrheit. **Die CDU-Fraktion ist zerstritten (Stand 11.10.2026).** **Sven Schulz
 
 **Sitzungsplan des Landtages (Stand 12.10.2026, belegt).** Plenartermine 2026: **06.10.** (Konstituierung), **Sondersitzung 14.10., 10:00 Uhr** (2. Sitzungsperiode, außerhalb des vom **Ältestenrat** beschlossenen Plans), **18./19.11.** und **15./16./17.12.2026** — **die letzte Plenarsitzung des Jahres**.
 
+✅ **Amtlich auf der Landtagsseite, belegt am 02.12.2026:** Die Seite ist mit **„Wahl des
+Ministerpräsidenten am 8. Dezember 2026"** überschrieben; **der Landtag tritt am Dienstag,
+8. Dezember 2026, um 9.30 Uhr zusammen, die Wahl des Ministerpräsidenten ist der bislang einzige
+Tagesordnungspunkt.** ✅ **Die AfD-Fraktion schlägt Ulrich Siegmund vor, die Linksfraktion stellt Eva
+von Angern auf.** ⚠️ **„Bislang einziger" lässt eine Ergänzung der Tagesordnung offen** — 📐 für die
+Stadt wäre allein die Verpflichtungsermächtigung interessant, und dafür gibt es keinen Hinweis.
+⚠️ **Spannungsverhältnis, zu benennen:** Eine Fundstelle hält es **für möglich, dass Siegmund Stimmen
+vom BSW bekommt** — obwohl der Bundesparteitag am 28.11.2026 die Wahl eines AfD-Kandidaten
+ausgeschlossen hat. 📐 **Kein Widerspruch in den Fakten, sondern genau die Einschränkung vom
+29.11.2026: Die Wahl ist geheim, und ein Parteitagsbeschluss bindet eine Partei, nicht die Stimmabgabe
+einzelner Abgeordneter. Bei fünf BSW-Abgeordneten und drei fehlenden Stimmen bleibt das die offene
+Flanke.**
+✅ **Erneut gestützt:** **Die CDU verweigert Siegmund die Unterstützung**; ⚠️ **würde er gewählt, müsste
+er voraussichtlich eine Minderheitsregierung führen — was er in der Wahlnacht abgelehnt hatte.**
+📐 Letzteres steht in diesem Kontext seit dem 03.11.2026.
+
 ❗❗ **BSW-Bundesparteitag Dresden, 28.11.2026 — die Enthaltungslinie ist jetzt bundesparteilich
 gedeckt.** ✅ **Die Mehrheit der rund 600 Delegierten stimmte gegen einen Antrag mehrerer
 Gründungsmitglieder zur schärferen Abgrenzung von der AfD**; der abgelehnte Antrag wollte zusätzlich
@@ -1353,7 +1369,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 01.12.2026)
+## Laufende lokale Vorgänge (Stand 02.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1582,8 +1598,49 @@ Frage für das Rechtsamt.**
 
 ## REGENT — ein Kreisprojekt in Hettstedt mit Umlagewirkung (neu aufgenommen am 01.12.2026)
 
-⚠️ **Nach der Meldungsseite des Landkreises ist das REGENT-Vorhaben in Hettstedt ein „rund
-24-Millionen-Euro-Projekt".** ⚠️ **Die Meldung ist nicht datiert.**
+✅❗ **Aufgeklärt am 02.12.2026 — REGENT ist das „Regionale Gesundheits- und Notfallzentrum" im
+Landkreis Mansfeld-Südharz, mit zwei Standorten: Hettstedt und Sangerhausen.**
+❗ **Dieser Kontext hat REGENT wochenlang als namenlosen Terminposten geführt. Das war die größte
+inhaltliche Leerstelle im lokalen Teil — und sie bestand aus einem Kürzel.**
+
+| Angabe | Wert | Status |
+|---|---|---|
+| **Programm** | **Landesvorhaben nach dem Strukturstärkungsgesetz (StStG)** | ✅ |
+| **Projektbeginn** | **01.01.2023** | ✅ |
+| **Projektende** | **28.02.2027** | ✅ ❗ **präziser als das bisher geführte „Mitte 2027"** |
+| **Gesamtvolumen** | **rund 24 Mio. €** für **beide** Standorte | ✅ |
+| **davon Hettstedt** | **rund 9,8 Mio. €** | ✅ |
+| **davon Sangerhausen** | **rund 13,9 Mio. €** | ✅ |
+| **Förderung aus dem StStG** | **rund 22,55 Mio. €** — **9,3 Mio. € Hettstedt, 13,2 Mio. € Sangerhausen** | ✅ |
+| **Bescheide** | **liegen beim Landkreis vor** | ⚠️ Meldung von 2025 |
+| **Kooperationspartner Hettstedt** | **Helios Kliniken Mansfeld-Südharz GmbH** | ✅ |
+| **Stand** | **Erster Spatenstich hat stattgefunden** | ✅ |
+
+❗ **Korrektur der Darstellung vom 01.12.2026: Die rund 24 Mio. € sind das Gesamtprojekt für zwei
+Standorte, nicht das Hettstedter Vorhaben. Auf Hettstedt entfallen rund 9,8 Mio. €.**
+
+📐 **Eigene Differenzrechnung — und sie löst die Sorge vom 01.12.2026 zugunsten des Landkreises auf:**
+**Standort Hettstedt 9,8 Mio. € Volumen bei 9,3 Mio. € Förderung → rund 0,5 Mio. € Differenz, also rund
+95 Prozent Förderquote. Beide Standorte 24 Mio. € bei 22,55 Mio. € → rund 1,45 Mio. € Differenz, rund
+94 Prozent.** ❗ **Ein Vorhaben dieser Förderquote belastet die Kreisumlage kaum.**
+✅ **Der Vorbehalt vom 01.12.2026 war genau dafür da — „ein hoch geförderter Bau belastet die Umlage
+kaum, ein kreditfinanzierter erheblich" — und es ist der erste Fall.**
+⚠️ **Zwei Einschränkungen:** **(1)** Der **Eigenmittelanteil des Landkreises ist in den Quellen nicht
+beziffert**; die 0,5 bzw. 1,45 Mio. € sind **meine Differenzrechnung**, und es kann weitere
+Finanzierungsbausteine geben, etwa Eigenmittel des Kooperationspartners. **(2)** ❗ **Die Folgekosten
+sind damit nicht beantwortet: Ein Gesundheits- und Notfallzentrum hat Betriebskosten, und die sind
+nicht gefördert.**
+→ 👉 **Die Umlagefrage lautet daher neu und präziser: Welche Betriebs- und Folgekosten entstehen dem
+Landkreis ab der Fertigstellung am 28.02.2027, und sind sie in der Kreisumlage 2027 eingerechnet?**
+📐 **Nicht der Bau belastet, sondern der Betrieb ab 2027.**
+❌ **Fehltreffer, zur Warnung festgehalten:** Angaben von **450.000 € Eigenmitteln** und **311.000 € aus
+dem Kreishaushalt** betreffen **das Projekt „drobs", nicht REGENT** — ✅ die Suchzusammenfassung hat das
+selbst klargestellt. 📐 **Übernommen hätte man eine falsche Eigenmittelzahl in der Akte.**
+✅ **Zwei weitere Fundstellen:** die **Fortschreibung des Masterplans Strukturwandel mit der
+1. Evaluierung 2023/24** beim Landkreis — ❗ **der „Masterplan" steht in diesem Kontext seit Wochen als
+offener Punkt** — und eine **Pressemitteilung vom 15.06.2023** zur Entscheidung über die
+Strukturwandelprojekte; ⚠️ sie nennt einen Namen **Schröder**, 📐 vermutlich den damaligen Landrat,
+**nicht belegt.**
 
 ❗ **Dieser Kontext führt REGENT seit Wochen als Terminposten — „Fertigstellung Mitte 2027,
 Umlagefrage" — ohne jede Zahl.** ✅ **Jetzt gibt es eine Größenordnung, und sie erklärt die
@@ -2592,9 +2649,13 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 01.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 02.12.2026)
 
 | Prüfpunkt | Anlass |
+|---|---|
+| ❗❗ **REGENT: Betriebs- und Folgekosten ab dem 28.02.2027 — in der Kreisumlage 2027 eingerechnet?** *(präzisiert 02.12.2026)* | ✅ **Der Bau ist mit rund 94 Prozent gefördert und belastet die Umlage kaum.** ❗ **Der Betrieb ist nicht gefördert — das ist die Umlagefrage.** 📐 Ersetzt die vier Fragen vom 01.12.2026 |
+| ⚠️ **Eigenmittelanteil des Landkreises an REGENT amtlich bestätigen** *(neu 02.12.2026)* | 📐 **Differenzrechnung: rund 0,5 Mio. € für Hettstedt, rund 1,45 Mio. € für beide Standorte** — ⚠️ **keine Angabe des Landkreises; weitere Finanzierungsbausteine möglich** |
+| ✅ **Masterplan Strukturwandel mit der 1. Evaluierung 2023/24 auswerten** *(Fundstelle ergänzt 02.12.2026)* | Der Posten „Masterplan" steht seit Wochen offen; **die Fundstelle liegt beim Landkreis** |
 |---|---|
 | ❗❗ **REGENT: Förderquote, Eigenanteil, Kreditanteil, Folgekosten — und Durchschlag in der Kreisumlage** *(neu 01.12.2026)* | ⚠️ **Rund 24 Mio. €** nach der Kreisseite, undatiert. 📐 **Kreisprojekt in Hettstedt, über die Umlage von allen Kommunen mitgetragen.** ❗ **Vor der Umlagefestsetzung 2027 zu klären** |
 | ❗ **Städtebauförderung: Stand nach Fristablauf feststellen** *(neu 01.12.2026)* | **Antrag gestellt → Eingangsbestätigung zur Akte und Wiedervorlage** (⚠️ Landesentscheidung erst Mitte 2027, bis dahin muss die Verpflichtungsermächtigung freigegeben sein). **Kein Antrag möglich → 2027 als Vorbereitungsjahr für Entwicklungskonzept und Gebietsfestlegung, Zieltermin 30.11.2027** |
