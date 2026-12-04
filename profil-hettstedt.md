@@ -722,6 +722,47 @@ Mehrheit. **Die CDU-Fraktion ist zerstritten (Stand 11.10.2026).** **Sven Schulz
 
 **Sitzungsplan des Landtages (Stand 12.10.2026, belegt).** Plenartermine 2026: **06.10.** (Konstituierung), **Sondersitzung 14.10., 10:00 Uhr** (2. Sitzungsperiode, außerhalb des vom **Ältestenrat** beschlossenen Plans), **18./19.11.** und **15./16./17.12.2026** — **die letzte Plenarsitzung des Jahres**.
 
+❗❗❗ **Arithmetik-Korrektur am 04.12.2026 — die Enthaltung des BSW wirkt im dritten Wahlgang FÜR
+Siegmund, nicht gegen ihn.**
+
+**Dieser Kontext hat seit dem 02.11.2026 durchgehend gerechnet: 42 Stimmen von 83 nötig, die AfD hat 39,
+es fehlen drei. Diese Rechnung ist richtig — aber nur für die ersten beiden Wahlgänge.**
+❗ **Im dritten Wahlgang genügt die einfache Mehrheit. Dort senken Enthaltungen nicht die erforderliche
+Zahl, sondern die Zahl der abgegebenen Stimmen; es gewinnt, wer mehr Stimmen hat als der
+Gegenkandidat.** 📐 **Damit wirkt jede Enthaltung zugunsten der größten Fraktion — und das ist die AfD
+mit 39 von 83 Sitzen.**
+✅ **Belegt (überregionale Tageszeitung): „Enthält sich das BSW, würde Siegmund bereits eine weitere
+Enthaltung aus dem Lager der restlichen vier Parteien genügen."**
+❗ **Die Folgerung vom 29.11.2026 — „die Wahrscheinlichkeit, dass Siegmund die drei fehlenden Stimmen
+erhält, ist gesunken" — ist damit falsch.** 📐 **Richtig: Der Bundesparteitagsbeschluss schließt eine
+Ja-Stimme aus, nicht die Wahl im dritten Wahlgang. Die Enthaltung ist kein Hindernis, sondern der Weg.**
+📐 **Rückblickend erklärt das den Bundesparteitag: Der abgelehnte Antrag wollte zusätzlich eine
+„faktische Tolerierung" und eine „Stützung einer AfD-geführten Regierung" ausschließen — genau das ist
+eine Enthaltung im dritten Wahlgang. Die Delegierten haben es abgelehnt und damit den Weg
+offengehalten.**
+
+✅ **Weitere Befunde vom 04.12.2026:**
+- **Die stellvertretende Fraktionsvorsitzende Claudia Wittig: „Wir möchten Ulrich Siegmund nicht
+  wählen."** ⚠️ Das BSW lehne auch eine **Nein-Stimme gegen Sven Schulze** ab — ⚠️ **worauf sich das
+  bezieht, ist unklar; Kandidaten sind Siegmund und von Angern.**
+- ❗ **Der BSW-Landesparteitag in Magdeburg hat die Enthaltung im dritten Wahlgang bekräftigt** —
+  ⚠️ neuer Vorgang nach dem Bundesparteitag vom 28.11.2026; ⚠️ **innerhalb der Partei umstritten,
+  einzelne Delegierte sprachen sich dafür aus, Siegmund direkt zu wählen.**
+⚠️ **Terminwiderspruch:** Eine Fundstelle nennt den **15. Dezember**, die übrigen den **8. Dezember**;
+✅ **maßgeblich ist die amtliche Landtagsseite mit dem 08.12.2026.** 📐 *Naheliegende Auflösung,
+Vermutung:* **Am 08.12. die ersten beiden Wahlgänge, der dritte in der Sitzung 15.–17.12.** — dafür
+spricht, dass das BSW ausdrücklich vom „dritten Wahlgang" spricht.
+
+❌ **Eine Auszählung für den dritten Wahlgang unterbleibt bewusst: In diesem Kontext sind acht von 83
+Sitzen nicht zugeordnet.** 👉 **Die amtliche Sitzverteilung der 9. Wahlperiode ist damit zum zweiten Mal
+Voraussetzung, nicht Fleißaufgabe.**
+
+👉 **Folge für die Stadt:** 📐 **Das Szenario „Selbstauflösung und Neuwahl mit vorläufiger
+Haushaltsführung über Monate" wird weniger wahrscheinlich als am 29.11.2026 angenommen.** 📐 **Am
+Haushaltsentwurf 2027, der erst im Januar erwartet wird, ändert der Wahlausgang nichts.**
+👉 **Liquiditätsplanung Q1 2027 weiter in der ungünstigeren Variante aufstellen, aber ohne sie als
+wahrscheinlich zu bezeichnen.**
+
 ✅ **Amtlich auf der Landtagsseite, belegt am 02.12.2026:** Die Seite ist mit **„Wahl des
 Ministerpräsidenten am 8. Dezember 2026"** überschrieben; **der Landtag tritt am Dienstag,
 8. Dezember 2026, um 9.30 Uhr zusammen, die Wahl des Ministerpräsidenten ist der bislang einzige
@@ -1404,7 +1445,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 03.12.2026)
+## Laufende lokale Vorgänge (Stand 04.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2684,9 +2725,12 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 03.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 04.12.2026)
 
 | Prüfpunkt | Anlass |
+|---|---|
+| ⚠️ **Verhalten der CDU-Fraktion im dritten Wahlgang** *(verschärft 04.12.2026)* | 📐 **Nach der Arithmetik-Korrektur ist nicht das Saalverlassen in den ersten beiden Wahlgängen entscheidend, sondern das Verhalten im dritten — dort wirkt jede Enthaltung und jede Abwesenheit zugunsten der größten Fraktion.** **Der CDU-Landesparteitag ist am 05.12.2026** |
+| ⚠️ **Dritter Fall nicht übertragbarer Kita-Regelungen** *(festgehalten 04.12.2026)* | ❌ Verworfen: Geschwisterermäßigungen aus **Schleswig-Holstein** und **Nordrhein-Westfalen** sowie ein kommerzieller **Gebührenrechner**. 📐 **Die Begriffe sind bundesweit identisch, die Regelungen nicht — bei Kita-Fragen ist die Herkunft jeder Fundstelle zu prüfen** |
 |---|---|
 | ❗❗ **Rückzahlungsbetrag für 2017 samt Fälligkeit und Raten ermitteln** *(neu 03.12.2026)* | ✅ **Separate Vergleichsregelung: Die drei Städte zahlen 85 Prozent der zuletzt festgesetzten Kreisumlage an den Landkreis zurück.** ❗ **Damit kehrt der am 28.11.2026 gestrichene Liquiditätsposten für Q1 2027 zurück** — ⚠️ Fälligkeit unbekannt; 📐 rechtlich verpflichtende Auszahlung, in der vorläufigen Haushaltsführung nicht gesperrt |
 | ❗ **Ausschusssitzung oder Anhörung des Sozialausschusses im Dezember** *(verschärft 03.12.2026)* | ❗ **Nicht auffindbar — und mit 12 Tagen bis zur letzten regulären Plenarsitzung wird das Fenster eng.** 📐 **Variante A bleibt der wahrscheinlichste Fall** |
@@ -2763,6 +2807,7 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | Stand der offenen **rückzahlbaren Liquiditätshilfen** | Präzedenz Gerbstedt: Bedarfszuweisung zur Ablösung einer früheren Liquiditätshilfe |
 | Welche **TVergG-LSA-Fassung** liegt Vergabevermerken zugrunde? | Widersprüchliche Angaben zum Inkrafttreten der geänderten Fassung (01.11.2025 vs. 01.11.2026); Wertgrenzen sollen entfallen, Vereinfachungen bis Ende 2028 |
 | Szenarien **KiFöG ab 01.01.2027** | Rechtsgrundlage **§ 13 Abs. 4 Satz 2 KiFöG**, befristet bis **31.12.2026**. **Jetzt in zwei Varianten vorbereiten** — mit und ohne Verlängerung; 📐 kommt das Gesetz erst am 17.12., reichen zwei Wochen nur für eine **vorbereitete** Satzungsänderung. Außerdem: **eigene Betroffenenzahl** (Kinder unter der Geschwisterregelung in den städtischen Einrichtungen) und **Beitragsausfall ab Januar** beziffern — nicht mit der Presseangabe „bis zu 60.000 Kinder“ rechnen, die die **seit 2019** Begünstigten bezeichnet |
+| ❗❗ **Rechtsamt: Wäre eine freiwillige städtische Kita-Ermäßigung aufsichtlich zulässig?** *(neu 04.12.2026)* | ⚠️ **Aus einem Archivtreffer von etwa 2015:** Die Stadt übernahm damals **55 Prozent der Kosten**; die CDU/SPD-Fraktion beantragte **58 Prozent** und zog den Antrag zurück; die Linke wollte die Elternbelastung weiter senken und wurde abgewiesen. ❗❗ **Begründung: Das Jugendamt des Landkreises verwies auf die angespannte Haushaltslage der Stadt und darauf, dass es nicht zulässig sei, auf die kalkulierten Einnahmen zu verzichten.** 📐 **Dieselbe Argumentation träfe jede Überlegung, die Eltern ab Januar 2027 aus städtischen Mitteln zu entlasten — bei einem Haushaltskonsolidierungskonzept bis 2034 ist die Antwort nicht offensichtlich.** ❗ **Dieser Kontext hat die Lage ab 01.01.2027 bisher nur als Satzungsfrage behandelt (Lage A oder B); die Frage, ob die Stadt überhaupt entlasten dürfte, fehlte.** 👉 **Jetzt geklärt ist die Antwort vorbereitet; im Januar unter Elternfragen nicht.** ⚠️ **Die 55 Prozent sind ein Ausgangspunkt, kein Stand** — sie sind durch die Satzungsstände 2019, 2023 und 24.03.2026 überholt; **der aktuelle Kostendeckungsgrad gehört in dieselbe Abfrage beim Eigenbetrieb wie die Anlage 1** |
 | ✅ **Auslaufdatum aus zweiter Quelle bestätigt** *(03.12.2026)* | ✅ **Die erweiterte Geschwisterkindermäßigung nach § 13 Abs. 4 Satz 2 KiFöG LSA läuft zum 31.12.2026 aus** — die Petitionsseite nennt Norm und Datum ausdrücklich. ✅ **Die „Januar 2027"-Formulierung der Landtagsseite war ungenau; die Lesart dieses Kontextes war richtig.** ⚠️ Ältere Quellen datieren die Geltungsdauer widersprüchlich (2025 bzw. 2025/2026) — **das betrifft frühere Verlängerungsrunden.** 👉 **In Vorlagen nur die Norm zitieren** |
 | ✅ **Ministeriumsbroschüre „Das neue Kinderförderungsgesetz" für den Elternhinweis heranziehen** *(neu 03.12.2026)* | ✅ **Fundstelle beim Land.** 👉 **Für einen sachlichen Elternhinweis im Januar brauchbarer als jede Pressemeldung — sie erklärt die Systematik, aus der die Regelung stammt** |
 | ⚠️ **Petition zur Geschwisterkindregelung im Blick behalten** *(neu 01.12.2026)* | ✅ **Belegt: Eine Petition „Geschwisterkindermäßigung in Sachsen-Anhalt dauerhaft sichern" richtet sich an den Petitionsausschuss und fordert die Sicherung über den 31.12.2026 hinaus; ✅ gestartet am 23.10.2026, 5.078 Unterschriften zum Abrufzeitpunkt.** 📐 **Dritter Verfahrensweg neben Gesetzentwurf und Entschließungsantrag — aber ohne Rechtswirkung: Eine Petition verpflichtet zur Befassung, nicht zur Verlängerung. An Variante A ändert sie nichts.** 👉 **Für den Elternhinweis im Januar nützlich: Eltern stoßen darauf** |
