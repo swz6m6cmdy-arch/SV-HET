@@ -716,6 +716,19 @@ Mehrheit. **Die CDU-Fraktion ist zerstritten (Stand 11.10.2026).** **Sven Schulz
 → **Warum das für die Stadt zählt:** Siegmund fehlen drei Stimmen. Der CDU-Parteitag liegt **vor** der für Dezember angekündigten Ministerpräsidentenwahl — die Frage, ob die drei Stimmen zusammenkommen, kann innerhalb der CDU entschieden werden, bevor abgestimmt wird.
 
 **Beschluss der CDU-Fraktion, den Plenarsaal zu verlassen (Stand 19.10.2026).** Die CDU-Landtagsfraktion hat beschlossen, bei der Ministerpräsidentenwahl den **Plenarsaal zu verlassen**, damit in der geheimen Wahl keine CDU-Stimme für **Ulrich Siegmund** abgegeben werden kann. **14 Ja bei einer Enthaltung** von 15 Abgeordneten; die Enthaltung kam von **Guido Heuer**, der die Folgen für den zweiten und dritten Wahlgang rechtlich prüfen lassen will. ⚠️ Eine Fundstelle datiert den Beschluss auf den **13.10.2026**, die Berichterstattung reicht bis zum 16.10.2026; amtlich ist er nicht belegt. **Fraktionsvorsitzender Schulze hat erklärt, im dritten Wahlgang wäre die CDU im Saal**, weil dort die einfache Mehrheit genügt; ⚠️ eine andere Fundstelle nennt das Vorgehen für den dritten Wahlgang **noch offen**.
+✅ **CDU-Landesparteitag am 05.12.2026 in Zerbst (neu am 05.12.2026).** Neuwahl des Landesvorsitzes nach
+dem Rückzug von **Sven Schulze** vom Parteivorsitz; **Kampfkandidatur: der Bundestagsabgeordnete Sepp
+Müller gegen Artjom Pusch vom Kreisverband Harz.** **25 Tagesordnungspunkte**, darunter die Neuwahl des
+**gesamten Landesvorstands** und zwei Debatten. ❗ **Formproblem:** Die Landesgeschäftsstelle konnte die
+Einladungen **nicht fristgerecht** versenden; die Delegierten sollen **auf die Einladungsfrist verzichten**.
+⚠️ Ein kommentierender Text hält es für möglich, dass ein Streit über die verspäteten Einladungen die
+**Wahl nachträglich angreifbar** macht *(Wertung, keine Tatsache)*. ⚠️ Nach einer **politisch positionierten**
+Fundstelle wolle die **CDU-Fraktion erst unmittelbar vor der Sondersitzung** entscheiden, ob sie den Saal
+verlässt oder abstimmt *(nur als Hinweis geführt, nicht als Beleg)*. ❌ **Das Ergebnis des Parteitags lag
+zum Abrufzeitpunkt am 05.12.2026 nicht vor.** 📐 **Relevanz für die Stadt: nur mittelbar** — wer den
+Landesvorsitz führt, beeinflusst die Linie der Fraktion im dritten Wahlgang; **erheblich ist für Hettstedt
+allein, wann es einen Landeshaushalt 2027 gibt.**
+
 📐 **Eigene Rechnung:** In den **Wahlgängen eins und zwei** ist die Schwelle die **Mehrheit der Mitglieder (42)** und damit **anwesenheitsunabhängig** — ein Auszug **senkt die Schwelle nicht**. ✅ **Präzisiert am 27.10.2026, weil die Formulierung „ändert arithmetisch nichts“ zu grob war:** Bei **geheimer** Wahl braucht der Kandidat keine Fraktionszusage, sondern **drei einzelne Stimmen** — und ⚠️ nach eigener Aussage vom **29.09.2026** führt die AfD „konstruktive Gespräche“ **mit einer anderen Fraktion und mit einzelnen Abgeordneten anderer Fraktionen**, ohne Namen. 📐 *Daraus die vollständige Rechnung:* Der **Vorrat möglicher Ja-Stimmen außerhalb der AfD** beträgt **44** (CDU 15, SPD 8, Grüne 8, Linke 8, BSW 5); nach einem Auszug der CDU sind es **29** — die 15 CDU-Sitze stehen im leeren Saal nicht zur Verfügung. **Der Auszug ändert also nichts an der Hürde, aber viel an den Wegen, sie zu erreichen.** 📐 *Gegenrechnung zur Vorsicht:* Aus den verbleibenden 29 Sitzen müssten **drei** Stimmen zufallen; bei der Präsidentenwahl am 06.10. kamen **mindestens vier** Stimmen von außerhalb der AfD. **Der Vorrat ist kleiner geworden, aber nicht leer.** → **Die Enthaltung einer Fraktionsspitze bindet bei geheimer Wahl keinen einzelnen Abgeordneten** — das ist der Grund für den Auszugsbeschluss und der Grund, warum das Ergebnis im Dezember offen ist. Erst im **dritten Wahlgang** zählt die **Mehrheit der abgegebenen Stimmen**; dort würde ein Auszug die Gegenstimmen verringern und dem Kandidaten **helfen**. **Der Beschluss ist eine Kontrollmaßnahme gegen heimliche Ja-Stimmen, keine arithmetische Sperre.**
 ⚠️ **Offener Widerspruch, für die Zeitachse wichtiger als der Auszug:** Politikwissenschaftler **Marcel Lewandowsky** (ZDF) hält den Plan für unsicher, weil Siegmund **bis zu einem dritten Wahlgang** antreten könne — das steht gegen Siegmunds eigene Ankündigung, **nur im ersten Wahlgang** zu kandidieren. Reaktionen ⚠️: SPD nimmt teil und stimmt mit Nein, die Linke fordert eine klare Ablehnung, die Grünen wollen die CDU im Saal, Weidel erwartet Siegmunds Wahl; **Marco Tullner** will bis Jahresende über seine Zukunft entscheiden, wenn die Konflikte nicht entschärft werden.
 → **Warum das für die Stadt zählt:** 📐 *Eigene Gewichtung, keine Prognose —* Pfad (1) „Wahl gelingt im Dezember“ wird **unwahrscheinlicher**, Pfad (2) „dritter Wahlgang“ **wahrscheinlicher**, Pfad (3) „Neuwahl“ bleibt ernst zu nehmen. Für den Vorbericht heißt das keine neue Zahl, sondern: **Haushaltsvorgriff im ersten Quartal 2027 ist der wahrscheinliche Fall**, die Liquiditätsplanung für Q1 2027 die dringlichste eigene Hausaufgabe.
@@ -752,6 +765,15 @@ offengehalten.**
 ✅ **maßgeblich ist die amtliche Landtagsseite mit dem 08.12.2026.** 📐 *Naheliegende Auflösung,
 Vermutung:* **Am 08.12. die ersten beiden Wahlgänge, der dritte in der Sitzung 15.–17.12.** — dafür
 spricht, dass das BSW ausdrücklich vom „dritten Wahlgang" spricht.
+
+✅ **Präzisierung am 05.12.2026 — die Zahl zur Korrektur vom 04.12.** ⚠️ Nach einer regionalen Fundstelle:
+**„Enthalten sich alle fünf BSW-Abgeordneten, sinkt die erforderliche Mehrheit auf 40 Stimmen"**; Siegmund
+genügte dann **eine zusätzliche Ja-Stimme oder eine weitere Enthaltung** aus den übrigen Fraktionen.
+📐 **Rechnerisch nachvollziehbar: 83 Sitze minus fünf Enthaltungen = 78, Mehrheit davon 40.** ❗ **Das ist
+die Logik der einfachen Mehrheit und gilt ausschließlich für den dritten Wahlgang; auf die ersten beiden
+Wahlgänge mit 42 Stimmen ist sie nicht übertragbar.** ⚠️ Die Fundstelle legt ihre Begründung nicht offen —
+**die Zahl 40 ist deshalb als plausible, nicht als belegte Größe zu führen.** ⚠️ Nach Angaben der ARD
+bemüht sich das BSW weiterhin um einen **überparteilichen Kandidaten** *(nicht im Originaltext geprüft)*.
 
 ❌ **Eine Auszählung für den dritten Wahlgang unterbleibt bewusst: In diesem Kontext sind acht von 83
 Sitzen nicht zugeordnet.** 👉 **Die amtliche Sitzverteilung der 9. Wahlperiode ist damit zum zweiten Mal
@@ -1093,6 +1115,56 @@ Konsolidierungsauflage, die auf Ausgabendisziplin zielt, adressiert damit nicht 
 **✅ Vorläufige Haushaltsführung des Landes 2027 — nicht mehr nur eigene Ableitung (Fundstellen vom 01.10.2026, gefunden am 20.10.2026).** Finanzminister **Michael Richter** (CDU) sieht die scheidende Landesregierung in der Pflicht, den **Haushalt 2027 voranzutreiben**; das Jahr **dürfte mit einer vorläufigen Haushaltsführung beginnen**. Rechnungshofpräsident **Kay Barthel** warnt, die Handlungsspielräume würden **massiv eingeengt**; gefordert werden Ausgabenbegrenzung und Personalabbau. → **Die Liquiditätsplanung für Q1 2027 ist damit keine Vorsichtsmaßnahme mehr, sondern Arbeitsgrundlage — und in der Vorlage an den Stadtrat mit der Aussage des Finanzministers begründbar.**
 
 ## Dauerbeobachtung: Kreisumlage Mansfeld-Südharz
+
+❗❗ **Kreishaushalt 2027 im Verfahren (neu am 05.12.2026) — und eine Richtigstellung der eigenen Recherche.**
+⚠️ Nach der Listung eines Portals, das das **Ratsinformationssystem des Landkreises** spiegelt, ist der
+**Entwurf der Haushaltssatzung 2027 im November 2026 in die erste Lesung im Finanzausschuss des
+Kreistages** gegangen ⚠️ *(Einzelfundstelle; Primärquelle ist das Ratsinformationssystem des Landkreises
+selbst)*. ❌ **Nicht auffindbar: der vorgesehene Umlagesatz 2027, das Ausschussprotokoll und der Termin
+der Beschlussfassung im Kreistag.**
+❗❗ **Dieses Profil hat wochenlang „Kreishaushalt 2027 — unverändert nichts" vermerkt. Das war ein
+Rechercheirrtum, kein Fundstellenmangel:** Die am **24.11.2026** selbst gesetzte Regel, für eine
+Körperschaft zuerst Ratsinformationssystem und Sitzungskalender zu durchsuchen, wurde auf die **Stadt**
+angewandt und auf den **Landkreis** nicht. 👉 **Erweiterung der Regel ab 05.12.2026: Sie gilt für jede
+Körperschaft, über die berichtet wird — Stadt, Landkreis, Eigenbetrieb.**
+📐 **Wert und Grenze des Befundes:** Eine erste Lesung im Fachausschuss ist **kein Beschluss**, der Satz
+kann sich im Verfahren noch ändern. Der Wert liegt im **Zeitgewinn**: 📐 Ging der Entwurf im November in
+die erste Lesung, ist eine Beschlussfassung im Kreistag **noch im Dezember 2026 oder im Januar 2027**
+möglich — **deutlich früher als der in diesem Profil bisher angenommene Zeitraum Februar bis März 2027**
+⚠️ *(nicht belegt, aber planungsleitend)*.
+
+✅ **Rechtsgrundlage der Kreisumlage, erstmals zitierfähig (neu am 05.12.2026): § 19 Finanzausgleichsgesetz
+Sachsen-Anhalt** — so ausdrücklich in den Haushaltsunterlagen des Landkreises benannt. **Bisher war die
+Norm in diesem Profil nicht genannt; sie gehört in jede Vorlage und in jeden Rechtsbehelf.**
+
+✅ **1. Nachtragshaushaltssatzung 2026 des Landkreises (neu am 05.12.2026).** Kreistagsbeschluss
+**29.07.2026**; darin ausdrücklich: **„Die Kreisumlagesätze werden nicht geändert."** → **Damit ist belegt,
+dass der Satz von 40 % für das volle Haushaltsjahr 2026 gegolten hat** und die Nachtragssatzung die
+Umlage nicht angetastet hat. ⚠️ **Kein Widerspruch, aber beim Lesen zu trennen:** Der **Dateistand** des
+Dokuments ist **23.06.2026**, der **Beschluss** vom **29.07.2026** — Entwurfs- gegen Beschlussdatum.
+
+✅ **Zwei Primärdokumente des Landkreises, ab 05.12.2026 verwertbar** — damit ist der seit Wochen offene
+Punkt **„Kreisumlagevolumen des Landkreises"** erstmals mit einem **konkreten Weg** hinterlegt und nicht
+nur mit einer Frage:
+
+| Dokument | Was darin zu suchen ist |
+|---|---|
+| **1. Nachtragshaushaltssatzung 2026 mit Vorbericht** (`mansfeldsuedharz.de`, Dokumentenbereich *Wirtschaft*, Dateiname `_1.NT_2026_Satzung_mit_Vorbericht_23.06.2026_.pdf`) | ❗ **Das Umlagesoll 2026 in Euro** — die Zahl, aus der sich der Anteil der Stadt überhaupt nachrechnen lässt; dazu die Umlagegrundlagen und ihre Herleitung |
+| **Haushaltsplan 2022/2023 des Landkreises** (Dokumentenbereich *Presse*, Stand 02.02.2022) | 📐 **Vergleichsmaßstab für eine Zeitreihe** und die Darstellungsweise, in der der Kreis seine Umlage begründet. ⚠️ **Veraltet; ausschließlich als Muster und Größenordnung** |
+| **Haushaltsseite des Landkreises** (`mansfeldsuedharz.de/de/kreishaushalt.html`) | Einstieg für die **Zeitreihe der Umlagesätze seit 2010** aus den Haushaltssatzungen — der seit dem 21.10.2026 offene Punkt |
+
+❗❗ **Folge für die Klageermächtigung vom 05.05.2026.** Der Stadtrat hat den Bürgermeister ermächtigt, bei
+einem **Umlagesatz über 30 %** oder einem angreifbaren Bescheid Klage zu erheben. 📐 Bei **40 % im Jahr
+2026** ist die Schwelle für 2027 aller Wahrscheinlichkeit nach wieder überschritten; die Ermächtigung ist
+dann **nicht mehr Vorsorge, sondern Auftrag**. 👉 **Offene Frage ans eigene Haus: Gilt der Beschluss
+jahresbezogen (nur 2026) oder fortlaufend? Das steht im Beschlusstext, den die Stadt selbst hat.**
+
+❗❗ **Und die vorgelagerte Frage, die am 05.12.2026 an die erste Stelle rückt:** Zur Rechtskraft des
+Vergleichs mussten **bis Anfang November 2026 auch die Räte der beteiligten Kommunen zustimmen**. **Die
+Frist ist verstrichen; ob der Stadtrat Hettstedt zugestimmt hat, ist nicht belegt.** ❗ **Ohne diese
+Zustimmung wird der Vergleich nicht rechtskräftig — und dann gibt es im Haushaltsjahr 2027 keine
+Verrechnung von rund 8,34 Mio. €.** 👉 **Im eigenen Haus in Minuten zu klären: Datum, Beschlussnummer,
+Abstimmungsergebnis.**
 
 Konfliktfeld mit unmittelbarer Haushaltswirkung für Hettstedt:
 
@@ -1445,7 +1517,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 04.12.2026)
+## Laufende lokale Vorgänge (Stand 05.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2529,6 +2601,27 @@ aus den Ankündigungen für den ersten Tag nicht hervor** — am zweiten Sitzung
 **Dieser Kontext hat die vorläufige Haushaltsführung des Landes seit dem 15.11.2026 als eines von
 mehreren Szenarien geführt. Sie ist es nicht mehr.**
 
+❗❗ **Ergänzung am 05.12.2026 — der Haushaltsentwurf hängt nicht an der Ministerpräsidentenwahl.** ✅ **Nach
+Angaben des Finanzministeriums müsste die geschäftsführende Landesregierung den Entwurf selbst einbringen,
+wenn im Dezember kein Ministerpräsident gewählt wird**; das Finanzministerium **arbeitet bereits an einem
+Entwurf**. 📐 **Folge für die Planung: Die Erwartung „Entwurf im Januar 2027" steht damit auf festerem
+Grund als am 04.12.** — sie ist **nicht** mehr davon abhängig, dass die Wahl am 08.12. gelingt. ❗ **Zugleich
+bestätigt: Das Land bereitet die vorläufige Haushaltsführung ab 01.01.2027 vor; freiwillige Ausgaben und
+neue Förderprogramme würden zunächst eingefroren.** 👉 **Für die Stadt heißt das unverändert: Was 2027 an
+Landesmitteln veranschlagt wird, muss aus einem bereits laufenden Programm kommen oder als unsicher
+gekennzeichnet sein.**
+
+✅ **Die Landkreise fordern „sofortige gesetzliche Planungssicherheit" für den kommunalen Finanzausgleich
+2027 (neu am 05.12.2026)** — inhaltlich auf der Linie der Spitzenverbände seit Oktober, erstmals als
+eigene Forderung der Landkreisebene belegt. ⚠️ **Dazu eine Zahl mit Vorbehalt: Die Kommunen in
+Sachsen-Anhalt sollen 2027 etwa 20 Mio. € mehr Steuereinnahmen haben als in der Mai-Schätzung
+angenommen** *(Einzelfundstelle; Bezugsgröße und Stichtag nicht geprüft)*. ⚠️ **Dem Land fehlt für 2027
+auch ohne neue Wahlversprechen rund 1 Mrd. €** *(Einzelfundstelle, Größenordnung)*. 📐 **Beides in
+denselben Vermerk: Ein kommunales Steuerplus von 20 Mio. € landesweit — 📐 bei 12.626 Einwohnern von
+rund 2,16 Mio. Einwohnern wären das grob 115.000 € Rechenanteil — trägt eine Lücke von 1 Mrd. € im
+Landeshaushalt nicht. ❌ Eine Umrechnung auf die Stadt wird ausdrücklich nicht als Planungsgröße
+verwendet; sie zeigt nur die Größenordnung.**
+
 | Befund | Status |
 |---|---|
 | **Die Landesregierung hat bislang keinen Haushaltsentwurf 2027 vorgelegt** | ✅ |
@@ -2725,7 +2818,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 04.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 05.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
