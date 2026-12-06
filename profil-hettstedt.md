@@ -724,8 +724,46 @@ Einladungen **nicht fristgerecht** versenden; die Delegierten sollen **auf die E
 ⚠️ Ein kommentierender Text hält es für möglich, dass ein Streit über die verspäteten Einladungen die
 **Wahl nachträglich angreifbar** macht *(Wertung, keine Tatsache)*. ⚠️ Nach einer **politisch positionierten**
 Fundstelle wolle die **CDU-Fraktion erst unmittelbar vor der Sondersitzung** entscheiden, ob sie den Saal
-verlässt oder abstimmt *(nur als Hinweis geführt, nicht als Beleg)*. ❌ **Das Ergebnis des Parteitags lag
-zum Abrufzeitpunkt am 05.12.2026 nicht vor.** 📐 **Relevanz für die Stadt: nur mittelbar** — wer den
+verlässt oder abstimmt *(nur als Hinweis geführt, nicht als Beleg)*. ✅ **Ergebnis, belegt am 06.12.2026: Sepp Müller ist neuer Landesvorsitzender** — **110 Stimmen gegen
+97 für Artjom Pusch bei 3 Enthaltungen**, also **110 von 207 gültigen Stimmen**; nach ZDFheute ⚠️
+**53,1 %**. 📐 *Rechnerisch konsistent: 110 + 97 = 207.* **Müller ist 37, Bundestagsabgeordneter und
+stellvertretender Vorsitzender der CDU/CSU-Bundestagsfraktion**; er hat **Pusch als einfaches Mitglied
+für den Landesvorstand vorgeschlagen**. **Schulze hatte den Landesvorsitz seit März 2021** und trat nach
+der Niederlage nicht wieder an. ⚠️ Zum Vergleich der Kräfteverhältnisse: **CDU 17,2 % gegen AfD 43,8 %**
+bei der Landtagswahl.
+
+❗❗ **Der entscheidende Befund vom 06.12.2026 ist aber ein anderer: Der Parteitag hat keinen Beschluss
+zum Umgang der CDU-Fraktion mit der Ministerpräsidentenwahl gefasst** ⚠️ *(Einzelfundstelle,
+überregionale Tageszeitung)* — **und er konnte es nicht, weil Landesvorsitz und Fraktionsvorsitz seit
+dem 05.12.2026 in verschiedenen Händen liegen:**
+
+| Rolle | Person | Belegter Stand |
+|---|---|---|
+| **Landesvorsitz** | **Sepp Müller** | ✅ gewählt 05.12.2026; ✅ **vehementer Gegner jeder Annäherung an die AfD**; ❗ **sitzt im Bundestag, nicht im Landtag** |
+| **Fraktionsvorsitz** | **Sven Schulze** | ✅ gewählt **08.09.2026**, zwei Tage nach der Landtagswahl, **Kampfabstimmung 8 zu 7 gegen Guido Heuer** (Primärquelle: Pressemitteilung der Fraktion; Zahlen nach ZDFheute) |
+| **Ministerpräsident, geschäftsführend** | **Sven Schulze** | ✅ **Doppelrolle Regierungschef und Oppositionsführer, in den eigenen Reihen breit kritisiert** ⚠️; **Schulze tritt nicht für den neuen Landesvorstand an** |
+
+⚠️ **Zwei Angaben derselben überregionalen Fundstelle, ausdrücklich ungeprüft:** **verdeckter Machtkampf
+zwischen Müller und Schulze**; **Müller erwarte, dass Schulze den Fraktionsvorsitz abgibt, wenn er
+Parteichef wird und Siegmund scheitert**; **Siegmund könne „möglicherweise mit geheimen Stimmen aus den
+Reihen der CDU-Fraktion" gewählt werden.**
+
+📐 **Folge für die Einordnung, und sie ist eine Verschärfung:** **Die Unsicherheit über den 08.12. ist
+nach dem Parteitag nicht kleiner geworden, sondern genauer lokalisiert — sie liegt in der Fraktion,
+nicht in der Partei, und bei geheimer Wahl dort nicht in einem Beschluss, sondern bei 15 einzelnen
+Abgeordneten.** ✅ **Das bestätigt die Einordnung dieses Profils vom 27.10.2026: Der Auszugsbeschluss ist
+eine Kontrollmaßnahme gegen heimliche Ja-Stimmen, keine arithmetische Sperre.**
+
+📐 **Eine Verbindung, die ausdrücklich Vermutung bleibt:** **Guido Heuer**, der die Abstimmung um den
+Fraktionsvorsitz 7 zu 8 verlor, ist derselbe Abgeordnete, der sich beim Auszugsbeschluss als **Einziger
+enthielt** und eine **rechtliche Prüfung der Folgen für den zweiten und dritten Wahlgang** verlangte.
+📐 *Das passt zu einer Fraktion, deren Linie für den dritten Wahlgang nicht geklärt ist.* ⚠️ **Kein Beleg
+für ein Abstimmungsverhalten und nicht als solcher zu verwenden.**
+
+✅ **Nebenbefund, der einen Widerspruch weiter schließt:** Die Fundstelle spricht von der Wahl **„am
+Dienstag"**. 📐 **Der 08.12.2026 ist ein Dienstag, der 15.12. nicht** → **der Terminwiderspruch vom
+04.12.2026 ist zugunsten des 8. Dezember weiter erhärtet.** ❗ Davon getrennt offen bleibt, in welcher
+Sitzung ein etwaiger dritter Wahlgang stattfindet. 📐 **Relevanz für die Stadt: nur mittelbar** — wer den
 Landesvorsitz führt, beeinflusst die Linie der Fraktion im dritten Wahlgang; **erheblich ist für Hettstedt
 allein, wann es einen Landeshaushalt 2027 gibt.**
 
@@ -1517,7 +1555,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 05.12.2026)
+## Laufende lokale Vorgänge (Stand 06.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2046,6 +2084,25 @@ Beitragserhebung.
 → **Warum das für die Stadt zählt:** Die Stadt selbst steht unter der Schwelle, **ihre Zweckverbände offenbar unabhängig von ihrer Größe nicht**. 📐 *Eigene Einschätzung, keine Quelle:* Eine Prüfungsmitteilung des Landesrechnungshofes an einen Zweckverband kann über die Verbandsumlage schneller im städtischen Haushalt landen als jede Prüfung der Stadt selbst. **Und die Einordnung aus der Korrektur vom 18.10. gilt doppelt: Einwohnerzahlen entscheiden in Sachsen-Anhalt nicht nur über Geld (Hauptansatzstaffel des FAG), sondern über Zuständigkeiten.**
 
 ## Bekanntmachungswesen
+
+❗❗ **Befund vom 06.12.2026 — die Listung der amtlichen Bekanntmachungen endet im Juni.** Nach mehreren
+übereinstimmenden Treffern führt die Bekanntmachungsseite der Stadt Ratsbeschlüsse **bis zur 16. Sitzung
+am 23.06.2026**; **für Juli bis Dezember 2026 ist keine Sitzung und kein Beschluss bekanntgemacht
+auffindbar.** 📐 **Daraus folgen genau zwei Möglichkeiten, und beide sind erheblich:**
+
+1. ❗ **Die Seite ist nicht aktuell.** 📐 *Dann ist sie als Recherchequelle für laufende Beschlüsse
+   unbrauchbar, und die eigene Aktenlage im Rathaus ist die einzige verlässliche Quelle.* 📐 **Die
+   wahrscheinlichere Variante** — ein Stadtrat mit laufendem Haushaltsjahr, Vergleichsfrist und
+   Klageermächtigung tagt nicht ein halbes Jahr nicht.
+2. ❗❗ **Es hat seit dem 23.06.2026 keine Sitzung gegeben.** 📐 *Dann wäre die Zustimmungsfrist zum
+   Kreisumlage-Vergleich (Anfang November 2026) ohne Ratsbeschluss verstrichen, und die Verrechnung von
+   rund 8,34 Mio. € im Haushaltsjahr 2027 stünde in Frage.*
+
+❗❗ **Tragweite über den Vergleich hinaus:** Die Bekanntmachung ist **Voraussetzung dafür, dass Satzungen
+wirksam werden.** Wird die Seite nicht geführt, betrifft das auch die **Kostenbeitragssatzung
+Kinderbetreuung** und die Satzungsfragen zum **01.01.2027**. 👉 **Drei Fragen ans Hauptamt: Welche
+Sitzungen seit dem 23.06.2026? Werden Beschlüsse derzeit bekanntgemacht, und wo? Hat der Rat dem
+Vergleich zugestimmt — Datum, Beschlussnummer, Abstimmungsergebnis?**
 
 ✅ **Ergänzt am 25.10.2026** ⚠️ Sekundärquelle: Das **Amtsblatt der Stadt heißt „Hettstedter Nachrichten“**; Verwaltungssitz **Markt 1–3**. Dieselbe Quelle bestätigt unabhängig **12.626 Einwohner (31.12.2025)** und **Frank Tallig** als Bürgermeister — damit sind die Korrektur vom 18.10. und der Nachtrag vom 22.10. aus zweiter Quelle gestützt.
 
@@ -2818,7 +2875,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 05.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 06.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
@@ -3080,6 +3137,7 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | Wärmeplanung (intern) | Bauverwaltungsamt der Stadt Hettstedt |
 | Kita-Beiträge (intern) | Eigenbetrieb der Kindertageseinrichtungen · Kämmerei |
 | Kommunalaufsicht | Landesverwaltungsamt Sachsen-Anhalt |
+| **Kreishaushalt, Kreisumlage, Umlagesoll** | **Amt für Finanzen des Landkreises Mansfeld-Südharz** · ✅ **eigene Seite im Behördenverzeichnis, belegt am 06.12.2026 — Adressat der Anfrage zum Entwurf der Haushaltssatzung 2027** |
 | Regionalplanung / Teilplan Erneuerbare Energien | **Regionale Planungsgemeinschaft Halle** · planungsregion-halle.de ⚠️ |
 | Akzeptanz- und Beteiligungsgesetz (0,3 ct/kWh) | **Ministerium für Wissenschaft, Energie, Klimaschutz und Umwelt** · Gesetzestext auf mwu.sachsen-anhalt.de |
 | Denkmalpflegeförderung | Landesverwaltungsamt Sachsen-Anhalt, Referat Denkmal |
