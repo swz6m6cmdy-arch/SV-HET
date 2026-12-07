@@ -156,7 +156,16 @@ Branchen dafür in Frage kommen. Standortvorteile: Nähe zum KME-Werk, Anschluss
 Versorgungskonzept, H2HET untersucht genau eine solche lokale Quelle. Ob der Zusammenhang bereits
 hergestellt wurde, ist aus den Quellen nicht ersichtlich.
 
-**Sachsen-Anhalt REVIER 2038 (IB)** — die Förderschiene für die Gebietskulisse. ⚠️ **Fördersatz seit 21.10.2026 streitig — 90 % belegt für 2020/2021, für 2022–2026 nennt die IB die Übernahme der Hälfte des kommunalen Eigenanteils; die Richtlinie tritt zum 31.12.2026 außer Kraft.** Bisherige Angabe **90 %**,
+**Sachsen-Anhalt REVIER 2038 (IB)** — die Förderschiene für die Gebietskulisse. ⚠️ **Fördersatz seit 21.10.2026 streitig — 90 % belegt für 2020/2021, für 2022–2026 nennt die IB die Übernahme der Hälfte des kommunalen Eigenanteils; die Richtlinie tritt zum 31.12.2026 außer Kraft.** ❗❗ **Neuer Widerspruch am 07.12.2026, sechs Monate
+Differenz:** Die **Förderdatenbank des Bundes** nennt auf der Programmseite „Sachsen-Anhalt Revier 2038"
+eine Geltung **„bis Ende Juni 2027"** ⚠️. 📐 **Zwei mögliche Auflösungen, keine belegt:** (1) **Zwei
+Fristen werden verwechselt** — Außerkrafttreten der Richtlinie gegen letzten Antragstermin; derselbe
+Fehlertyp wie bei der Städtebauförderung, wo Aufnahme- und Antragsfrist zu trennen waren. (2) **Die
+Richtlinie ist verlängert worden**, und der Stand vom 21.10.2026 ist überholt. ❗ **Bis zur Klärung gilt
+in diesem Kontext der ungünstigere Stand, der 31.12.2026** — 📐 **ein Irrtum zugunsten des späteren
+Datums kostet einen Förderjahrgang, der umgekehrte nur Vorarbeit.** 👉 **Schriftliche Auskunft der
+Investitionsbank einholen, in derselben Anfrage wie der seit dem 21.10.2026 offene Fördersatz — ein
+Telefonat, zwei Antworten.** ⚠️ **Aus derselben Quelle neu: Mindestfördersumme 25.000 € je Vorhaben.** Bisherige Angabe **90 %**,
 **Kommunen primär antragsberechtigt** (auch kreisangehörige Städte). **Projektanmeldung bei der IB
 muss der Antragstellung vorausgehen.** ⚠️ Angabe zur hälftigen Übernahme des kommunalen
 Eigenanteils durch das Land bezieht sich auf 2022; aktuellen Stand erfragen. Ob Kommunalarm-Mittel
@@ -760,6 +769,25 @@ enthielt** und eine **rechtliche Prüfung der Folgen für den zweiten und dritte
 📐 *Das passt zu einer Fraktion, deren Linie für den dritten Wahlgang nicht geklärt ist.* ⚠️ **Kein Beleg
 für ein Abstimmungsverhalten und nicht als solcher zu verwenden.**
 
+✅ **Amtliche Angaben zum Ablauf der Sondersitzung (neu am 07.12.2026, Landtagsseite und
+Pressemitteilung vom 27.11.2026).**
+- ✅ **Der Landtag tritt am 08.12.2026 um 9.30 Uhr zusammen, einberufen auf Verlangen mehrerer
+  Abgeordneter.**
+- ✅ **Es liegen zwei Wahlvorschläge vor — von den Fraktionen der AfD und der Linken.** ⚠️ **Dass die
+  Linke Eva von Angern vorschlägt, ist am 07.12.2026 nicht nachbelegt worden: Der Fraktionsvorschlag ist
+  belegt, der Name nicht.** **Die Angabe stammt aus früheren Ausgaben und ist entsprechend zu führen.**
+- ✅ **Der Ältestenrat sollte am 02.12.2026 über Sitzungsablauf, Tagesordnung und Redezeiten
+  entscheiden.**
+- ❗ **Korrektur des eigenen Standes: Eine Fundstelle vom 03.12.2026 nennt vier Tagesordnungspunkte**
+  ⚠️ *(Beratungsseite, nicht unabhängig geprüft)*. **Dieser Kontext hat die Wahl bisher als „bislang
+  einzigen Tagesordnungspunkt" geführt; welche vier es sind, ist nicht erkennbar.**
+- ❗❗ **Geplanter Ablauf: nach der Wahl die Vereidigung des Gewählten, nach einer zweistündigen Pause
+  die Präsentation und Vereidigung der neuen Landesregierung** ⚠️ *(Einzelfundstelle, aber von der
+  Landtagsseite)*. 📐 **Das wirkt gegen die Vermutung vom 04.12.2026, der dritte Wahlgang finde erst in
+  der Sitzung vom 15. bis 17.12. statt: Der Landtag plant Wahl, Vereidigung und Regierungsvorstellung
+  für den 08.12.** ⚠️ **Belegt ist weder das eine noch das andere — die Vermutung wird herabgestuft,
+  nicht ersetzt.**
+
 ✅ **Nebenbefund, der einen Widerspruch weiter schließt:** Die Fundstelle spricht von der Wahl **„am
 Dienstag"**. 📐 **Der 08.12.2026 ist ein Dienstag, der 15.12. nicht** → **der Terminwiderspruch vom
 04.12.2026 ist zugunsten des 8. Dezember weiter erhärtet.** ❗ Davon getrennt offen bleibt, in welcher
@@ -1153,6 +1181,42 @@ Konsolidierungsauflage, die auf Ausgabendisziplin zielt, adressiert damit nicht 
 **✅ Vorläufige Haushaltsführung des Landes 2027 — nicht mehr nur eigene Ableitung (Fundstellen vom 01.10.2026, gefunden am 20.10.2026).** Finanzminister **Michael Richter** (CDU) sieht die scheidende Landesregierung in der Pflicht, den **Haushalt 2027 voranzutreiben**; das Jahr **dürfte mit einer vorläufigen Haushaltsführung beginnen**. Rechnungshofpräsident **Kay Barthel** warnt, die Handlungsspielräume würden **massiv eingeengt**; gefordert werden Ausgabenbegrenzung und Personalabbau. → **Die Liquiditätsplanung für Q1 2027 ist damit keine Vorsichtsmaßnahme mehr, sondern Arbeitsgrundlage — und in der Vorlage an den Stadtrat mit der Aussage des Finanzministers begründbar.**
 
 ## Dauerbeobachtung: Kreisumlage Mansfeld-Südharz
+
+❗❗ **Bedarfszuweisungsantrag des Landkreises über 20,2 Mio. € (neu am 07.12.2026).** ⚠️ Nach der
+**Meldungsseite des Landkreises** *(undatiert, Einzelfundstelle — vor jeder Verwendung an der
+Primärquelle zu prüfen)* hat der Landkreis eine **Bedarfszuweisung über 20,2 Mio. €** beantragt,
+**auf Grundlage des Jahresabschlusses 2023**. 📐 **Erheblich in beide Richtungen, und beide Lesarten
+gehören in denselben Vermerk:**
+- 👉 **Für die Stadt:** Die zwei gewonnenen Verfahren scheiterten daran, dass der Kreis die **finanzielle
+  Mindestausstattung der einzelnen Gemeinde nicht dokumentiert abgewogen** hat. ❗ Zur Abwägung gehört,
+  **ob der Kreis eigene Möglichkeiten ausgeschöpft hat, bevor er die Umlage ausschöpft** — ein
+  Bedarfszuweisungsantrag belegt, dass es einen solchen Weg gibt.
+- ⚠️ **Gegen die Stadt:** Derselbe Antrag belegt, dass der Kreis diesen Weg **geht**.
+👉 **Zwei Fragen in dieselbe Anfrage: Ist der Antrag beschieden, mit welchem Betrag — und ist das
+Ergebnis im Entwurf 2027 veranschlagt?** 📐 **Eine Bedarfszuweisung senkt die Schulden unmittelbar und
+ist damit eine Alternative zur Umlageerhöhung, nicht ihre Ergänzung.**
+
+📐 **Größenordnung des Kreishaushalts (neu am 07.12.2026): ⚠️ rund 280 Mio. €** *(Meldungsseite,
+undatiert — „in diesem Jahr", Bezugsjahr nicht erkennbar)*. ✅ **Damit ist die Verwerfung vom 29.11.2026
+nachträglich auch rechnerisch bestätigt:** Die damals verworfenen Umlage-Erträge von **201,5 und
+205,5 Mio. €** — die sich als Zahlen des **Landkreises Groß-Gerau** erwiesen — wären 📐 **rund 72 Prozent
+des Gesamthaushalts** und damit ausgeschlossen. ❗ **Die Zahl ist kein Umlagevolumen:** Der Satz von 40 %
+bezieht sich auf die **Umlagegrundlagen**, nicht auf das Haushaltsvolumen. **Die belastbare Zahl steht im
+Vorbericht der Nachtragssatzung.**
+
+❗ **Beschlussmuster des Kreises — Dämpfung der Annahme vom 05.12.2026 (neu am 07.12.2026).**
+
+| Haushaltsjahr | Beschluss des Kreistages | Beleglage |
+|---|---|---|
+| **2025** | 📐 **23.04.2025** | ⚠️ **aus dem Dateinamen des Haushaltsplans abgeleitet** (`HHPL2025_KT_23.04.2025`, Planstand 20.03.2025) — **Ableitung, keine Angabe** |
+| **2026** | ✅ **11.02.2026** (Neufassung nach Beanstandung des Beschlusses vom 10.12.2025) | ✅ belegt |
+| **1. Nachtrag 2026** | ✅ **29.07.2026**; ⚠️ **öffentliche Auslegung im September 2026** | ✅ / ⚠️ |
+
+📐 **Daraus ein Muster: Der Kreis beschließt seine Haushaltssatzung im Frühjahr, nicht im Dezember.**
+❗ **Die am 05.12.2026 hier aufgestellte Erwartung, eine Beschlussfassung sei noch im Dezember 2026 oder
+Januar 2027 möglich, ist damit unwahrscheinlicher geworden. Der Zeitraum Februar bis März 2027 bleibt
+der plausibelste.** 👉 **Die Anfrage an den Landkreis wird davon nicht weniger dringlich — nur ihr Zweck
+ändert sich: Vorbereitung, nicht Abwehr eines unmittelbar drohenden Bescheids.**
 
 ❗❗ **Kreishaushalt 2027 im Verfahren (neu am 05.12.2026) — und eine Richtigstellung der eigenen Recherche.**
 ⚠️ Nach der Listung eines Portals, das das **Ratsinformationssystem des Landkreises** spiegelt, ist der
@@ -1555,7 +1619,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 06.12.2026)
+## Laufende lokale Vorgänge (Stand 07.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1825,8 +1889,16 @@ selbst klargestellt. 📐 **Übernommen hätte man eine falsche Eigenmittelzahl 
 ✅ **Zwei weitere Fundstellen:** die **Fortschreibung des Masterplans Strukturwandel mit der
 1. Evaluierung 2023/24** beim Landkreis — ❗ **der „Masterplan" steht in diesem Kontext seit Wochen als
 offener Punkt** — und eine **Pressemitteilung vom 15.06.2023** zur Entscheidung über die
-Strukturwandelprojekte; ⚠️ sie nennt einen Namen **Schröder**, 📐 vermutlich den damaligen Landrat,
-**nicht belegt.**
+Strukturwandelprojekte; ✅ **geklärt am 07.12.2026: Es ist der heutige Landrat.** **André Schröder (CDU)
+ist Landrat des Landkreises Mansfeld-Südharz, im Amt seit 21.07.2021** — belegt über die Kreistagsseite
+des Landkreises. **Der seit Wochen offene Punkt „Name Schröder auf der Pressemitteilung von 2023" ist
+damit geschlossen; es war kein früherer Amtsinhaber.** 👉 **Praktische Folge: Die Sammelanfrage an den
+Landrat lässt sich namentlich erinnern, und derselbe Landrat ist in der Sache REGENT und Masterplan
+Strukturwandel selbst aufgetreten.**
+
+✅ **Zusammensetzung des Kreistages, belegt am 07.12.2026: 48 ehrenamtliche Mitglieder und der Landrat
+sind stimmberechtigt** — 📐 **also 49 Stimmen.** **Damit ist der Vergleichsbeschluss vom 30.09.2026
+erstmals einordenbar**; die Stimmenzahlen dazu sind weiter nicht belegt.
 
 ❗ **Dieser Kontext führt REGENT seit Wochen als Terminposten — „Fertigstellung Mitte 2027,
 Umlagefrage" — ohne jede Zahl.** ✅ **Jetzt gibt es eine Größenordnung, und sie erklärt die
@@ -2875,7 +2947,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 06.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 07.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
@@ -3097,6 +3169,7 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | **31.03. und 30.09.** | **Sachsen-Anhalt REGIO (IB)** | zwei Antragstermine je Jahr, **vorbehaltlich verfügbarer Haushaltsmittel** ⚠️; Planungsmaßnahmen bis **80 %**, max. **100.000 €**; Regionalbudget bis **300.000 €/Jahr** über max. 3 Jahre, setzt Regionalmanagement und/oder IREK voraus. Antrag **schriftlich** an IB, Domplatz 12, 39104 Magdeburg |
 | **30.11.** ✅ **bestätigt am 22.10.2026** | Städtebauförderung (StäBauFRL) | ✅ Mehrere Fundstellen, darunter die **Förderdatenbank des Bundes**, nennen übereinstimmend: Antrag auf **erstmalige Aufnahme bis zum 30. November für das jeweils folgende Programmjahr** beim **Landesverwaltungsamt** (Bewilligungsstelle ⚠️ Referat 306). **Der 30.11.2026 für das Programmjahr 2027 ist damit belegt**; die widersprüchliche Angabe „30.11.2025“ in der Aggregatorlistung war eine **veraltete Jahreszahl**, keine andere Frist. **Zwei Verfahren unterscheiden:** erstmalige Aufnahme bis 30.11. — oder, wenn die Kommune **bereits aufgenommen ist**, **jährliche Beantragung der Fortsetzung**. → **Erste Frage ans Bauamt ist daher nicht die Frist, sondern der Programmstatus der Stadt.** Rechtsgrundlage: Runderlass des MID vom **20.09.2021**, MBl. LSA **Nr. 33/2021**; Zuschuss i. d. R. bis **zwei Drittel**; **Eigenanteil mindestens 10 %** ⚠️. ⚠️ Eine Magdeburger Angabe (31. Januar) ist eine **städtische Binnenfrist**, nicht die Landesfrist. ✅ **Ergänzt am 04.11.2026 aus dem Servicebereich Städtebauförderung des Landesverwaltungsamtes selbst** — damit ist die Frist amtsnah und aus drei unabhängigen Quellen belegt: **Drei Programmbereiche seit dem Programmjahr 2020** — **Lebendige Zentren** (Stadt- und Ortskerne), **Sozialer Zusammenhalt** (Quartiere mit besonderem Entwicklungsbedarf), **Wachstum und nachhaltige Erneuerung** (Anpassung an demografischen und strukturellen Wandel, auch Abriss und Aufwertung). **Der Servicebereich führt Formulare**, darunter eines zur **Anmeldung städtebaulicher Erneuerungsmaßnahmen** und eines für **Wachstum und nachhaltige Erneuerung** — 📐 **die Anmeldung ist also ein Formularvorgang, kein frei zu entwickelnder Antrag; welche Anlagen das Formular verlangt, entscheidet, ob ein Jahrgang noch erreichbar ist.** ⚠️ Mittelumfang 2024: knapp **91,5 Mio. €**, davon rund **29,5 Mio. €** für „Lebendige Zentren“ — veraltet, nur Größenordnung. ⚠️ **Vergleichsfall:** PM des MID vom **28.11.2024**, „mehr als 3 Millionen Euro Städtebauförderung für Lutherstadt Eisleben“ — selber Landkreis, vergleichbare Größe, **als Größenordnung brauchbar, nicht als Anspruch** (Programmbereich und Zeitraum dort unbekannt) |
 | **01.08.** (Vorjahr) | **Denkmalpflegeförderung (Richtlinie vom 18.12.2023)** | ✅ Antrag **bis 1. August für das folgende Haushaltsjahr**, **vor Maßnahmenbeginn**, beim **Landesverwaltungsamt**; Kirchengemeinden über die untere Denkmalschutzbehörde. Kommunen sind antragsberechtigt; nicht rückzahlbarer Projektzuschuss, in der Regel Anteilsfinanzierung. ⚠️ Fördersatz „bis 49 %“ nur aus einer Portalquelle, **nicht zitierfähig**; ⚠️ **Antragsweg widersprüchlich dargestellt**. 📐 **Der Jahrgang 2027 ist mit dem 01.08.2026 geschlossen; die Frist 01.08.2027 für 2028 liegt nach dem Außerkrafttreten am 30.06.2027** — ohne Neufassung keine Runde |
+| **laufend, fristlos** ⚠️ | **Richtlinie Örtliches Teilhabemanagement (ESF Plus, Förderperiode 2021–2027)** — ✅ **neu aufgenommen am 07.12.2026.** ✅ **Kreisangehörige Kommunen sind ausdrücklich antragsberechtigt**, neben Landkreisen und kreisfreien Städten. ✅ **Keine festen Antragsfristen; Auswahlrunden — drei Monate nach Veröffentlichung im Ministerialblatt für die erste, sechs Monate für die zweite.** ❗ **Wer die Veröffentlichung nicht beobachtet, verpasst die Runde.** 📐 *Eigene Einordnung, offen gesagt:* **ein Personal- und kein Investitionsprogramm; für eine Stadt unter Konsolidierungsauflage nur mit geklärter Anschlussfinanzierung interessant.** **Gehört trotzdem in die Programmliste, weil die Zielgruppe ausdrücklich kreisangehörige Kommunen umfasst** |
 | **offen** | **Schulbauförderung (Landesverwaltungsamt)** | **116,4 Mio. €** auf **113 Kommunen**, Bund bis **90 %**, kommunaler Anteil **10 %** ⚠️. Die Stadt ist Trägerin der Grundschulen und damit grundsätzlich adressiert. 📐 *Eigene Überschlagsrechnung:* im Schnitt rund **1,0 Mio. € je Kommune** — grob, Verteilungsschlüssel nicht belegt. **Zwei Fragen an das LVwA:** Berücksichtigung und Betrag, und bis wann Mittel zu binden sind. Der Eigenanteil von 10 % ist eine der günstigsten Quoten im kommunalen Förderrecht |
 | **im Jahr 2026** | **KInvFG-Abrechnung** | Umsetzung und Abnahme mussten nach Verlängerung bis **31.12.2025** erfolgen, die **Abrechnung bei der Bewilligungsbehörde bis 2026** ⚠️. **Eine versäumte Abrechnungsfrist gefährdet bereits erhaltene Mittel.** Stelle: Kämmerei, Rückfrage beim Landesverwaltungsamt. **Dringlich, nicht im Dezember erledigen** |
 | **31.08.** (Vorjahr) | **Sportstättenbau — kommunale Schiene** | 2026 stellt das Land **fast 14 Mio. €** bereit; damit werden **13 kommunale Sportstättenprojekte** und **über 80 Vereinsmaßnahmen** umgesetzt ⚠️. Zuständig: Ministerium für Inneres und Sport, Antragsweg über die IB. **Offene Fragen:** Ist Hettstedt unter den 13 kommunalen Projekten — und ist für künftige Vorhaben die **kommunale** oder die **Vereinsschiene** günstiger? Beim Kunstrasenplatz lief die Förderung über den Verein mit **50 %** Quote |
@@ -3144,4 +3217,6 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | Denkmalrecht vor Ort (untere Denkmalschutzbehörde) | **Landkreis Mansfeld-Südharz** ⚠️ aus § 4 DSchG LSA gefolgert |
 | Verbandsarbeit (kreisangehörige Städte) | Städte- und Gemeindebund Sachsen-Anhalt, Präsident Andreas Dittmann |
 | Städtebauförderung (Programm und Erlass) | Ministerium für Infrastruktur und Digitales (MID) |
+| **Kandidatenliste kommunaler Förderprogramme** | ⚠️ **„Fördermöglichkeiten für Kommunalakteure in Sachsen-Anhalt", LVG LSA, Stand Oktober 2025** — **neu am 07.12.2026.** 📐 **Ein Jahr alt und damit keine Fristenquelle, aber als Abgleichliste gegen die eigene Programmliste nützlich.** ❌ **Fristen daraus nicht übernehmen** |
+| **⚠️ Nicht verwendbare Quelle** | **Förderdatenbank des Bundes, Seite „EFRE/JTF — nachhaltige, multimodale Mobilität"**: nennt **auf derselben Seite 31.12.2027 und 15.02.2028** als letzten Antragstermin — ❗ **Selbstwiderspruch, festgestellt am 07.12.2026; nicht verwenden, bevor er geklärt ist.** 📐 **Dritter Fall dieser Art; die Regel vom 30.11.2026 gilt: bei jeder Zahl zuerst die Herkunft prüfen** |
 | Städtebauförderung (Aufnahme, Formulare, Bewilligung) | **Servicebereich Städtebauförderung, Landesverwaltungsamt** · Frist **30.11.** für das folgende Programmjahr |
