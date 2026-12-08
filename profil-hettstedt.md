@@ -801,6 +801,62 @@ allein, wann es einen Landeshaushalt 2027 gibt.**
 
 **Sitzungsplan des Landtages (Stand 12.10.2026, belegt).** Plenartermine 2026: **06.10.** (Konstituierung), **Sondersitzung 14.10., 10:00 Uhr** (2. Sitzungsperiode, außerhalb des vom **Ältestenrat** beschlossenen Plans), **18./19.11.** und **15./16./17.12.2026** — **die letzte Plenarsitzung des Jahres**.
 
+❗❗❗ **Die Lage hat sich am 07.12.2026 grundlegend geändert: Die CDU-Fraktion stellt eine eigene
+Kandidatin.** ✅ **Belegt aus mehreren Fundstellen, darunter ZDF-Liveblog und Tagesspiegel:**
+- ✅ **Die CDU-Fraktion hat am 07.12.2026 Innenministerin Tamara Zieschang (CDU, seit 2021 in der
+  Landesregierung) als eigene Kandidatin nominiert**; ⚠️ nach einer politisch positionierten Fundstelle
+  **„nur wenige Stunden vor der entscheidenden Wahl"**, und ⚠️ **der neu gewählte Landesvorstand habe den
+  Weg freigemacht**.
+- ✅ **SPD und Grüne hatten zuvor Sozialministerin Petra Grimm-Benne nominiert. Sie hat ihre Kandidatur
+  am Vorabend zurückgezogen** — „damit eröffnet sie den Fraktionen die Möglichkeit, sich auf eine
+  gemeinsame Gegenkandidatur zu verständigen". ✅ **SPD und Grüne unterstützen nun Zieschang.**
+  ⚠️ Mehrere CDU-Abgeordnete hatten Grimm-Bennes Kandidatur abgelehnt.
+- ✅ **Eva von Angern (Linke) ist weiter Kandidatin** — damit ist der am 07.12.2026 offene Punkt zum
+  Namen geklärt.
+- ⚠️ **Vorgeschichte, durch die Nominierung überholt (Fundstelle vom etwa 02.12.2026):** Die Fraktion
+  hatte ihre Entscheidung zunächst auf eine **Sondersitzung am Wahltag** verschoben; **Guido Heuer**
+  erklärte, er werde den Saal **nicht** verlassen; die CDU beteiligte sich an der **Suche nach einem
+  überparteilichen Kandidaten**, die nach einer dpa-Darstellung **immer unwahrscheinlicher** wurde.
+
+✅ **Folge 1: Der Auszugsbeschluss vom 19.10.2026 ist gegenstandslos.** Eine Fraktion, die eine eigene
+Kandidatin aufstellt, verlässt den Saal nicht.
+
+📐 **Folge 2 — eigene Rechnung, keine Prognose, bei geschlossenem Abstimmungsverhalten:**
+
+| Kandidat | 📐 Stimmen |
+|---|---|
+| **Ulrich Siegmund (AfD)** | 📐 **39** |
+| **Tamara Zieschang (CDU, mit SPD und Grünen)** | 📐 **31** |
+| **Eva von Angern (Linke)** | 📐 **8** |
+| **BSW** | 📐 **5 Enthaltungen** (angekündigt) |
+
+📐 **Erste und zweite Wahlgang: Schwelle 42 — niemand erreicht sie.** 📐 **Dritter Wahlgang nach dem hier
+geführten Maßstab „Mehrheit der abgegebenen Stimmen": 78 abgegeben, nötig 40 — Siegmund hätte 39, eine
+Stimme zu wenig.** ❗❗ **Darin liegt die Wirkung der Kandidatur: Sie bindet 31 Stimmen, die bei einem
+Auszug nicht abgegeben worden wären, und jede abgegebene Stimme hebt die Schwelle. Die Rechnung vom
+04.12.2026 gilt damit weiter — nur in umgekehrter Richtung: Eine gemeinsame Gegenkandidatur wirkt der
+Enthaltungswirkung entgegen.** 📐 **Zweite denkbare Konstellation: Unterstützt die Linke zusätzlich
+Zieschang, stünde es 39 zu 39.** ❌ **Keine Vorhersage — die Linke hat eine eigene Kandidatin, und die
+Wahl ist geheim.**
+
+❗❗❗ **Folge 3, und ab dem 08.12.2026 die entscheidende offene Frage: Genügt im dritten Wahlgang die
+Mehrheit der abgegebenen Stimmen — oder die relative Mehrheit, also mehr Stimmen als jeder andere
+Bewerber?** 📐 **Bei zwei Kandidaten ist das dasselbe; bei drei entscheidet es alles: relativ wäre
+Siegmund mit 39 zu 31 zu 8 gewählt, nach Stimmenmehrheit mit 39 von 78 nicht.** ⚠️ **Dieses Profil hat
+durchgehend die Stimmenmehrheit geführt, ohne den Wortlaut der Landesverfassung zu prüfen. Das ist offen
+festzuhalten; die Unterscheidung war bisher nicht praktisch relevant, weil nur zwei Kandidaten antraten.**
+
+👉 **Kommunale Anknüpfungen, die am 08.12.2026 entstehen:**
+- ⚠️ **Die Kandidatin ist die amtierende Innenministerin.** ⚠️ **Nach dem Stand dieses Profils ist das
+  Innenministerium die oberste Kommunalaufsicht und für das Kommunalverfassungsrecht zuständig**
+  *(Zuständigkeit nicht am Organisationserlass geprüft — Prüfpunkt)*. 📐 **Wird sie gewählt, wechselt die
+  Leitung dieses Hauses; der Prüfauftrag ans Rechtsamt zur freiwilligen Kita-Ermäßigung betrifft genau
+  dessen Zuständigkeit.**
+- 📐 **Die bis zum Vorabend nominierte Gegenkandidatin war die Sozialministerin — das Haus, das die
+  KiFöG-Nachfolge verantwortet.** 📐 *Eigene Einordnung:* **Eine Erklärung dafür, dass es seit Wochen
+  keinen Ausschusstermin gibt. Planungsannahme bleibt: Auf eine Landesregelung vor dem 31.12.2026 ist
+  nicht zu planen.**
+
 ❗❗❗ **Arithmetik-Korrektur am 04.12.2026 — die Enthaltung des BSW wirkt im dritten Wahlgang FÜR
 Siegmund, nicht gegen ihn.**
 
@@ -841,9 +897,7 @@ Wahlgänge mit 42 Stimmen ist sie nicht übertragbar.** ⚠️ Die Fundstelle le
 **die Zahl 40 ist deshalb als plausible, nicht als belegte Größe zu führen.** ⚠️ Nach Angaben der ARD
 bemüht sich das BSW weiterhin um einen **überparteilichen Kandidaten** *(nicht im Originaltext geprüft)*.
 
-❌ **Eine Auszählung für den dritten Wahlgang unterbleibt bewusst: In diesem Kontext sind acht von 83
-Sitzen nicht zugeordnet.** 👉 **Die amtliche Sitzverteilung der 9. Wahlperiode ist damit zum zweiten Mal
-Voraussetzung, nicht Fleißaufgabe.**
+❗❗ **Korrektur am 08.12.2026: Der Satz „acht von 83 Sitzen nicht zugeordnet“, der hier seit dem 21.11.2026 stand, ist falsch.** 📐 **39 + 15 + 8 + 8 + 8 + 5 = 83 — die Fraktionsstärken dieses Profils summieren sich genau auf die Sitzzahl des Landtages; es fehlt kein Sitz.** ✅ **Die eigene Konsistenzprüfung vom 26.10.2026 hatte das bereits gezeigt; der spätere Satz hat sie überschrieben.** 👉 **Der Prüfauftrag lautet ab heute „amtliche Bestätigung der hier geführten Zahlen“, nicht „die fehlenden Sitze beschaffen“.** 📐 **Die Folge war nicht harmlos: Eine Rechnung, die man für unmöglich hält, stellt man nicht an — am 08.12.2026 wäre sie die wichtigste gewesen.**
 
 👉 **Folge für die Stadt:** 📐 **Das Szenario „Selbstauflösung und Neuwahl mit vorläufiger
 Haushaltsführung über Monate" wird weniger wahrscheinlich als am 29.11.2026 angenommen.** 📐 **Am
@@ -904,7 +958,7 @@ Variante „kein Landeshaushalt im ersten Halbjahr" aufzustellen. Instrument § 
 | ✅ **Einberufen von Landtagspräsident Tobias Rausch**, dessen AfD-Fraktion den Termin geschlossen beantragt hatte | ✅ |
 | ✅ **Mindestens ein Viertel der Mitglieder ist nötig; mit 39 von 83 Sitzen kann die AfD allein beantragen** | ✅ **Viertel-Prinzip ausdrücklich bestätigt**; ⚠️ der Zahlenwiderspruch 21 gegen 24 bleibt, ist aber ohne Belang |
 | ✅ **Ursprünglich war der 15. Dezember vorgesehen** | ✅ |
-| ⚠️ **Die Landesvorsitzende der Grünen, Susan Sziborra-Seidlitz, kritisiert etwa 10.000 € Extrakosten** | ⚠️ 📐 stützt die Vermutung zu den acht nicht zugeordneten Sitzen, **belegt sie aber nicht** |
+| ⚠️ **Die Landesvorsitzende der Grünen, Susan Sziborra-Seidlitz, kritisiert etwa 10.000 € Extrakosten** | ⚠️ 📐 **am 08.12.2026 entfallen: Die Vermutung zu „acht nicht zugeordneten Sitzen“ war ein eigener Rechenfehler, siehe die Korrektur in diesem Profil** |
 
 📐 **Der Frühindikator vom 22.11.2026 ist damit endgültig erledigt, und die hier seit dem 12.10.2026
 geführte Rechtsgrundlage hat getragen.**
@@ -1010,8 +1064,9 @@ Gegenkandidatin.** 📐 **In einem dritten Wahlgang, in dem die einfache Mehrhei
 entscheidenden Größe; ein Lager, das nicht im Saal ist, senkt nicht die Zahl, die der andere Kandidat
 braucht, sondern die, die seine eigene Kandidatin erreicht.** ❗ **Das ist ein Argument, das es ohne
 Gegenkandidatur nicht gab, und dürfte in der CDU-Fraktion neu zu bewerten sein.**
-❗ **Eine Rechnung dazu unterbleibt bewusst: In diesem Kontext sind acht von 83 Sitzen nicht
-zugeordnet.** 👉 **Die amtliche Sitzverteilung der 9. Wahlperiode zu beschaffen, ist damit keine
+❗ **Berichtigt am 08.12.2026: Der frühere Hinweis, acht von 83 Sitzen seien nicht zugeordnet, war
+falsch — die Fraktionsstärken summieren sich auf 83.** 👉 **Die amtliche Sitzverteilung der 9. Wahlperiode
+zur Bestätigung zu beschaffen, ist damit keine
 Fleißaufgabe mehr, sondern Voraussetzung jeder Mehrheitsrechnung für einen dritten Wahlgang.**
 
 👉 **Für die Stadt unmittelbar nichts, und das ist die wichtigste Aussage.** 📐 **Wer am 8. oder am
@@ -1619,7 +1674,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 07.12.2026)
+## Laufende lokale Vorgänge (Stand 08.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2169,6 +2224,23 @@ auffindbar.** 📐 **Daraus folgen genau zwei Möglichkeiten, und beide sind erh
 2. ❗❗ **Es hat seit dem 23.06.2026 keine Sitzung gegeben.** 📐 *Dann wäre die Zustimmungsfrist zum
    Kreisumlage-Vergleich (Anfang November 2026) ohne Ratsbeschluss verstrichen, und die Verrechnung von
    rund 8,34 Mio. € im Haushaltsjahr 2027 stünde in Frage.*
+
+❗❗ **Prüfstein vom 08.12.2026, der die Einschätzung vom 07.12.2026 zurücknimmt.** Die Suche hat eine
+**Allgemeinverfügung der Stadt über die Zulassung der Sonntagsöffnung „aus Anlass des Kupferfestes
+Hettstedt und des Weihnachtsmarktes der Stadt Hettstedt"** ausgeworfen; ⚠️ **ihr Datum ist aus dem
+Treffer nicht erkennbar.** 📐 **Damit gibt es einen Test, der die Frage in einer Minute entscheidet:
+Betrifft die Verfügung den Weihnachtsmarkt 2026, ist die Bekanntmachungsseite im Herbst 2026
+fortgeschrieben worden — und dann hat der Stadtrat seit dem 23.06.2026 tatsächlich nicht öffentlich
+beschlossen (Variante 2). Betrifft sie ein früheres Jahr, bleibt es bei Variante 1.** ❗ **Die am
+07.12.2026 hier vertretene Einschätzung, Variante 1 sei die wahrscheinlichere, ist bis zur Prüfung des
+Datums zurückzunehmen** — 📐 **eine Allgemeinverfügung zum Weihnachtsmarkt kann nur wenige Wochen alt
+sein, wenn sie das laufende Jahr betrifft.** 👉 **Vierte Frage ans Hauptamt: Von wann ist diese
+Allgemeinverfügung?**
+
+✅ **Zwei neue Fundstellen (08.12.2026):** eine eigene Seite **„Stadtrat" im Bürgerservice**
+(`hettstedt.de/buergerservice/stadtpolitik/stadtrat/`) — 📐 **der naheliegende Einstieg für
+Sitzungskalender und Mitgliederliste, bisher hier nicht geführt** — und **„Amtsblatt 08.05.2026"** als
+eigene Bekanntmachung, was den Befund vom 06.12.2026 bestätigt.
 
 ❗❗ **Tragweite über den Vergleich hinaus:** Die Bekanntmachung ist **Voraussetzung dafür, dass Satzungen
 wirksam werden.** Wird die Seite nicht geführt, betrifft das auch die **Kostenbeitragssatzung
@@ -2947,7 +3019,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 07.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 08.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
@@ -2981,7 +3053,7 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | ❗❗ **Liquiditätsplanung erstes Quartal 2027 mit zwei Posten aufstellen** *(hochgestuft 27.11.2026)* | **Rate aus dem Vergleich** und **Umlagevorauszahlungen ohne festgesetzte Umlage** — 📐 beide rechtlich verpflichtend, beide im selben Quartal. **Instrument § 105 Abs. 1 KVG LSA** |
 | ❗❗ **Art. 65 Verf LSA im Wortlaut lesen** *(hochgestuft 27.11.2026)* | ✅ **Belegt: Scheitern die ersten beiden Wahlgänge, muss der Landtag binnen 14 Tagen über die vorzeitige Beendigung der Wahlperiode abstimmen.** ⚠️ **Das widerspricht dem hier geführten dritten Wahlgang mit einfacher Mehrheit.** 👉 **Was gilt — dritter Wahlgang, Selbstauflösung, oder beides zur Wahl?** 📐 **Bei Neuwahl: vorläufige Haushaltsführung über Monate** |
 |---|---|
-| ❗ **Amtliche Sitzverteilung der 9. Wahlperiode beschaffen — jetzt Voraussetzung, nicht Fleißaufgabe** *(hochgestuft 26.11.2026)* | ❗ In diesem Kontext sind **acht von 83 Sitzen nicht zugeordnet.** 📐 **Mit einer Gegenkandidatin (Eva von Angern, Linke) und einem möglichen dritten Wahlgang mit einfacher Mehrheit ist jede Mehrheitsrechnung ohne vollständige Sitzverteilung Zahlenspielerei** |
+| ❗ **Amtliche Sitzverteilung der 9. Wahlperiode zur Bestätigung der hier geführten Zahlen beschaffen** *(Inhalt am 08.12.2026 geändert)* | ❗❗ **Berichtigt: Es fehlt kein Sitz — 39 + 15 + 8 + 8 + 8 + 5 = 83.** 📐 **Mit einer Gegenkandidatin (Eva von Angern, Linke) und einem möglichen dritten Wahlgang mit einfacher Mehrheit ist jede Mehrheitsrechnung ohne vollständige Sitzverteilung Zahlenspielerei** |
 | ⚠️ **Haltung der CDU-Fraktion angesichts der Gegenkandidatur** *(neu 26.11.2026)* | 📐 Der Beschluss, den Plenarsaal zu verlassen, wirkte bisher als „keine Stimme für Siegmund". **Mit einer Gegenkandidatin heißt er auch „keine Stimme für sie"** — ❗ in einem dritten Wahlgang entscheidend. **Der CDU-Landesparteitag am 05.12.2026 liegt drei Tage vor dem angekündigten Wahltermin** |
 | ❗ **Terminübersicht der Ausschusssitzungen 2026 aufrufen** *(präzisiert 26.11.2026)* | ✅ **Fundstelle jetzt bekannt** (PDF des Landtages, ⚠️ Stand 31.07.2026). 👉 **Gibt es zwischen dem 20.11. und dem 15.12.2026 eine Ausschusssitzungswoche? Keine heißt: keine zweite KiFöG-Beratung — und Variante A ist der einzige Fall** |
 |---|---|
@@ -3015,7 +3087,7 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | **Stadtwerke: Ausfälle und Sperren je Sparte, inkl. Fernwärme** *(präzisiert 21.11.2026)* | **Forderungsausfälle, Zahl der Sperrandrohungen und Sperren — getrennt für Strom, Gas und Fernwärme** — sowie **die Wirkung eines Sperrverbots auf die Wirtschaftlichkeitsrechnung der Fernwärmestufen.** ❗ Der Anlassfall des Linke-Antrags ist ein **Fernwärmefall** |
 | **„Heimatmilliarde" über den Städte- und Gemeindebund unterstützen — und nicht einplanen** *(neu 21.11.2026)* | ✅ Bezifferte Verbandsforderung: **1 Mrd. €/Jahr zusätzlich ab 2027 über den Finanzausgleich.** 📐 **Eine Verbandsforderung ohne Haushaltsentwurf ist keine Einnahmeerwartung** |
 | **Programmweise fragen: Verpflichtungsermächtigung 2027 vorhanden und freigegeben?** *(neu 21.11.2026)* | ⚠️ Belegt nur für die Städtebauförderung; 📐 die Frage drängt sich für alle Landesprogramme mit Bewilligungen in 2027 auf und ist mit einer Zeile zu stellen |
-| ⚠️ **Amtliche Sitzverteilung der 9. Wahlperiode beschaffen** *(neu 21.11.2026)* | ❗ In diesem Kontext sind **acht von 83 Sitzen nicht zugeordnet**; eine Fundstelle nennt **die Grünen**. ✅ Die Mehrheitsrechnung bleibt davon unberührt |
+| ⚠️ **Amtliche Sitzverteilung der 9. Wahlperiode beschaffen** *(neu 21.11.2026, berichtigt 08.12.2026)* | ❗❗ **Der hier ursprünglich stehende Satz „acht von 83 Sitzen nicht zugeordnet“ war ein eigener Rechenfehler; die Summe stimmt.** ✅ Die Mehrheitsrechnung bleibt davon unberührt |
 | ⚠️ **Doppelrolle Sven Schulze klären** *(neu 21.11.2026)* | Die Quellen führen dieselbe Person als **geschäftsführenden Ministerpräsidenten** und als **CDU-Fraktionschef**. 📐 In einer Übergangslage möglich, aber ungewöhnlich — **nicht ungeprüft zitieren** |
 |---|---|
 | ❗ **Plenarprotokoll der Sitzung vom 18./19.11.2026 auswerten — drei Fragen** *(neu 19.11.2026)* | (1) **Was geschah mit den drei Gesetzentwürfen zur Geschwisterregelung** — beschlossen, abgelehnt, überwiesen, und an welchen Ausschuss? (2) **Drucksachennummer des angenommenen Entschließungsantrags** — eine Beschlussvorlage braucht sie. (3) **Was wurde zur Abschaffung von Energie- und Versorgungssperren beschlossen** und in welcher Form? ✅ **Fundstellenmuster** `…/files/plenum/wp9/<Nummer>stzg.pdf`; ⚠️ Sitzungsnummer unbekannt, Veröffentlichung mit Verzug |
