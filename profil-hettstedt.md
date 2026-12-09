@@ -801,6 +801,89 @@ allein, wann es einen Landeshaushalt 2027 gibt.**
 
 **Sitzungsplan des Landtages (Stand 12.10.2026, belegt).** Plenartermine 2026: **06.10.** (Konstituierung), **Sondersitzung 14.10., 10:00 Uhr** (2. Sitzungsperiode, außerhalb des vom **Ältestenrat** beschlossenen Plans), **18./19.11.** und **15./16./17.12.2026** — **die letzte Plenarsitzung des Jahres**.
 
+❗❗❗ **ENTSCHIEDEN AM 08.12.2026: Ulrich Siegmund (AfD) ist im zweiten Wahlgang mit 44 von 83 Stimmen
+zum Ministerpräsidenten gewählt; das Kabinett wurde am selben Tag vorgestellt und vereidigt.**
+
+| Wahlgang | Ergebnis | Status |
+|---|---|---|
+| **Erster Wahlgang** | **Siegmund 41 · Zieschang 26 · von Angern 10 · 6 Enthaltungen** — 📐 Summe **83**, Mehrheit von 42 nicht erreicht | ✅ **mehrere Fundstellen** |
+| **Zweiter Wahlgang**, weniger als eine Stunde später | ❗❗ **Siegmund 44 von 83 — gewählt.** ⚠️ Nach zwei Fundstellen **Zieschang 25, von Angern 9** — 📐 Summe 78, also 5 Enthaltungen oder ungültige Stimmen | ✅ / ⚠️ |
+
+❗ **Zustandekommen der Mehrheit:** **Die AfD hält 39 Sitze; bei 44 Stimmen kamen mindestens fünf aus
+anderen Fraktionen.** ✅ **Fraktionsvorsitzender Sven Schulze (CDU): Einige Abgeordnete hätten sich
+„hinter der Wahlurne versteckt" und Siegmund gewählt, obwohl sie vorher anderes versichert hätten; er
+hoffe, sie bereuten das „für den Rest ihres Lebens".** ✅ **Vor dem zweiten Wahlgang hatte Schulze eine
+Unterbrechung von 90 Minuten verlangt.** ⚠️ **Bundeskanzler Friedrich Merz hat den Verdacht
+zurückgewiesen, CDU-Abgeordnete hätten zur Wahl beigetragen**; ⚠️ **Grüne und SPD äußerten in den Gängen
+das Gegenteil** *(Flurangaben, keine Belege)*. ⚠️ **Mehrere Fundstellen weisen darauf hin, dass der
+Verfassungsschutz den AfD-Landesverband Sachsen-Anhalt als erwiesen rechtsextremistisch einstuft.**
+
+📐 **Gegenprobe zur eigenen Rechnung vom 08.12.2026 — die Summe stimmte, die Verteilung nicht:**
+
+| Größe | 📐 Annahme 08.12. | ✅ erster Wahlgang | Abweichung |
+|---|---|---|---|
+| Siegmund | 39 | **41** | **+2** |
+| Zieschang | 31 | **26** | **−5** |
+| von Angern | 8 | **10** | **+2** |
+| Enthaltungen | 5 | **6** | **+1** |
+
+✅ **Gehalten hat die Analyse, die dieses Profil seit dem 19./27.10.2026 führt: „Die Enthaltung einer
+Fraktionsspitze bindet bei geheimer Wahl keinen einzelnen Abgeordneten", und der Auszugsbeschluss sei
+„eine Kontrollmaßnahme gegen heimliche Ja-Stimmen, keine arithmetische Sperre". Schon im ersten Wahlgang
+lag Siegmund zwei Stimmen über der Fraktionsstärke der AfD.**
+👉 **Verfahrensregel ab 09.12.2026: Eine Rechnung aus Fraktionsstärken ist bei geheimer Wahl eine
+Untergrenze der Unsicherheit, keine Prognose, und gehört nur mit dieser Kennzeichnung in das Briefing.**
+
+❗ **Gewichtungskorrektur:** Am 08.12.2026 stand hier, die Frage „Mehrheit der abgegebenen Stimmen oder
+relative Mehrheit im dritten Wahlgang?" sei die entscheidende. **Es gab keinen dritten Wahlgang.**
+📐 **Die Aussage war nicht falsch, die Gewichtung war es — die wahrscheinlichste Stufe ist zu gewichten,
+nicht die interessanteste.** ✅ **Die Prüffrage bleibt für einen künftigen dritten Wahlgang offen;
+auszuwerten ist dafür die juristische Verfahrensdarstellung von LTO.**
+
+### Kabinett Siegmund — Ressortzuschnitt (belegt am 09.12.2026, ⚠️ nicht an der Staatskanzlei geprüft)
+
+**Acht Minister, ausschließlich Männer. Für Hettstedt ist nicht die Zusammensetzung die Nachricht,
+sondern der Zuschnitt: Vier Ressorts betreffen die Stadt unmittelbar, und alle vier haben neue
+Leitungen.**
+
+| Ressort | Person | ⚠️ Bezug zur Stadt |
+|---|---|---|
+| ❗❗ **Finanzen und Wirtschaft** *(zusammengelegt — bisher zwei Ressorts: Michael Richter, Sven Schulze)* | ⚠️ **Peter Kurth**, früher **CDU-Finanzsenator in Berlin** | ❗❗ **Landeshaushalt 2027, FAG, „Heimatmilliarde", Bedarfszuweisungen, Ausgleichsstock — das für die Stadt wichtigste Haus** |
+| ❗❗ **Inneres und Heimat** | ⚠️ **Matthias Büttner (43, AfD)** | ⚠️ **oberste Kommunalaufsicht und Kommunalverfassungsrecht** *(Zuständigkeit nicht am Organisationserlass geprüft)*; betrifft den Prüfauftrag zur freiwilligen Kita-Ermäßigung und das KVG LSA |
+| ❗❗ **Familie, Gesundheit und Soziales** | ⚠️ **Gordon Köhler (39, AfD)** | ❗❗ **das Haus des KiFöG; Drs. 9/44 und 9/46 liegen im Ausschuss, die Geschwisterregelung läuft zum 31.12.2026 aus** |
+| ❗ **Landesentwicklung, Energie und Digitales** | ⚠️ **René Meiß (AfD)** | ⚠️ **voraussichtlich Städtebauförderung, Regionalplanung, Teilplan Erneuerbare Energien** *(Zuordnung nicht belegt — Prüfpunkt)* |
+| Bildung, Kultur und Wissenschaft | ⚠️ **Martin Reichardt** | ⚠️ Schulbauförderung — Zuordnung nicht belegt |
+| Landwirtschaft und Umwelt | ⚠️ **Michael Beleites** | mittelbar |
+| Justiz | ⚠️ **Bennet Brämer** | mittelbar |
+| Staatsminister, Chef der Staatskanzlei | ⚠️ **Laurens Nothdurft** | mittelbar |
+
+❗❗ **Die praktisch wichtigste Unterscheidung für die offenen Vorgänge: Nicht jeder Adressat dieses
+Profils ist ein Ministerium.**
+
+| Adressat | Vom Regierungswechsel betroffen? |
+|---|---|
+| **Investitionsbank Sachsen-Anhalt** (REVIER 2038, REGIO, ENERGIE) | ❌ **Nein — Förderbank.** Die Anfrage zu Geltungsdauer und Fördersatz läuft unverändert |
+| **Landesverwaltungsamt** (Kommunalaufsicht, Städtebauförderung, Denkmalpflege, Brandschutz) | ❌ **Nein — Landesoberbehörde** |
+| **Landkreis Mansfeld-Südharz** | ❌ **Nein** |
+| **Ministerien** (FAG, KiFöG, Verpflichtungsermächtigung, Richtlinien) | ✅ **Ja — alle vier relevanten Häuser haben seit dem 08.12.2026 neue Leitungen.** 📐 *Eigene Einschätzung:* **längere Bearbeitungszeiten und Prüfungen laufender Vorhaben zu erwarten; Zuständigkeitsangaben in Briefköpfen und Formularen können veralten** |
+
+👉 **Zwei Folgerungen:** (1) **Was bei Behörden und beim Landkreis offen ist, unverändert weiter
+betreiben.** (2) **Vor jedem Schreiben an ein Ministerium den neuen Ressortzuschnitt prüfen —
+„Ministerium für Finanzen" allein ist möglicherweise keine korrekte Anschrift mehr.**
+
+❗❗ **Folgekette für den Landeshaushalt 2027 (Stand 09.12.2026).** Die am 07.12.2026 belegte Variante,
+die geschäftsführende Regierung müsse den Entwurf selbst einbringen, **ist entfallen** — den Entwurf
+bringt die neue Regierung ein. 📐 **Deren Finanzminister ist seit dem 08.12.2026 im Amt; ein Entwurf im
+Januar ist damit optimistisch, nicht wahrscheinlich, und die vorläufige Haushaltsführung des Landes ab
+01.01.2027 ist praktisch sicher.** ❌ **Eine Äußerung der neuen Regierung zum Haushalt 2027, zum FAG oder
+zur „Heimatmilliarde" ist nicht auffindbar.** ⚠️ **Eine ältere Fundstelle bringt den Punkt wörtlich:
+„Wie die Partei den kommunalen Finanzausgleich ab 2027 konkret gestalten würde, bleibt bislang offen."**
+📐 **Durch die Wahl ist diese Frage nicht beantwortet, sondern dringlich geworden — sie ist ab heute die
+wichtigste offene Frage dieses Profils.** 👉 **Konsequenz für die Mittelanmeldung 2027: jede
+Landesposition mit Programmnamen und Rechtsgrundlage hinterlegen; das ist die Form, in der sich eine
+Position gegen eine Programmänderung verteidigen lässt.** ❗ **Neu ist, dass auch die Fortsetzung
+laufender Programme nicht mehr als politisch gesichert gelten kann.**
+
 ❗❗❗ **Die Lage hat sich am 07.12.2026 grundlegend geändert: Die CDU-Fraktion stellt eine eigene
 Kandidatin.** ✅ **Belegt aus mehreren Fundstellen, darunter ZDF-Liveblog und Tagesspiegel:**
 - ✅ **Die CDU-Fraktion hat am 07.12.2026 Innenministerin Tamara Zieschang (CDU, seit 2021 in der
@@ -1674,7 +1757,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 08.12.2026)
+## Laufende lokale Vorgänge (Stand 09.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1713,6 +1796,17 @@ Landkreis ist für Hettstedt berichtspflichtig.
   vom 19.02. und 14.03.2026.
 
 ## Kita-Beitragsrecht: der Handlungsspielraum der Stadt (neu aufgenommen am 26.10.2026)
+
+⚠️ **Vergleichsfall mit einer Größenordnung (neu am 09.12.2026): Die Landeshauptstadt Magdeburg plant im
+Haushaltsentwurf 2027 einen Fehlbetrag von rund 47 Mio. € und für die Kita-Beiträge zunächst ein Plus von
+44 Prozent** *(Einzelfundstelle, politisch positioniertes Portal, nach Altersangabe ein bis drei Monate
+alt — als Vergleichsfall verwendbar, nicht als Vorbild und nicht als Prognose)*. 📐 **Warum es trotz der
+schwachen Quelle hier steht: Es ist die erste konkrete Zahl aus einer anderen Kommune dieses Landes zu
+der Frage, die Hettstedt zum 01.01.2027 selbst trifft.** ❌ **Eine Übertragung findet nicht statt** —
+andere Trägerstruktur, anderer Kostendeckungsgrad, anderer Satzungsstand. ❗ **Verwendbar in zwei
+Richtungen:** 👉 **gegenüber Land und Kreis als Beleg, dass die Beitragsfrage landesweit ansteht und kein
+örtliches Versäumnis ist**, und 👉 **im eigenen Haus als Hinweis, dass die Größenordnung einer Anpassung
+zweistellig in Prozent sein kann, wenn die Landesregelung wegfällt.**
 
 **Die Debatte um die Geschwisterregelung wurde hier bisher als Frage an den Landtag behandelt. Drei Befunde betreffen den eigenen Spielraum — unabhängig davon, wie der Landtag entscheidet.**
 
@@ -3019,7 +3113,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 08.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 09.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
