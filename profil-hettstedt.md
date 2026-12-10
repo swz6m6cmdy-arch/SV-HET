@@ -1316,6 +1316,45 @@ Konsolidierungsauflage, die auf Ausgabendisziplin zielt, adressiert damit nicht 
 
 **⚠️ Ausgleichspflicht für den kommunalen *Finanzhaushalt* erst ab 01.01.2028 (Stand 20.10.2026).** Einzelfundstelle (kommunal.de), **nicht am Gesetzestext geprüft**: Die Pflicht zum Ausgleich des kommunalen **Finanzhaushalts** ist auf den **01.01.2028** verschoben und **eng mit der Reform des kommunalen Finanzausgleichs verknüpft**. → **Folge für die Stadt:** Der **Ergebnishaushalt** ist nach KVG LSA ohnehin auszugleichen; betrifft die Neuregelung den **Finanzhaushalt** (Zahlungsmittelsaldo), dann ist der **Haushalt 2027 der letzte vor Inkrafttreten**, und 2027/2028 muss die Anforderung bereits abbilden. **Zwei Prüffragen:** welche Vorschrift des KVG LSA in welcher Fassung gemeint ist und ob die Verschiebung im Gesetz oder nur in einem Entwurf steht; und wie weit der Finanzhaushalt der Stadt heute vom Ausgleich entfernt ist. 📐 *Eigene Einordnung:* **Das Land verschiebt eine kommunale Pflicht, weil die eigene Reform nicht fertig ist** — derselbe Zusammenhang wie bei § 2 Abs. 3 FAG.
 
+❗❗ **Fortschreibung am 10.12.2026: Der Horizont reicht weiter als ein Quartal.**
+
+| Befund | Status |
+|---|---|
+| ❗❗ **Der Präsident des Landesrechnungshofs, Kay Barthel: Die vorläufige Haushaltsführung könnte bis Mitte kommenden Jahres andauern** | ✅ **der für die Finanzplanung der Stadt wichtigste Satz** |
+| ✅ **In der vorläufigen Haushaltsführung darf das Land nur gesetzlich vorgeschriebene oder unaufschiebbare Ausgaben leisten** | ✅ **Art. 94 Verf LSA** |
+| ✅ **Barthel fordert stärkere Ausgabenbegrenzungen; Einsparpotenzial unter anderem beim Personal** | ✅ |
+| ✅ **Eine zeitliche Obergrenze ist nicht klar geregelt — denkbar mehrere Monate oder Jahre, sogar über das Ende einer Legislaturperiode hinaus** | ✅ **Verfassungsblog** |
+| ⚠️ **Sachsen-Anhalt geht ohne beschlossenen Landeshaushalt in das Jahr 2027; dem Haushalt fehlen „deutlich mehr als eine Milliarde Euro"; die Regierung braucht für den Haushalt Stimmen aus anderen Fraktionen** | ⚠️ **Einzelfundstelle, bisher nicht geführte Domain — Befunde decken sich mit den übrigen Quellen; die Minderheitslage ist mit der Sitzverteilung 39 von 83 vereinbar** |
+| ⚠️ **Landeshaushalt 2026: Plan 15.631,6738 Mio. €** | ⚠️ **Portalquelle, nicht am Haushaltsgesetz geprüft — nur als Größenordnung** |
+
+📐 **Zwei eigene Rechnungen, die den Rahmen zeigen:**
+1. 📐 **Die Lücke von „deutlich mehr als einer Milliarde" sind bei rund 15,63 Mrd. € etwa 6,4 Prozent
+   des Landeshaushalts** *(Überschlag mit zwei ⚠️-Zahlen, nur als Größenordnung)*.
+2. ❗❗ **Die kommunale Forderung und die Haushaltslücke sind gleich groß.** Die Spitzenverbände fordern
+   eine **„Heimatmilliarde"**, also **1 Mrd. € pro Jahr zusätzlich über den Finanzausgleich** — und dem
+   Haushalt fehlt **„deutlich mehr als eine Milliarde"**. 📐 **Beides ist arithmetisch nicht zu haben.
+   Für die Mittelanmeldung 2027 ist die Heimatmilliarde deshalb keine Planungsgröße, sondern eine
+   politische Forderung.**
+
+👉 **Folgen für die Planung der Stadt, fortgeschrieben am 10.12.2026:**
+
+| Posten | Folge |
+|---|---|
+| **Liquiditätsplanung** | ❗ **Nicht für ein Quartal, sondern für zwei aufstellen** — § 105 Abs. 1 KVG LSA bleibt das Instrument |
+| **FAG-Zuweisungen** | ⚠️ **Gesetzlich vorgeschriebene Leistungen fließen auch in der vorläufigen Haushaltsführung** → 👉 **für jede Landesposition die Rechtsgrundlage dokumentieren: sie entscheidet, ob die Zahlung „gesetzlich vorgeschrieben" ist** |
+| **Freiwillige Landesleistungen, neue Programme** | ❌ **nicht einplanen** |
+| **Laufende Programme** | ⚠️ **Fortsetzung weder gesichert noch ausgeschlossen** → mit Programmnamen und Rechtsgrundlage hinterlegen |
+| **Eigener Haushalt 2027** | 📐 **Die Unsicherheit über die Landeszuweisungen reicht bis in die Zeit des eigenen Haushaltsbeschlusses — in den Vorbericht aufnehmen** |
+
+📐 **Hinweis aus der Minderheitslage:** **Braucht die Regierung für den Haushalt Stimmen anderer
+Fraktionen, wird der kommunale Finanzausgleich zu einem Verhandlungsgegenstand.** 📐 *Eigene Einordnung:*
+**Das kann für die Kommunen günstig ausgehen, verlängert aber das Verfahren. Für die Planung zählt die
+Verlängerung, nicht die Chance.**
+
+👉 **Verfahrensregel ab 10.12.2026: Bei Fundstellen zur Landespolitik zuerst auf das Datum sehen. Der
+08.12.2026 ist eine Zäsur — eine Fundstelle, die Michael Richter als Finanzminister nennt, ist nicht
+falsch, sondern älter als der Regierungswechsel.**
+
 **✅ Vorläufige Haushaltsführung des Landes 2027 — nicht mehr nur eigene Ableitung (Fundstellen vom 01.10.2026, gefunden am 20.10.2026).** Finanzminister **Michael Richter** (CDU) sieht die scheidende Landesregierung in der Pflicht, den **Haushalt 2027 voranzutreiben**; das Jahr **dürfte mit einer vorläufigen Haushaltsführung beginnen**. Rechnungshofpräsident **Kay Barthel** warnt, die Handlungsspielräume würden **massiv eingeengt**; gefordert werden Ausgabenbegrenzung und Personalabbau. → **Die Liquiditätsplanung für Q1 2027 ist damit keine Vorsichtsmaßnahme mehr, sondern Arbeitsgrundlage — und in der Vorlage an den Stadtrat mit der Aussage des Finanzministers begründbar.**
 
 ## Dauerbeobachtung: Kreisumlage Mansfeld-Südharz
@@ -1757,7 +1796,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 09.12.2026)
+## Laufende lokale Vorgänge (Stand 10.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1820,6 +1859,32 @@ zweistellig in Prozent sein kann, wenn die Landesregelung wegfällt.**
 ⚠️ **Zur Rechtsprechung ausdrücklich:** Zu verwaltungsgerichtlichen Entscheidungen über Kita-Beitragskalkulationen in Sachsen-Anhalt ist **nichts auffindbar** — **das heißt nicht, dass es keine gibt**; die Recherche erreicht die Entscheidungsdatenbanken nicht. Über das Rechtsamt prüfen.
 
 ## KiFöG-Nachfolge: Gesetzgebungslage (neu aufgenommen am 24.10.2026)
+
+❗❗ **Erstmals ein Entscheidungstermin belegt (neu am 10.12.2026) — nach 22 Tagen mit dem Vermerk „kein
+Beratungstermin auffindbar".**
+
+| Befund | Status |
+|---|---|
+| ⚠️ **Über die Verlängerung der Geschwisterregelung soll „in den Plenarsitzungen am 15. Dezember 2026" entschieden werden** | ⚠️ **Sekundärportal, Einzelfundstelle, kein amtlicher Tagesordnungsbeleg — aber der erste Termin überhaupt** |
+| ⚠️ **Dem Parlament liegt ein Vorschlag für eine Verlängerung bis Dezember 2028 vor** | ✅ **deckt sich mit Drs. 9/44 (Enddatum 31.12.2028) und dem gemeinsamen Antrag von AfD und BSW** |
+| ✅ **Alle Fraktionen haben eine Verlängerung beantragt, unterschiedlich in Finanzierung und Dauer; die Linke bis Ende 2031** | ✅ **bestätigt den Stand vom 17./18.11.2026** |
+| ⚠️ **„Die CDU wollte die Frist um ein Jahr nach hinten schieben"** | ❗ **Widerspruch zum eigenen Stand: Hier steht für die CDU seit dem 17.11.2026 das Enddatum 31.12.2028, also zwei Jahre.** 📐 **Zwei Lesarten — die Fundstelle ist unpräzise, oder der Antrag wurde geändert. Mit der amtlichen Drucksache zu klären** |
+| ✅ **Die Landtagsseite führt eine eigene Seite „Geschwisterbonus soll weiter bleiben" zu den Kita-Gebühren** | ✅ **amtliche Primärquelle, Einstieg für die Verifikation** |
+
+❗❗ **Neuer Posten, bisher nicht geführt: Zum 31.12.2026 endet auch die Finanzierung von 105
+Sprachförderstellen** ⚠️ *(Einzelfundstelle, Sekundärportal)*. 👉 **Drei Fragen an den Eigenbetrieb in
+einem Vorgang: Ist eine dieser Stellen in Hettstedt besetzt? Aus welchem Landesprogramm und mit welcher
+Laufzeit? Was gilt ab 01.01.2027 für Arbeitsverhältnis und Betreuungsleistung?** 📐 *Eigene Einordnung:*
+**Das ist eine andere Art von Problem als die Beitragsfrage — jene ist eine Satzungs- und Kassenfrage,
+eine wegfallende Personalförderung ist eine arbeitsrechtliche und betriebliche Frage mit eigener
+Vorlaufzeit.**
+
+👉 **Verfahrensfolge für die Stadt:** ❗❗ **Die Entscheidung fällt 16 Tage vor dem Stichtag und fünf
+Arbeitstage vor Weihnachten. Beide Satzungsfassungen — mit und ohne Landesermäßigung — müssen am
+15.12.2026 fertig sein, einschließlich Bekanntmachungsweg.** 📐 **Für eine Satzungsänderung mit
+Bekanntmachung ist das sehr knapp; die Vorarbeit entscheidet, nicht die Entscheidung des Landtages.**
+👉 **Erste Handlung: die amtliche Tagesordnung der Sitzung vom 15. bis 17.12.2026 über die Landtagsseite
+beschaffen — nicht über Nachrichten.**
 
 ✅ **Korrektur einer eigenen Aussage.** Dieser Kontext und die Ausgaben vom 21. bis 23.10. haben behauptet, zur Nachfolge der auslaufenden Regelung sei „kein Gesetzentwurf, kein Referentenentwurf und keine Anhörung auffindbar“. **Das war falsch.** Ursache war die Begriffswahl: Gesucht wurde nach „KiFöG-Novelle“ und „Gesetzentwurf KiFöG 2027“; gefunden wurde erst über **„Geschwisterkindregelung“** und **„Geschwisterbonus“**. **Methodenregel: bei kommunalpolitischen Themen zusätzlich mit dem umgangssprachlichen Begriff suchen, nicht nur mit dem systematischen.**
 
@@ -3113,7 +3178,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 09.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 10.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
