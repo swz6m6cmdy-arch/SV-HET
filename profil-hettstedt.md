@@ -1351,6 +1351,43 @@ Fraktionen, wird der kommunale Finanzausgleich zu einem Verhandlungsgegenstand.*
 **Das kann für die Kommunen günstig ausgehen, verlängert aber das Verfahren. Für die Planung zählt die
 Verlängerung, nicht die Chance.**
 
+❗❗ **Sitzungskalender und die daraus folgende Zeitachse (neu am 11.12.2026).** ✅ **Der Zeitraum
+15.–17.12.2026 ist bestätigt**; eine Zwei-Tage-Angabe (15./16.12.) war die unvollständige Wiedergabe
+derselben Quelle. ❗❗ **Die nächsten Sitzungstage danach sind der 21. und 22. Januar 2027** ⚠️
+*(Sekundärquelle, beruft sich auf die amtliche Terminübersicht)*.
+
+📐 **Eigene Ableitung, keine Prognose — sie stützt die Aussage des Rechnungshofpräsidenten:**
+
+| Schritt | 📐 früheste Einordnung |
+|---|---|
+| **Einbringung des Haushaltsgesetzes 2027** | 📐 **frühestens 21./22.01.2027**, falls im Dezemberplenum nichts eingebracht wird |
+| **Erste Beratung und Überweisung in den Finanzausschuss** | 📐 derselbe Termin |
+| **Ausschussberatungen** | 📐 **mehrere Wochen — beim Landeshaushalt regelmäßig Monate** |
+| **Zweite Beratung und Beschluss** | 📐 **damit realistisch Frühjahr 2027 oder später** |
+
+📐 **„Vorläufige Haushaltsführung bis etwa Mitte 2027" ist damit keine pessimistische Schätzung, sondern
+das, was der Verfahrensgang hergibt.** 👉 **Der 21./22.01.2027 gehört als Beobachtungstermin in die
+Terminliste: An diesem Tag wird erkennbar, ob ein Haushaltsgesetz überhaupt im Verfahren ist — die erste
+belastbare Information zur Höhe der Landeszuweisungen 2027.**
+
+❗❗ **Eine Unterscheidung, die für die Mittelanmeldung 2027 zählt (neu am 11.12.2026).** ⚠️ Eine
+Fundstelle formuliert den Maßstab der vorläufigen Haushaltsführung als **„Das Land darf im Wesentlichen
+nur zahlen, wozu es gesetzlich *oder vertraglich* verpflichtet ist"** *(Einzelfundstelle, nicht am
+Wortlaut des Art. 94 Verf LSA geprüft)*. ❗ **„Vertraglich" ist hier neu und die praktisch wichtigere
+Hälfte.** 📐 *Eigene Einordnung:* **Ein Zuwendungsbescheid begründet eine Bindung des Landes. Trägt die
+Formulierung, dann unterscheiden sich drei Arten von Positionen deutlich:**
+
+| Art der Position | 📐 Erwartbare Behandlung |
+|---|---|
+| **Bewilligt, Zuwendungsbescheid liegt vor** | 📐 **am besten gesichert** — 👉 **Bescheid mit Datum und Aktenzeichen in der Anmeldung nennen.** Konkret: die **vier Stadtwerke-Bescheide**, **REVIER-2038-Mittel für Stufe 1 der Fernwärme**, **STARK V**, die **KInvFG-Vorhaben** |
+| **Beantragt, nicht bewilligt** | 📐 **nicht gesichert** — eine Bewilligung wäre eine neue Ausgabeentscheidung. Konkret: **Städtebauförderungsantrag**, **etwaiger Ausgleichsstock-Antrag 2027** |
+| **Geplant, nicht beantragt** | ❌ **nicht einplanen** |
+
+❗ **Das verändert nicht die Höhe der Anmeldung, sondern ihre Begründungsstruktur — und in der
+vorläufigen Haushaltsführung ist die Begründungsstruktur das Entscheidende.** 👉 **Vorher den Wortlaut
+des Art. 94 Verf LSA heranziehen: eine Viertelstunde, und sie entscheidet über die Tragfähigkeit der
+ganzen Argumentation.**
+
 👉 **Verfahrensregel ab 10.12.2026: Bei Fundstellen zur Landespolitik zuerst auf das Datum sehen. Der
 08.12.2026 ist eine Zäsur — eine Fundstelle, die Michael Richter als Finanzminister nennt, ist nicht
 falsch, sondern älter als der Regierungswechsel.**
@@ -1796,7 +1833,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 10.12.2026)
+## Laufende lokale Vorgänge (Stand 11.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2383,6 +2420,31 @@ auffindbar.** 📐 **Daraus folgen genau zwei Möglichkeiten, und beide sind erh
 2. ❗❗ **Es hat seit dem 23.06.2026 keine Sitzung gegeben.** 📐 *Dann wäre die Zustimmungsfrist zum
    Kreisumlage-Vergleich (Anfang November 2026) ohne Ratsbeschluss verstrichen, und die Verrechnung von
    rund 8,34 Mio. € im Haushaltsjahr 2027 stünde in Frage.*
+
+❗❗ **Die Bekanntmachungsregel der Stadt ist belegt (neu am 11.12.2026) — und damit wird die offene
+Frage zu einer Rechtsfrage.** ✅ **Nach einer Fundstelle der Stadt selbst werden Tagesordnung, Zeit und
+Ort der Sitzungen des Stadtrates und der Ausschüsse auf der Website der Stadt veröffentlicht und in
+Schaukästen ausgehängt.**
+
+📐 **Die beiden Varianten vom 06.12.2026 bleiben, aber ihre Folgen sind nicht mehr gleichartig:**
+- ❗❗ **Variante 1 — es hat Sitzungen gegeben, die Website-Bekanntmachung fehlt:** **Dann wäre die
+  eigene Bekanntmachungsregel nicht eingehalten.** ⚠️ **Welche Folge das für die Wirksamkeit der dort
+  gefassten Beschlüsse hätte, ist eine Rechtsfrage und in diesem Kontext nicht beantwortbar** — 👉 **ans
+  Rechtsamt, und sie betrifft dann auch einen etwaigen Beschluss zum Kreisumlage-Vergleich.**
+- 📐 **Variante 2 — es hat seit dem 23.06.2026 keine Sitzung gegeben:** **Dann ist die Bekanntmachung in
+  Ordnung, und die Zustimmungsfrist zum Vergleich ist ohne Ratsbeschluss verstrichen.**
+
+❗ **Hier wird kein Versäumnis unterstellt.** 📐 **Der Punkt ist: Dieses Profil kann von außen nicht
+unterscheiden, welche Variante zutrifft — es kann aber feststellen, dass die Unterscheidung rechtlich
+erheblich ist und nicht bloß eine Frage der Aktualität einer Webseite.**
+
+❗ **Neue Teilfrage, die der Treffer offen lässt: Sieht die Regel die Website-Veröffentlichung und den
+Schaukastenaushang ergänzend oder alternativ vor?** 📐 **Davon hängt ab, ob eine fehlende
+Website-Bekanntmachung überhaupt ein Mangel ist.**
+
+⚠️ **Nicht zitierfähig:** Eine Kopie des Amtlichen Mitteilungsblatts auf einem kommerziellen
+Dokumentenportal (`docplayer.org`). 📐 **Eine unkontrollierte Drittkopie eines Amtsblatts ist keine
+Bekanntmachung.** 👉 **Nur die Seiten der Stadt verwenden.**
 
 ❗❗ **Prüfstein vom 08.12.2026, der die Einschätzung vom 07.12.2026 zurücknimmt.** Die Suche hat eine
 **Allgemeinverfügung der Stadt über die Zulassung der Sonntagsöffnung „aus Anlass des Kupferfestes
@@ -3017,6 +3079,31 @@ stecken kann.** 👉 **Die Liquiditätsvorsorge für den Einmalbetrag bleibt der
 Vorsorgeposten; Instrument § 105 Abs. 1 KVG LSA.** ✅ **Und die Stadt hat jetzt eine zitierfähige Quelle
 dafür.**
 
+### Verbandsweg: Die Spitzenverbände kündigen eigene Gesetzesvorschläge an (neu am 11.12.2026)
+
+| Befund | Status |
+|---|---|
+| ✅ **Die kommunalen Spitzenverbände fordern eine jährliche „Heimatmilliarde" ab dem Landeshaushalt 2027 und kündigen eigene Gesetzesvorschläge an** — Pressemitteilung vom **28.10.2026** | ✅ **bekannte Forderung, neu ist die Ankündigung eigener Entwürfe** |
+| ❗❗ **Sie wollen nicht auf Vorhaben der Landesregierung warten; dafür richten sie ein Verfahren ein, das sich ausdrücklich an sämtliche Landtagsfraktionen richtet** | ✅ |
+| ✅ **Das Verfahren ergänzt die bestehende Konsultationsvereinbarung mit der Landesregierung** | ✅ **Begriff in diesem Profil neu** |
+| ✅ **Begründung: Rekorddefizit der Kommunen 2024; Nachbesserungen beim kommunalen Finanzausgleich** | ✅ |
+| ✅ **Primärquelle: Verbandsinformationen des Städte- und Gemeindebundes Sachsen-Anhalt** (`kommunales-sachsen-anhalt.de`) | ✅ **als laufend zu beobachtende Fundstelle aufgenommen** |
+
+📐 **Warum die Minderheitslage diesen Weg aufwertet:** ⚠️ **Die Landesregierung hat keine Mehrheit und
+braucht für den Haushalt Stimmen anderer Fraktionen.** **Ein Verfahren, das sich an sämtliche Fraktionen
+richtet und nicht nur an die Regierung, trifft damit auf eine Lage, in der einzelne Fraktionen mehr
+Gewicht haben als in einer Koalitionsmehrheit.** 📐 **Zugespitzt: Der Verbandsweg war bisher der
+langsamere neben dem Regierungsweg; seit dem 08.12.2026 ist er möglicherweise der schnellere.**
+❗ **Einschätzung, keine Prognose** — ❌ **ob und wann Entwürfe eingebracht werden, ist offen.**
+
+👉 **Drei Schritte für die Stadt, die kein Geld kosten:** (1) **Prüfen, ob und über welchen Verband die
+Stadt eingebunden ist und ob eine Mitwirkungsmöglichkeit zum angekündigten Verfahren eröffnet ist.**
+(2) **Die eigenen belegten Zahlen auf einer Seite zusammenfassen** — Umlagesatz 40 %, HKS bis 2034,
+Klagehistorie mit zwei gewonnenen Verfahren, Kita-Befristungen, auslaufende Landesleistungen.
+📐 **Hettstedt ist für diesen Weg ein überdurchschnittlich gut dokumentierter Fall.** (3) **Die
+Verbandsinformationen laufend verfolgen — dort taucht ein Entwurf zuerst auf, nicht in der
+Nachrichtenlage.**
+
 ### „Heimatmilliarde" — die bezifferte FAG-Position der Spitzenverbände
 
 ✅ **Die kommunalen Spitzenverbände fordern eine zusätzliche Milliarde Euro jährlich aus dem
@@ -3178,7 +3265,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 10.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 11.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
