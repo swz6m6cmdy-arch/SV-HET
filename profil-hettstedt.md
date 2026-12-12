@@ -1833,7 +1833,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 11.12.2026)
+## Laufende lokale Vorgänge (Stand 12.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1905,7 +1905,31 @@ Beratungstermin auffindbar".**
 | ⚠️ **Über die Verlängerung der Geschwisterregelung soll „in den Plenarsitzungen am 15. Dezember 2026" entschieden werden** | ⚠️ **Sekundärportal, Einzelfundstelle, kein amtlicher Tagesordnungsbeleg — aber der erste Termin überhaupt** |
 | ⚠️ **Dem Parlament liegt ein Vorschlag für eine Verlängerung bis Dezember 2028 vor** | ✅ **deckt sich mit Drs. 9/44 (Enddatum 31.12.2028) und dem gemeinsamen Antrag von AfD und BSW** |
 | ✅ **Alle Fraktionen haben eine Verlängerung beantragt, unterschiedlich in Finanzierung und Dauer; die Linke bis Ende 2031** | ✅ **bestätigt den Stand vom 17./18.11.2026** |
-| ⚠️ **„Die CDU wollte die Frist um ein Jahr nach hinten schieben"** | ❗ **Widerspruch zum eigenen Stand: Hier steht für die CDU seit dem 17.11.2026 das Enddatum 31.12.2028, also zwei Jahre.** 📐 **Zwei Lesarten — die Fundstelle ist unpräzise, oder der Antrag wurde geändert. Mit der amtlichen Drucksache zu klären** |
+| ❗ **„Die CDU wollte die Frist um ein Jahr nach hinten schieben"** | ✅ **Am 12.12.2026 durch eine zweite, unabhängige Fundstelle bestätigt.** ❗ **Damit ist der eigene Stand „CDU: 31.12.2028" zweifelhaft und ab heute als streitig geführt; mit der amtlichen Drucksache zu klären** |
+
+✅ **Auflösung des Widerspruchs vom 10.12.2026 (am 12.12.2026).** 📐 **Beide Angaben treffen zu, nur für
+verschiedene Fraktionen: „ein Jahr" ist die CDU-Position; „31.12.2028" ist das Enddatum des beschlossenen
+Antrags von AfD und BSW und der Drs. 9/44.** ❗ **Es war keine widersprüchliche Quelle, sondern eine
+Verwechslung von Antragsteller und Inhalt — und zwar in diesem Profil.**
+
+✅ **Vollständige Fraktionslage, belegt am 12.12.2026:**
+
+| Fraktion | Gewünschte Verlängerung |
+|---|---|
+| **CDU** | ⚠️ **um ein Jahr** |
+| **SPD** | ⚠️ **um ein Jahr, bis Ende 2027** — in diesem Profil neu |
+| **Die Linke** | ✅ **bis Ende 2031** |
+| **AfD und BSW** | ✅ **Fortführung im KiFöG und darüber hinaus: vollständige Beitragsfreiheit ab 2029** |
+| **Alle sechs Fraktionen** | ✅ **einig, dass die Geschwisterregelung bleiben soll; Unterschiede nur in Dauer und Finanzierung** |
+
+📐 **Folge für die Planung der Stadt, und beides gilt gleichzeitig:** **Die Wahrscheinlichkeit, dass es ab
+Januar überhaupt keine Landesregelung gibt, ist geringer als die Terminlage vermuten lässt — ein Gegner
+der Verlängerung ist in keiner Fraktion belegt.** ❗ **Aber Einigkeit über das Ziel ersetzt keinen
+Beschluss, und drei Tage vor dem Plenum liegt weder eine amtliche Tagesordnung vor noch eine Bestätigung,
+dass der Punkt aufgerufen wird.** 👉 **Beide Satzungsfassungen bleiben fertigzustellen; der Schwerpunkt
+liegt auf der Fassung mit Landesermäßigung, weil sie den Bestand fortschreibt.** ❗ **Die 105
+Sprachförderstellen sind von dieser Einigkeit nicht erfasst — dazu gibt es weiter nur eine
+Einzelfundstelle und keine Aussage einer Fraktion.**
 | ✅ **Die Landtagsseite führt eine eigene Seite „Geschwisterbonus soll weiter bleiben" zu den Kita-Gebühren** | ✅ **amtliche Primärquelle, Einstieg für die Verifikation** |
 
 ❗❗ **Neuer Posten, bisher nicht geführt: Zum 31.12.2026 endet auch die Finanzierung von 105
@@ -2420,6 +2444,42 @@ auffindbar.** 📐 **Daraus folgen genau zwei Möglichkeiten, und beide sind erh
 2. ❗❗ **Es hat seit dem 23.06.2026 keine Sitzung gegeben.** 📐 *Dann wäre die Zustimmungsfrist zum
    Kreisumlage-Vergleich (Anfang November 2026) ohne Ratsbeschluss verstrichen, und die Verrechnung von
    rund 8,34 Mio. € im Haushaltsjahr 2027 stünde in Frage.*
+
+❗❗ **Auflösungsversuch am 12.12.2026 — eine Indizienkette aus bereits vorhandenem Material.**
+
+| Schritt | Beleglage |
+|---|---|
+| **1.** Die Stadt führt auf der Bekanntmachungsseite eine **Allgemeinverfügung über die Zulassung der Sonntagsöffnung „aus Anlass des Kupferfestes Hettstedt und des Weihnachtsmarktes der Stadt Hettstedt"** | ✅ **Fundstelle der Stadt, gefunden am 08.12.2026**; ⚠️ **Datum nicht erkennbar** |
+| **2.** Das **Kupferfest 2026 fand am 17./18.10.2026** statt | ⚠️ **eigener Stand vom 11.10.2026 (Sperrungsankündigung)** |
+| **3.** Der **Weihnachtsmarkt 2026 läuft bis 23.12.2026** | ✅ **neu belegt am 12.12.2026 über die Startseite der Stadt** |
+| **4.** Eine Verfügung zur Sonntagsöffnung ergeht **vor** dem Anlass; nennt sie beide Anlässe in einem Dokument, bezieht sie sich auf **ein Kalenderjahr** | 📐 **eigene Ableitung** |
+
+📐 **Daraus folgt mit hoher Wahrscheinlichkeit: Die Verfügung ist im Herbst 2026 ergangen, also nach dem
+23.06.2026, und die Bekanntmachungsseite ist danach fortgeschrieben worden.** ❗❗ **Damit wird Variante 2
+die wahrscheinlichere: Seit dem 23.06.2026 ist keine Sitzung des Stadtrates auf der Website
+bekanntgemacht worden.** 📐 **Trifft das zu, ist die Zustimmungsfrist zum Kreisumlage-Vergleich — Anfang
+November 2026 — ohne Ratsbeschluss verstrichen, und die Verrechnung von rund 8,34 Mio. € im
+Haushaltsjahr 2027 steht in Frage.**
+
+⚠️ **Drei Einschränkungen, die die Kette nicht trägt, und sie gelten ausdrücklich:**
+1. ⚠️ **Das Datum der Verfügung ist nicht belegt; sie könnte mehrjährig gefasst sein** — dann fällt
+   Schritt 4 weg.
+2. ❗❗ **„Keine bekanntgemachte Sitzung" ist nicht „keine Sitzung".** **Sieht die Bekanntmachungsregel
+   Website und Schaukasten *alternativ* vor, kann es ordnungsgemäß nur im Schaukasten angekündigte
+   Sitzungen gegeben haben — dann führt die Kette in die Irre.**
+3. 📐 **Nichtöffentliche Sitzungsteile und Eilentscheidungen erscheinen ohnehin anders oder nicht.**
+
+👉 **Eine einzige Angabe entscheidet: Von wann ist die Allgemeinverfügung, und gilt sie nur für 2026?**
+❗ **Diese Schlussfolgerung ist Indizienlage, kein Beleg, und wird hier nicht als Tatsache behandelt** —
+📐 **sie ist aber der Grund, warum eine Frage, die im Rathaus Minuten kostet, hier seit sieben Tagen an
+erster Stelle steht: Es geht um einen siebenstelligen Betrag.**
+
+✅ **Beinahe-Fehltreffer, dokumentiert am 12.12.2026.** Ein Treffer **„Tagesordnung Stadtratssitzung
+Dezember" vom 11.12.2026** erschien in einer Hettstedt-Suche. ❌ **Er betrifft die Wählergemeinschaft
+„die Aktiven" in Immenstadt im Allgäu** (Sitzung 17.12.2026; Erdgasbeschaffung, Parkgebührenordnung,
+Hundehaus im Tierheim). 📐 **Siebter dokumentierter Verwechslungsfall und der gefährlichste: Datum, Titel
+und Suchkontext passten alle. Nur die Herkunftsprüfung hat verhindert, dass eine Tagesordnung des
+Stadtrates Hettstedt behauptet wird, die es nicht gibt.**
 
 ❗❗ **Die Bekanntmachungsregel der Stadt ist belegt (neu am 11.12.2026) — und damit wird die offene
 Frage zu einer Rechtsfrage.** ✅ **Nach einer Fundstelle der Stadt selbst werden Tagesordnung, Zeit und
@@ -3116,6 +3176,37 @@ der Größenordnung einer kompletten kommunalen Steuerkraftposition** (Hettstedt
 Kommune, Indikatorjahr 2023). 👉 **Über den Verband unterstützen — und im eigenen Haushalt 2027 nicht
 einplanen: eine Verbandsforderung ohne Haushaltsentwurf ist keine Einnahmeerwartung.**
 
+### ❗❗ Städtebauförderung 2027: zwei Ebenen, die zu trennen sind (neu am 12.12.2026)
+
+✅ **Die Verwaltungsvereinbarung Städtebauförderung 2026/2027 zwischen Bund und Ländern liegt vor und ist
+als PDF veröffentlicht** *(Primärquelle `staedtebaufoerderung.info`, in diesem Profil neu)*.
+
+| Ebene | Stand |
+|---|---|
+| **Bund–Länder: Verwaltungsvereinbarung 2026/2027** | ✅ **liegt vor** — die Bundesmittel für das Programmjahr 2027 sind auf dieser Ebene geregelt |
+| **Land: Verpflichtungsermächtigung im Landeshaushalt** | ❗ **nicht freigegeben** — ⚠️ **und mit der vorläufigen Haushaltsführung ab 01.01.2027 ist offen, wann das geschieht** |
+
+📐 **Praktische Folge: Dass die Bundesebene geregelt ist, hilft der Stadt nicht, solange das Land die
+Mittel nicht binden kann.** 👉 **Die Frage ans Landesverwaltungsamt ist deshalb neu zu fassen: nicht
+„gibt es Städtebauförderung 2027?", sondern „kann über Anträge für das Programmjahr 2027 in der
+vorläufigen Haushaltsführung des Landes beschieden werden — und wenn nicht, ab wann?"** 📐 **Dieselbe
+Unterscheidung wie beim Maßstab „gesetzlich oder vertraglich verpflichtet": Eine Bewilligung ist eine
+neue Ausgabeentscheidung.**
+
+⚠️ **Drei Anteile für Sachsen-Anhalt in der Vereinbarung: 4,880 %, 6,806 % und 6,155 %** — **die Zuordnung
+ist aus dem Treffer nicht erkennbar.** 📐 **Naheliegende Vermutung: die drei Programmbereiche seit dem
+Programmjahr 2020 („Lebendige Zentren", „Sozialer Zusammenhalt", „Wachstum und nachhaltige
+Erneuerung").** ⚠️ **Vermutung, keine Angabe der Quelle.** ❌ **Keiner der drei Werte wird verwendet; die
+Regel vom 03.12.2026 gilt — mehrere Prozentsätze zuerst auf ihre Bezugsgröße prüfen, nicht verrechnen.**
+👉 **Verwertbar ist nur die Prüffrage: In welchem Programmbereich wäre ein Vorhaben der Stadt
+anzumelden?** 📐 **Nach der Aufhebung des Sanierungsgebiets Ortskern am 13.12.2022 keine rhetorische
+Frage.**
+
+✅ **Außerdem: Die Förderübersicht für Kommunalakteure liegt in einer Fassung „Stand Dezember 2025" vor**
+— ein Jahr neuer als die am 07.12.2026 gefundene Oktober-2025-Fassung. ⚠️ **EFRE-Stadtentwicklung:
+jährliche Bewerbungsfrist 30.11., zweistufiges Verfahren** *(Einzelfundstelle, privates Projekt, nicht
+zitierfähig — nur als Hinweis)*.
+
 ### ❗ Verpflichtungsermächtigung Städtebauförderung 2027 nicht freigegeben
 
 ✅ **Die Oberbürgermeisterinnen und Oberbürgermeister sowie Bürgermeisterinnen und Bürgermeister der
@@ -3265,7 +3356,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 11.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 12.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
