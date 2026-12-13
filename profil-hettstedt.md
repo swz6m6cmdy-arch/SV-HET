@@ -1601,6 +1601,33 @@ Konfliktfeld mit unmittelbarer Haushaltswirkung für Hettstedt:
   erfolgreich auf **Rückzahlung samt Zinsen** geklagt — der Kreis hatte die **Finanzkraft der
   Städte bei der Festsetzung nicht hinreichend abgewogen**. Ein **OVG-Beschluss vom 26.05.**
   ⚠️ (Jahr nicht eindeutig belegt) wies die Berufung zurück; die Urteile sind **rechtskräftig**.
+
+  ✅ **Amtliche Primärquelle, ausgewertet am 13.12.2026: Pressemitteilung des Verwaltungsgerichts Halle
+  vom 28.06.2023.** **Erfolgreich klagten Lutherstadt Eisleben, Sangerhausen, Hettstedt und Wallhausen;
+  der Kreis hatte die Umlagesätze rechtswidrig zu hoch festgesetzt, zu Lasten der Gemeinden; betroffen
+  die Haushaltsjahre 2018 und 2020.** ❗❗ **Neu: Für das Haushaltsjahr 2020 waren weitere 13 Klagen
+  anderer Gemeinden gegen die Kreisumlage anhängig, zu entscheiden im schriftlichen Verfahren.**
+
+  ❗❗ **Die Rechtsfolge eines Erfolgs ist jetzt belegt — der wichtigste neue Baustein des Vorgangs.**
+  ⚠️ Nach der **Mansfeller Zeitung (Dezember 2023)** *(Lokalmedium, Einzelfundstelle, an der Primärquelle
+  zu prüfen)* musste der Kreis **alle Kreisumlagebescheide für 2023 und die bereits beschlossenen für
+  2024 aufheben und für beide Jahre neu bescheiden**; der Kreis hat die **Zulassung der Berufung**
+  beantragt; ⚠️ ein Kreisvertreter erklärte, die **erzwungene Senkung** bedeute, der Kreis könne seine
+  gesetzlichen Pflichtaufgaben nicht mehr erfüllen.
+  👉 **Für die Ratsvorlage zur Umlage 2027 ist das der entscheidende Absatz: nicht „die Stadt hat zweimal
+  gewonnen", sondern „ein Erfolg führt zur Aufhebung und Neubescheidung — auch für ein bereits
+  beschlossenes Jahr".** 📐 **Das ist der Unterschied zwischen einem Prozessrisiko und einer
+  Prozessaussicht.**
+
+  ⚠️ **Zahlenwiderspruch, nicht aufgelöst (13.12.2026):** Das Lokalmedium zum Vergleich spricht von
+  **„den meisten der 54 seit 2017 anhängigen Klageverfahren"**; dieser Kontext führt **zwölf
+  Klageverfahren**. 📐 **Naheliegende Auflösung, als Vermutung: Die zwölf sind die Verfahren des
+  Vergleichs (vier Kommunen, 2018–2021), die 54 alle Kreisumlageverfahren seit 2017 über sämtliche
+  umlagepflichtigen Gemeinden — dafür spricht der neue Befund mit 13 weiteren Klagen allein für 2020.**
+  ❗ **Trifft das zu, ist die Tragweite des Vergleichs größer als bisher geführt, und die Frage nach einer
+  Verzichts- oder Rechtsfriedensklausel wird wichtiger.** ❌ **Keine der beiden Zahlen wird verwendet,
+  bevor der Vergleichstext vorliegt — dieser ist damit hochgestuft: Er entscheidet über die
+  Klagefähigkeit 2027.**
   Rückzahlung **rund 16 Mio. € plus Zinsen** ⚠️, eine zweite Fundstelle nennt **16,8 Mio. €**
   — ✅ **Widerspruch am 20.10.2026 aufgelöst: Die Zahlen zählen Verschiedenes.** **16,8 Mio. €** sind die Überweisungen an **zwei** Städte (Hettstedt und Sangerhausen), **20,3 Mio. €** dieselbe Runde zuzüglich **Lutherstadt Eisleben** ⚠️. **Für die Verfahren zu 2018 und 2020 standen Umlagen von knapp 30 Mio. € im Streit**; tragender Urteilsgrund war, dass die **finanzielle Mindestausstattung der Gemeinden nicht ausreichend berücksichtigt** wurde. **In Vorlagen darf keine dieser Summen als „Rückzahlung an Hettstedt“ erscheinen** — maßgeblich ist der eigene Zahlungseingang aus den Akten. Der Kreis hatte sich im
   April als **faktisch zahlungsunfähig** bezeichnet; gezahlt wurde erst **mit Hilfe eines
@@ -1833,7 +1860,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 12.12.2026)
+## Laufende lokale Vorgänge (Stand 13.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1896,6 +1923,60 @@ zweistellig in Prozent sein kann, wenn die Landesregelung wegfällt.**
 ⚠️ **Zur Rechtsprechung ausdrücklich:** Zu verwaltungsgerichtlichen Entscheidungen über Kita-Beitragskalkulationen in Sachsen-Anhalt ist **nichts auffindbar** — **das heißt nicht, dass es keine gibt**; die Recherche erreicht die Entscheidungsdatenbanken nicht. Über das Rechtsamt prüfen.
 
 ## KiFöG-Nachfolge: Gesetzgebungslage (neu aufgenommen am 24.10.2026)
+
+❗❗ **AMTLICH AM 13.12.2026: Das Kinderförderungsgesetz steht bislang NICHT auf der Tagesordnung des
+Dezemberplenums.**
+
+| Befund | Status |
+|---|---|
+| ❗❗ **Der Landtag tagt am 15. und 16. Dezember 2026 — an zwei Tagen, nicht an drei** | ✅ **amtliche Landtagsseite „Plenarjahr 2026 endet mit zwei Sitzungstagen"** |
+| ✅ **Bislang 21 Tagesordnungspunkte: eine Regierungserklärung, drei Aktuelle Debatten, Wahlen zum Landesverfassungsgericht; darunter eine von der AfD beantragte Aktuelle Debatte zum angekündigten „Sparkurs" mit Erwiderung der SPD** | ✅ |
+| ❗❗ **Das Kinderförderungsgesetz wird auf dieser Seite nicht genannt** | ✅ |
+| ✅ **Das KiFöG stand auf der Novembertagesordnung (18./19.11.2026) als erster Punkt am Mittwoch** | ✅ **bestätigt den Stand vom 18.11.2026** |
+| ⚠️ **„Bislang 21 Punkte"** | ⚠️ **eine Tagesordnung kann ergänzt, ein Gesetzentwurf in zweiter Beratung nachgemeldet werden** |
+
+❗ **Selbstkorrektur, und sie betrifft die am 11.12.2026 gewichtete Quelle.** Am 11.12. stand hier: Eine
+Fundstelle nannte zwei Sitzungstage, eine andere Fassung derselben Beratungsseite drei — und die
+Drei-Tage-Fassung wurde als die vollständigere gestützt. **Die amtliche Seite sagt: zwei Sitzungstage.
+Die verworfene Angabe war die richtige.** 👉 **Verfahrensregel ab 13.12.2026: Bei Terminangaben wird die
+amtliche Seite gesucht, bevor zwischen Sekundärfassungen gewichtet wird — die Gewichtung war am 11.12.
+überhaupt nicht nötig.** ❗ **Folge: Die Angabe „21./22.01.2027" stammt aus derselben Quelle und ist ab
+heute als ungeprüft geführt.**
+
+❗❗ **Umkehr der Gewichtung vom 12.12.2026 — und sie ist für die Satzungsarbeit entscheidend.** Am 12.12.
+stand hier, die Fassung „mit Landesermäßigung" sei die wahrscheinlichere, weil alle sechs Fraktionen die
+Verlängerung wollen. **Für die Absicht gilt das weiter; für den Stichtag nicht:**
+
+| Schritt | Lage |
+|---|---|
+| **Letzter Sitzungstag des Jahres** | **16.12.2026** |
+| **KiFöG auf der Tagesordnung** | ❗❗ **bislang nicht** |
+| **Nächster Plenartermin** | ⚠️ **21./22.01.2027, ungeprüft — in jedem Fall nach dem Stichtag** |
+| **Auslaufen der erweiterten Geschwisterregelung** | **31.12.2026** |
+
+📐 **Ohne Tagesordnungspunkt kein Beschluss. Eine Verlängerung käme damit erst im Januar — rückwirkend.**
+📐 *Zur Rückwirkung, als Einordnung und nicht als Rechtsauskunft:* **Eine begünstigende rückwirkende
+Regelung ist grundsätzlich denkbar; sie hilft der Stadt am 1. Januar aber nicht, weil die Beiträge nach
+der dann geltenden Satzung erhoben werden.** 👉 **Die Fassung *ohne* Landesermäßigung ist die, die am
+01.01.2027 gebraucht wird — auch wenn das Land später rückwirkend verlängert. Beide Fassungen bleiben
+nötig; der Schwerpunkt verschiebt sich.**
+
+❗ **Drei Fragen, die in dieselbe Vorlage gehören:**
+1. ❗❗ **Wie werden die Beiträge für Januar erhoben, wenn die Landesregelung am 01.01. nicht gilt — und
+   wie wird korrigiert, wenn sie im Januar rückwirkend in Kraft tritt?** *(Eigenbetrieb, Rechtsamt)*
+2. ❗❗ **Braucht die Stadt für den Nachvollzug einer rückwirkenden Landesregelung einen eigenen
+   Satzungsbeschluss, und wie lange dauert er mit Bekanntmachung?** *(Rechtsamt, Hauptamt)*
+3. ❗ **Kann die Erhebung für Januar ausgesetzt oder gestundet werden?** *(Kämmerei, Rechtsamt)*
+   📐 *Die unangenehmste Frage: Eine Aussetzung verschiebt kalkulierte Einnahmen — genau der Punkt, an
+   dem das Jugendamt des Landkreises 2015 widersprochen hat. Sie ist trotzdem zu stellen, weil die
+   Alternative ist, Beiträge zu erheben, die drei Wochen später zurückzuzahlen wären.*
+
+❗ **Nebenbefund mit eigener Bedeutung: Auf der Tagesordnung stehen Wahlen zum Landesverfassungsgericht.**
+📐 **Für eine kommunale Verfassungsbeschwerde ist das Landesverfassungsgericht die erste Station — seine
+Besetzung wird am 15./16.12.2026 verhandelt.** ⚠️ Zahl und Zuschnitt der Wahlen nicht erkennbar.
+👉 **Beobachtungspunkt, kein Handlungsbedarf.** ❗ **Und: Die Regierungserklärung ist der erste Anlass, bei
+dem die neue Landesregierung sich zu Haushalt 2027 und kommunalem Finanzausgleich äußern wird** —
+👉 **Plenarprotokoll abwarten.**
 
 ❗❗ **Erstmals ein Entscheidungstermin belegt (neu am 10.12.2026) — nach 22 Tagen mit dem Vermerk „kein
 Beratungstermin auffindbar".**
@@ -3356,7 +3437,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 12.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 13.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
