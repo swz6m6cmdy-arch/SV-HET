@@ -1860,7 +1860,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 13.12.2026)
+## Laufende lokale Vorgänge (Stand 14.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1924,6 +1924,29 @@ zweistellig in Prozent sein kann, wenn die Landesregelung wegfällt.**
 
 ## KiFöG-Nachfolge: Gesetzgebungslage (neu aufgenommen am 24.10.2026)
 
+❗❗ **Stand am 14.12.2026, einen Tag vor der Sitzung: unverändert keine Bestätigung und keine
+Ergänzungsmeldung.** ❌ **Vierter Tag in Folge nicht auffindbar.** 📐 **Hier endet, was eine Websuche
+leisten kann: Die Tagesordnung einer Plenarsitzung steht am Vortag fest, wird aber nicht als Nachricht
+veröffentlicht, sondern liegt als PDF auf der Landtagsseite.** 👉 **Morgen früh dort aufrufen; fehlt das
+Kinderförderungsgesetz, in der Pressestelle des Landtages oder beim Ausschusssekretariat nach einer
+Ergänzung fragen.** ⚠️ **Ein Treffer „Landtag berät über Geschwisterkindregelung, Energiesperren und
+Klimaschutz" wirkte wie ein Dezember-Befund und betrifft nach Nachprüfung die Novembersitzung.**
+
+✅ **Die Novembersitzung ist am 14.12.2026 amtlich präzise, und das schließt zwei offene Punkte:**
+- ✅ **„TOP 2 a) – c) Entwurf eines Achten Gesetzes zur Änderung des Kinderförderungsgesetzes — Erste
+  Beratung"** — ❗ **damit ist der Punkt „drei oder acht Drucksachen" geklärt: drei Vorlagen unter einem
+  Tagesordnungspunkt, und „Achtes Gesetz" ist die Ordnungszahl des Änderungsgesetzes, keine Anzahl.**
+- ✅ **Mittwoch, 18.11.2026: Prioritätendebatten mit fünfminütigen Redezeiten** zu KiFöG und
+  Geschwisterregelung, **Schutz von Elbe und Saale**, **Schulsozialarbeit**, **Stärkung demokratischer
+  Beteiligung** und **Abschaffung von Energie- und Versorgungssperren**.
+- ✅ **Donnerstag, 19.11.2026: vier Aktuelle Debatten** (Klimaschutz, Kulturkürzungen, GEW,
+  Gen-Z-Proteste) und die **Wahl der Mitglieder des Parlamentarischen Kontrollgremiums**; **14
+  Tagesordnungspunkte** nach der Vorschau.
+📐 **Zwei der fünf Prioritätenthemen betreffen Hettstedt unmittelbar: die Geschwisterregelung und die
+Versorgungssperren, letztere mit Wirkung auf die Stadtwerke.** 👉 **Die Liste ist als Suchraster
+brauchbar: Was im November Prioritätendebatte war, kommt in den Ausschüssen wieder — weshalb die
+Terminübersicht der Ausschusssitzungen hochgestuft wird.**
+
 ❗❗ **AMTLICH AM 13.12.2026: Das Kinderförderungsgesetz steht bislang NICHT auf der Tagesordnung des
 Dezemberplenums.**
 
@@ -1986,7 +2009,11 @@ Beratungstermin auffindbar".**
 | ⚠️ **Über die Verlängerung der Geschwisterregelung soll „in den Plenarsitzungen am 15. Dezember 2026" entschieden werden** | ⚠️ **Sekundärportal, Einzelfundstelle, kein amtlicher Tagesordnungsbeleg — aber der erste Termin überhaupt** |
 | ⚠️ **Dem Parlament liegt ein Vorschlag für eine Verlängerung bis Dezember 2028 vor** | ✅ **deckt sich mit Drs. 9/44 (Enddatum 31.12.2028) und dem gemeinsamen Antrag von AfD und BSW** |
 | ✅ **Alle Fraktionen haben eine Verlängerung beantragt, unterschiedlich in Finanzierung und Dauer; die Linke bis Ende 2031** | ✅ **bestätigt den Stand vom 17./18.11.2026** |
-| ❗ **„Die CDU wollte die Frist um ein Jahr nach hinten schieben"** | ✅ **Am 12.12.2026 durch eine zweite, unabhängige Fundstelle bestätigt.** ❗ **Damit ist der eigene Stand „CDU: 31.12.2028" zweifelhaft und ab heute als streitig geführt; mit der amtlichen Drucksache zu klären** |
+| ✅ **„Die CDU wollte die Frist um ein Jahr nach hinten schieben"** | ✅ **Am 14.12.2026 durch eine dritte unabhängige Fundstelle bestätigt („die CDU hat einen Antrag auf eine einjährige Verlängerung gestellt").** ❗ **Der eigene Stand „CDU: 31.12.2028" ist damit nicht mehr streitig, sondern berichtigt** |
+
+👉 **Verfahrensregel ab 14.12.2026, aus diesem Fehler:** **Wird einer Fraktion eine Zahl zugeschrieben, muss
+die Fundstelle Fraktion und Zahl in einem Satz verbinden. Steht die Zahl nur in der Nähe, wird sie nicht
+zugeordnet.**
 
 ✅ **Auflösung des Widerspruchs vom 10.12.2026 (am 12.12.2026).** 📐 **Beide Angaben treffen zu, nur für
 verschiedene Fraktionen: „ein Jahr" ist die CDU-Position; „31.12.2028" ist das Enddatum des beschlossenen
@@ -2047,7 +2074,7 @@ beschaffen — nicht über Nachrichten.**
 |---|---|---|
 | **Die Linke** | **31.12.2031** (Ende der Wahlperiode) | ✅ eingebracht |
 | **SPD** | ⚠️ **ein Jahr**, also 31.12.2027 | ✅ nach eigenen Angaben eingereicht |
-| **CDU** | **31.12.2028** — zwei Jahre | ✅ **ausdrücklich für das Novemberplenum angekündigt**; familienpolitischer Sprecher **Ronny Kumpf** |
+| **CDU** | ❗ **BERICHTIGT AM 14.12.2026: einjährige Verlängerung** — ❌ **die hier bis zum 12.12.2026 geführte Angabe „31.12.2028, zwei Jahre“ war falsch** | ✅ **drei unabhängige Fundstellen nennen für die CDU eine einjährige Verlängerung.** ✅ Ankündigung für das Novemberplenum und familienpolitischer Sprecher **Ronny Kumpf** bleiben belegt. 📐 **Fehlerursache: Am 17.11.2026 stand eine CDU-Ankündigung in derselben Umgebung wie das Datum 31.12.2028, ohne dass die Quelle beides verbunden hätte — das Datum gehört zum Antrag von AfD und BSW und zur Drs. 9/44** |
 | **AfD** | ⚠️ unbekannt | ✅ eigener Entwurf geplant |
 | **Grüne** | — | ⚠️ hatten sich zum Stand des Berichts nicht geäußert |
 
@@ -2073,7 +2100,7 @@ Zeit, und es bleibt nur die Sitzung 15.–17.12.**
 | **SPD** | **31.12.2027** | reguläre Ermäßigung | Gesetzentwurf |
 | **AfD und BSW gemeinsam** | **31.12.2028** | ✅ **ab 2029 vollständige Beitragsfreiheit** | **gemeinsamer Antrag** |
 | **Die Linke** | **31.12.2031** | — | Gesetzentwurf |
-| **CDU** | ⚠️ am 17.11. mit 31.12.2028 angekündigt | — | ⚠️ **in der Vorschau vom 18.11. nicht erwähnt — Status offen** |
+| **CDU** | ❗ **berichtigt am 14.12.2026: einjährige Verlängerung**, nicht 31.12.2028 | — | ✅ **In der Novembervorschau als „Antrag auf eine einjährige Verlängerung“ belegt** |
 
 ❗ **Die eigentliche Nachricht ist der gemeinsame Antrag.** 📐 *Eigene Rechnung:* **AfD 39 + BSW 5 = 44 von
 83; die Mehrheit liegt bei 42.** → **Ein gemeinsamer Antrag beider Fraktionen hat eine eigene Mehrheit.**
@@ -2598,6 +2625,18 @@ beschlossen (Variante 2). Betrifft sie ein früheres Jahr, bleibt es bei Variant
 Datums zurückzunehmen** — 📐 **eine Allgemeinverfügung zum Weihnachtsmarkt kann nur wenige Wochen alt
 sein, wenn sie das laufende Jahr betrifft.** 👉 **Vierte Frage ans Hauptamt: Von wann ist diese
 Allgemeinverfügung?**
+
+✅ **Praktischer Hinweis vom 14.12.2026: Die städtische Seite „Stadtpolitik" enthält nach einem Treffer
+einen Sitzungskalender und die Bekanntmachungen.** 📐 **Damit ist die Frage „welche Sitzungen seit dem
+23.06.2026?" auch von außen beantwortbar — über eine Seite, die eine Suche nicht ausliest.**
+👉 **Aufrufen, nicht suchen.**
+
+❌ **Achter Verwechslungsfall (14.12.2026):** `klartext.la`, „So tagt der Stadtrat" mit Sitzungen am 14.
+und 18. Dezember — **betrifft Landshut.** ⚠️ **Richtigstellung zum siebten Fall: Der Treffer
+`dieaktiven.de` wurde am 14.12. „Kempten/Oberallgäu" zugeordnet, am 13.12. „Immenstadt im Allgäu".**
+📐 **Immenstadt liegt im Landkreis Oberallgäu, Kempten ist die kreisfreie Nachbarstadt; die Zuordnung mit
+Ortsdetail (Tierheim Immenstadt in Stein) ist die genauere. In beiden Fällen nicht Hettstedt.**
+❗ **Festgehalten, weil auch die Abwehr eines Fehltreffers ungenau sein kann.**
 
 ✅ **Zwei neue Fundstellen (08.12.2026):** eine eigene Seite **„Stadtrat" im Bürgerservice**
 (`hettstedt.de/buergerservice/stadtpolitik/stadtrat/`) — 📐 **der naheliegende Einstieg für
@@ -3437,7 +3476,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 13.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 14.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
