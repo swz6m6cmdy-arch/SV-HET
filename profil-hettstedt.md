@@ -1316,6 +1316,41 @@ Konsolidierungsauflage, die auf Ausgabendisziplin zielt, adressiert damit nicht 
 
 **⚠️ Ausgleichspflicht für den kommunalen *Finanzhaushalt* erst ab 01.01.2028 (Stand 20.10.2026).** Einzelfundstelle (kommunal.de), **nicht am Gesetzestext geprüft**: Die Pflicht zum Ausgleich des kommunalen **Finanzhaushalts** ist auf den **01.01.2028** verschoben und **eng mit der Reform des kommunalen Finanzausgleichs verknüpft**. → **Folge für die Stadt:** Der **Ergebnishaushalt** ist nach KVG LSA ohnehin auszugleichen; betrifft die Neuregelung den **Finanzhaushalt** (Zahlungsmittelsaldo), dann ist der **Haushalt 2027 der letzte vor Inkrafttreten**, und 2027/2028 muss die Anforderung bereits abbilden. **Zwei Prüffragen:** welche Vorschrift des KVG LSA in welcher Fassung gemeint ist und ob die Verschiebung im Gesetz oder nur in einem Entwurf steht; und wie weit der Finanzhaushalt der Stadt heute vom Ausgleich entfernt ist. 📐 *Eigene Einordnung:* **Das Land verschiebt eine kommunale Pflicht, weil die eigene Reform nicht fertig ist** — derselbe Zusammenhang wie bei § 2 Abs. 3 FAG.
 
+❗❗❗ **HAUSHALTSSPERRE DES LANDES, verhängt und jetzt geltend (neu am 15.12.2026).**
+
+| Befund | Status |
+|---|---|
+| ❗❗ **Finanzminister Peter Kurth hat per Erlass eine Haushaltssperre verhängt: nur noch Ausgaben, zu denen das Land verpflichtet ist; vorerst grundsätzlich keine Neueinstellungen** | ✅ **mehrere Fundstellen** |
+| ✅ **Begründung: Dem Land fehlt absehbar Geld im laufenden Jahr** | ✅ |
+| ✅ **Nach Kritik an der Betroffenheit von Bildung und Polizei Ausnahmen angekündigt; zuerst 40 Referendare, deren Vereidigung anstand** | ✅ |
+| ✅ **Die Linke prüft eine Klage (Eva von Angern); die Grünen sprechen vom „ganz großen Stillstand"** | ✅ |
+| ⚠️ **Nach einer Aggregatorquelle reiche ein Regierungsbeschluss nicht aus, der Landtag müsse zustimmen** | ⚠️ **ungeprüfte Rechtsbehauptung** |
+| ⚠️ **Kurth wird hier als „parteilos" bezeichnet, am 09.12.2026 lag „früher CDU-Finanzsenator in Berlin" vor** | ⚠️ **kein zwingender Widerspruch; festzuhalten** |
+
+❗❗ **Das ist mehr als die hier seit dem 15.11.2026 geführte vorläufige Haushaltsführung: Es gibt zwei
+Regime hintereinander — eine Haushaltssperre im laufenden Jahr 2026 und ab 01.01.2027 die vorläufige
+Haushaltsführung. Die Einschränkung beginnt nicht zum Jahreswechsel, sie läuft bereits.**
+
+👉 **Wirkung auf die Vorgänge der Stadt und des Kreises:**
+
+| Vorgang | 📐 Wirkung |
+|---|---|
+| ❗❗ **Bedarfszuweisungsantrag des Landkreises über 20,2 Mio. €** ⚠️ | 📐 **Ermessensleistung des Landes — unter einer Haushaltssperre wird die Bewilligung unwahrscheinlicher.** ❗❗ **Bleibt sie aus, steigt der Druck auf die Kreisumlage 2027; die Sperre wirkt über den Kreis auf die Stadt** |
+| ❗ **Städtebauförderung, Programmjahr 2027** | 📐 **Die Verpflichtungsermächtigung war schon nicht freigegeben; eine Sperre macht die Freigabe im laufenden Jahr nicht wahrscheinlicher** |
+| ❗ **Ausgleichsstock-Antrag 2027** | 📐 **ebenfalls Ermessensleistung** |
+| ⚠️ **REVIER 2038, laufende Bewilligungen** | 📐 **Bewilligte Vorhaben sind Bindungen; die Sperre trifft nach ihrer Formulierung vor allem neue Ausgabeentscheidungen** |
+| ✅ **FAG-Zuweisungen** | ✅ **gesetzliche Verpflichtungen — nach der Formulierung nicht betroffen** |
+
+📐 **Damit bewährt sich die am 11.12.2026 eingeführte Sortierung bewilligt / beantragt / geplant — sie ist
+ab jetzt nicht mehr Vorsorge für 2027, sondern die geltende Lage.** 👉 **Für jede beantragte, nicht
+bewilligte Landesposition ist zu klären, ob über sie noch 2026 entschieden werden sollte.**
+
+⚠️ **Dazu, ohne eigene Bewertung:** **Siegmund hat angekündigt, dass „in der kommenden Woche" die
+Kündigung der Medienstaatsverträge auf der Tagesordnung stehe** *(Termin unklar; eine Fundstelle nennt
+Ende 2029, der Text bricht ab)*. **Die erste Regierungserklärung ist für den 15.12.2026 angekündigt;
+erwartet werden das Hundert-Tage-Programm und die Medienpolitik.** 👉 **Für die Stadt ist daran nur eine
+Frage erheblich: ob und wann ein Haushaltsentwurf 2027 kommt.**
+
 ❗❗ **Fortschreibung am 10.12.2026: Der Horizont reicht weiter als ein Quartal.**
 
 | Befund | Status |
@@ -1860,7 +1895,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 14.12.2026)
+## Laufende lokale Vorgänge (Stand 15.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2538,6 +2573,45 @@ Beitragserhebung.
 **Überörtliche Prüfung nach § 137 KVG LSA — die zweite Einwohnerschwelle im Landesrecht (Stand 19.10.2026).** Die überörtliche Prüfung liegt beim **Landesrechnungshof** für Gemeinden mit **mehr als 20.000 Einwohnern** sowie für **Zweckverbände**; bis **30.06.2024** lag die Schwelle bei **25.000** ⚠️. **Hettstedt liegt mit 12.626 Einwohnern deutlich darunter** — die überörtliche Prüfung bleibt damit ⚠️ voraussichtlich beim **Rechnungsprüfungsamt des Landkreises**; zu bestätigen. ⚠️ **Nicht belegt ist, was die Änderung des KVG LSA vom 17.12.2025 (GVBl. LSA S. 834) inhaltlich geändert hat** — die konsolidierten Fassungen führen sie als letzte Änderung, ohne den Gegenstand zu nennen; nach der Zeitangabe gehört die Absenkung auf 20.000 **nicht** dazu, sondern zu einer Änderung von 2024. ⚠️ Ein Fachbeitrag vom Juni 2026 spricht von einer **erheblichen Ausweitung der Prüfungskompetenzen des Landesrechnungshofes**. Hintergrund: Landtagsantrag **Drs. 8/1841** (07.11.2022) wollte die Prüfung kleinerer Gemeinden aus eigener Initiative ermöglichen und hielt fest, dass **89 % der Gemeinden** des Landes damals nicht geprüft werden konnten.
 → **Warum das für die Stadt zählt:** Die Stadt selbst steht unter der Schwelle, **ihre Zweckverbände offenbar unabhängig von ihrer Größe nicht**. 📐 *Eigene Einschätzung, keine Quelle:* Eine Prüfungsmitteilung des Landesrechnungshofes an einen Zweckverband kann über die Verbandsumlage schneller im städtischen Haushalt landen als jede Prüfung der Stadt selbst. **Und die Einordnung aus der Korrektur vom 18.10. gilt doppelt: Einwohnerzahlen entscheiden in Sachsen-Anhalt nicht nur über Geld (Hauptansatzstaffel des FAG), sondern über Zuständigkeiten.**
 
+## Umsatzsteuer auf kommunale Gebühren ab 01.01.2027 (neu aufgenommen am 15.12.2026)
+
+**Dieser Kontext hat den Vorgang bisher nicht geführt. Er hat eine Frist zum 01.01.2027 und betrifft die
+Stadt unmittelbar.**
+
+| Befund | Status |
+|---|---|
+| ❗❗ **Friedhofsgebühren von Städten, Gemeinden und Kirchengemeinden könnten zum Jahreswechsel 2027 steigen, weil sie bisher keine Umsatzsteuer getragen haben** | ⚠️ **Lokalmedium, Einzelfundstelle** |
+| ⚠️ **Das Medium rechnet vor, wie 19 Prozent ab 01.01.2027 auf die geltenden Hettstedter Friedhofsgebühren wirken würden, wenn die Gebühr nicht vorher gesenkt wird** | ⚠️ **Rechnung des Mediums, nicht der Stadt** |
+| ❗❗ **Die Tagesordnung der Stadtratssitzung vom 08.12.2026 enthielt eine Änderung der Gebührensatzung für sonstige kommunale Einrichtungen (Sporthallen, Gemeindezentren) — aber keine Anpassung der Friedhofsgebührensatzung** | ⚠️ **dasselbe Medium** |
+| ❌ **Das Medium hat die Verwaltung gefragt, ob die 19 Prozent direkt auf die Gebührenbescheide aufgeschlagen werden und wann der Rat die Satzung wieder aufruft — eine Antwort ist nicht bekannt** | ❌ |
+| ✅ **Die Stadt führt eine „Friedhof- und Friedhofsgebührensatzung", eine Verwaltungskostensatzung, eine Feuerwehr-Kostenersatzsatzung und eine Satzungsübersicht im Bürgerservice** | ✅ **Primärquellen, als Fundstellen neu** |
+
+📐 **Die Verbindung, die keine Quelle nennt — und sie macht den Vorgang größer:** In der am 13.12.2026
+verworfenen Tagesordnung aus **Immenstadt im Allgäu** stand, dass **Parkgebühren auf öffentlichen
+Parkplätzen mit separater Zufahrt „ab 1. Januar" umsatzsteuerpflichtig** werden, Parkbuchten an der
+Straße dagegen nicht. 📐 **Zwei unabhängige Kommunen in zwei Bundesländern nennen denselben Stichtag für
+dieselbe Rechtsfolge. Das spricht dafür, dass eine bundesrechtliche Übergangsregelung zur
+Umsatzsteuerpflicht juristischer Personen des öffentlichen Rechts zum 31.12.2026 ausläuft.**
+⚠️ **Die Vorschrift wird hier nicht benannt, weil keine Fundstelle sie nennt und dieser Kontext sie nicht
+geprüft hat.** ❗❗ **Trifft die Einordnung zu, ist der Vorgang nicht auf eine Satzung beschränkt, sondern
+betrifft potenziell jede Gebühr und jedes Entgelt, bei dem die Stadt wirtschaftlich tätig wird** — und
+das erklärt, warum am 08.12.2026 die eine Satzung geändert wurde und die andere nicht.
+
+👉 **Vier Fragen:**
+
+| Frage | Adressat |
+|---|---|
+| ❗❗ **Welche bundesrechtliche Vorschrift ist gemeint, und läuft die Übergangsregelung zum 31.12.2026 aus?** | **Kämmerei, Steuerberatung oder Rechnungsprüfungsamt** |
+| ❗❗ **War die Satzungsänderung vom 08.12.2026 eine Reaktion darauf — und welche Satzungen sind noch betroffen?** | **Kämmerei, Hauptamt** |
+| ❗❗ **Werden ab 01.01.2027 19 Prozent auf die Friedhofsgebühren aufgeschlagen, oder wird die Gebühr vorher gesenkt?** | **Kämmerei, Rechtsamt** |
+| ❗ **Welche weiteren Entgelte sind betroffen — Sporthallen, Gemeindezentren, Parkflächen, Märkte, Bestattungsleistungen, Eigenbetriebe, Stadtwerke?** | **Kämmerei, Eigenbetriebe, Stadtwerke** |
+
+📐 *Eigene Einordnung, offen gesagt:* **Für eine Stadt unter Konsolidierungsauflage ist der Vorgang
+zweischneidig. Eine Umsatzsteuerpflicht erhöht die Bruttopreise für die Bürger — eröffnet aber zugleich
+den Vorsteuerabzug für die Stadt.** ⚠️ **Ob und in welcher Höhe, ist eine Frage der Steuerberatung und
+hier nicht zu beantworten.** ❗ **Beides gehört in dieselbe Vorlage, weil eine reine Erhöhungsrechnung die
+Lage unvollständig darstellt.**
+
 ## Bekanntmachungswesen
 
 ❗❗ **Befund vom 06.12.2026 — die Listung der amtlichen Bekanntmachungen endet im Juni.** Nach mehreren
@@ -2552,6 +2626,33 @@ auffindbar.** 📐 **Daraus folgen genau zwei Möglichkeiten, und beide sind erh
 2. ❗❗ **Es hat seit dem 23.06.2026 keine Sitzung gegeben.** 📐 *Dann wäre die Zustimmungsfrist zum
    Kreisumlage-Vergleich (Anfang November 2026) ohne Ratsbeschluss verstrichen, und die Verrechnung von
    rund 8,34 Mio. € im Haushaltsjahr 2027 stünde in Frage.*
+
+❗❗❗ **WIDERLEGT AM 15.12.2026: Es hat Sitzungen gegeben.**
+
+| Befund | Status |
+|---|---|
+| ❗❗ **Die letzte reguläre Stadtratssitzung des Jahres 2026 fand am 08.12.2026 statt** | ⚠️ **Lokalmedium — aber eindeutig** |
+| ❗❗ **Ein weiterer Bericht („Emotionale Wasserpreis-Debatte, Brandschaden in Walbeck und Updates aus dem Rathaus") ist nach Altersangabe rund 118 Tage alt, also etwa Mitte August 2026** | ⚠️ **Altersangabe, kein Datum** |
+| ✅ **Der Stadtrat hat nach dem 23.06.2026 mindestens zweimal getagt** | ✅ |
+
+❗ **Damit ist die Schlussfolgerung vom 12.12.2026 gegenstandslos: Die Zustimmung zum
+Kreisumlage-Vergleich kann in einer dieser Sitzungen erfolgt sein. Der Verdacht, die Frist sei ohne
+Ratsbeschluss verstrichen und rund 8,34 Mio. € Verrechnung stünden in Frage, wird zurückgenommen.**
+
+📐 *Was an der Kette falsch war, weil es sich wiederholen kann:* **Die Prämissen stimmten — die
+Allgemeinverfügung spricht für eine fortgeschriebene Seite. Falsch war der Schluss von „die Seite ist
+aktuell" auf „also gab es nichts zu veröffentlichen". Eine gepflegte Seite kann unvollständig gepflegt
+sein.** 👉 **Verfahrensregel ab 15.12.2026: Aus der Aktualität einer Quelle folgt nicht ihre
+Vollständigkeit. Beruht eine Negativaussage auf dem Fehlen eines Eintrags, ist sie keine Feststellung,
+sondern eine Lücke.**
+
+✅ **Variante 1 vom 06.12.2026 trifft zu: Es hat Sitzungen gegeben, die Website bildet sie nicht ab.**
+❗❗ **Damit bleibt genau eine Frage offen, und sie ist jetzt die zentrale: Sieht die
+Bekanntmachungsregel die Veröffentlichung auf der Website und den Schaukastenaushang *ergänzend* oder
+*alternativ* vor?** **Alternativ: alles in Ordnung. Ergänzend: Dann fehlt ein vorgeschriebener
+Bestandteil, und die Folge für die Wirksamkeit der Beschlüsse — auch des Vergleichsbeschlusses — ist eine
+Rechtsfrage fürs Rechtsamt.** ✅ **Die Frage nach dem Datum der Allgemeinverfügung ist erledigt; sie war
+nur für die widerlegte Kette nötig.**
 
 ❗❗ **Auflösungsversuch am 12.12.2026 — eine Indizienkette aus bereits vorhandenem Material.**
 
@@ -3476,7 +3577,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 14.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 15.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
