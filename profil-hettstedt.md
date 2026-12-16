@@ -1345,6 +1345,42 @@ Haushaltsführung. Die Einschränkung beginnt nicht zum Jahreswechsel, sie läuf
 ab jetzt nicht mehr Vorsorge für 2027, sondern die geltende Lage.** 👉 **Für jede beantragte, nicht
 bewilligte Landesposition ist zu klären, ob über sie noch 2026 entschieden werden sollte.**
 
+✅ **Die Regierungserklärung vom 15.12.2026 (ausgewertet am 16.12.2026).** Titel **„Vom Aufbruch zur
+Veränderung: Die Vision für unser Sachsen-Anhalt"**; der **amtliche Wortlaut liegt als PDF auf
+`sachsen-anhalt.de`**.
+
+| Befund | Status |
+|---|---|
+| ❗❗ **Siegmund hat die Haushaltssperre seiner Regierung in der Erklärung verteidigt** | ✅ **ZDF** |
+| ❗❗ **Er ging auf die medizinische Versorgung und die Krankenhauslandschaft ein** | ✅ **Landtagsseite** — ⚠️ **Inhalt nicht erkennbar** |
+| ❗❗ **BSW-Abgeordneter Thomas Schulze begrüßte den angekündigten „grundsätzlichen Wandel" und nahm Siegmunds Einladung zu gemeinsamen Gesprächen an** | ⚠️ **Einzelfundstelle, aber von der Landtagsseite** |
+| ✅ **Anschließend Stellungnahmen von CDU, SPD, Grünen, Linken, BSW und AfD** | ❌ **die übrigen Reaktionen nicht auffindbar** |
+| ❌ **Angaben zum Haushalt 2027 oder zu den Kommunen** | ❌ **nicht auffindbar** |
+
+❗❗ **Krankenhauslandschaft heißt REGENT.** 📐 **Dieser Kontext führt seit dem 01.12.2026 das Regionale
+Gesundheits- und Notfallzentrum an den Standorten Hettstedt und Sangerhausen, Partner Helios Kliniken
+Mansfeld-Südharz, Projektende 28.02.2027, Betriebs- und Folgekosten offen.** 👉 **Die amtliche PDF ist auf
+zwei Fragen durchzusehen: Ist von Standortschließungen oder Konzentration die Rede, und wird zur
+Finanzierung von Vorhaben des Strukturwandels etwas gesagt?** 📐 **Erste Gelegenheit seit dem
+Regierungswechsel, die Folgekostenfrage mit einer Landesaussage zu unterlegen.**
+
+📐 **Für den Haushalt ist ein Satz wichtiger als die ganze Erklärung.** **AfD 39 + BSW 5 = 44 — mehr als
+die Mehrheit der Mitglieder (42).** 📐 **Nimmt das BSW die Einladung zu gemeinsamen Gesprächen öffentlich
+an, ist das der erste Hinweis darauf, dass ein Landeshaushalt 2027 eine parlamentarische Mehrheit finden
+könnte.** ❗ **Das wirkt in beide Richtungen: früher Klarheit über die Zuweisungen — aber auch ein
+Haushalt, den die Prioritäten dieser beiden Fraktionen prägen.** ❌ **Was das für den kommunalen
+Finanzausgleich hieße, ist nicht belegt und wird hier nicht vermutet.**
+
+👉 **Testfall am 16.12.2026 um 13.20 Uhr:** ✅ **Seit einer Verfassungsänderung im Mai bedarf die Kündigung
+von Staatsverträgen der Zustimmung des Landtages**; der **AfD-Antrag Drs. 9/184** will **sieben
+Staatsverträge** kündigen, darunter **Medienstaatsvertrag und MDR-Staatsvertrag**, mit **Wirkung zum Ende
+2029** ⚠️; die Intendanten haben gewarnt ⚠️. 📐 **Für die Stadt ist nicht der Gegenstand erheblich,
+sondern der Ausgang als Indikator dafür, ob AfD und BSW zusammen Mehrheiten bilden.** ⚠️ **Zur
+inhaltlichen Seite äußert sich dieser Kontext nicht.**
+
+❌ **Nicht verwendet:** `de-rt.com` (dritter Fall, seit 24.11.2026 gesperrt) und `nius.de` (politisch
+positioniert). 👉 **Für die Inhalte der Erklärung gibt es die amtliche PDF.**
+
 ⚠️ **Dazu, ohne eigene Bewertung:** **Siegmund hat angekündigt, dass „in der kommenden Woche" die
 Kündigung der Medienstaatsverträge auf der Tagesordnung stehe** *(Termin unklar; eine Fundstelle nennt
 Ende 2029, der Text bricht ab)*. **Die erste Regierungserklärung ist für den 15.12.2026 angekündigt;
@@ -1895,7 +1931,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 15.12.2026)
+## Laufende lokale Vorgänge (Stand 16.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1958,6 +1994,38 @@ zweistellig in Prozent sein kann, wenn die Landesregelung wegfällt.**
 ⚠️ **Zur Rechtsprechung ausdrücklich:** Zu verwaltungsgerichtlichen Entscheidungen über Kita-Beitragskalkulationen in Sachsen-Anhalt ist **nichts auffindbar** — **das heißt nicht, dass es keine gibt**; die Recherche erreicht die Entscheidungsdatenbanken nicht. Über das Rechtsamt prüfen.
 
 ## KiFöG-Nachfolge: Gesetzgebungslage (neu aufgenommen am 24.10.2026)
+
+❗❗❗ **Stand am 16.12.2026, letzter Sitzungstag des Jahres: Der amtliche Zeitplan nennt das
+Kinderförderungsgesetz nicht.**
+
+| Tagesordnungspunkt am 16.12.2026 | Drucksache | Zeit |
+|---|---|---|
+| **TOP 11 a) „Rundfunkstaatsverträge unverzüglich kündigen"** | **Drs. 9/184** | **13.20 Uhr** |
+| **TOP 11 b) „Kommission zur Reform der öffentlich-rechtlichen Medien"** | **Drs. 9/159** | **14.40 Uhr** |
+| **TOP 16 Entscheidungsverlangen zum Entwurf des Neunten Staatsvertrages (Digitaler Medien-Staatsvertrag)** | **Drs. 9/127** | — |
+
+⚠️ **Einschränkung: Der Treffer gibt die Zeitplan-PDF (`9WP_zp005sp_20261210.pdf`) nur ausschnittweise
+wieder, weil nach den Medienpunkten gesucht wurde. Die Datei ist vollständig durchzusehen.**
+📐 **Zusammen mit der amtlichen Vorschau vom 13.12.2026 ist die Lage aber klar genug für eine
+Planungsentscheidung:** ❗❗ **Die erweiterte Geschwisterregelung wird 2026 mit hoher Wahrscheinlichkeit
+nicht mehr verlängert. Sie läuft zum 31.12.2026 aus; eine Verlängerung käme frühestens im Januar und dann
+rückwirkend.** 👉 **Die Satzungsfassung *ohne* Landesermäßigung ist damit nicht mehr Vorsorge, sondern der
+Regelfall, und die drei Fragen zur Januarlage sind zu beantworten, nicht nur vorzubereiten.**
+
+✅ **Neue amtliche Details zur Antragslage (16.12.2026), die den Verlauf vom 18.11. erklären:**
+- ❗❗ **Der CDU-Antrag ist ein Antrag an die Landesregierung, „eine Regelung zu finden", die die
+  bestehende Geschwisterregelung zunächst um ein Jahr verlängert — kein Gesetzentwurf.** 📐 **Ein solcher
+  Antrag kann die Befristung im KiFöG nicht ändern; das kann nur ein Gesetz. Der abgelehnte CDU-Antrag
+  und der beschlossene Antrag von AfD und BSW waren damit nicht gleichartig.**
+- ✅ **Die Grünen wollen die Entlastung bis Ende 2029 verlängern** *(in diesem Kontext neu)*, **die SPD bis
+  Ende 2027, die CDU zunächst ein weiteres Jahr.**
+- ✅ **Tim Teßmann (CDU) befürwortet die Verlängerung** — schließt einen seit dem 04.12.2026 offenen
+  Namenspunkt.
+- ✅ **Für eine Verlängerung muss die Befristung im Kinderförderungsgesetz geändert werden.**
+- ⚠️ **Aufgelöst: Die Erwartung „wie auch immer die Abgeordneten im November stimmen, die
+  Geschwisterregelung bleibt mindestens ein Jahr bestehen" stammt aus einer Vorschau und ist durch den
+  tatsächlichen Verlauf überholt — erste Beratung und Überweisung, kein Gesetzesbeschluss. Sie wird nicht
+  als Beleg verwendet.**
 
 ❗❗ **Stand am 14.12.2026, einen Tag vor der Sitzung: unverändert keine Bestätigung und keine
 Ergänzungsmeldung.** ❌ **Vierter Tag in Folge nicht auffindbar.** 📐 **Hier endet, was eine Websuche
@@ -3577,7 +3645,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 15.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 16.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
