@@ -1371,6 +1371,27 @@ könnte.** ❗ **Das wirkt in beide Richtungen: früher Klarheit über die Zuwei
 Haushalt, den die Prioritäten dieser beiden Fraktionen prägen.** ❌ **Was das für den kommunalen
 Finanzausgleich hieße, ist nicht belegt und wird hier nicht vermutet.**
 
+✅ **ERGEBNIS (17.12.2026): Der Testfall ist eingetreten.** ⚠️ Nach einem Fachportal hat der Landtag am
+16.12.2026 **dem AfD-Antrag Drs. 9/184 zugestimmt**; betroffen sind **Medienstaatsvertrag,
+Rundfunkbeitrags- und Rundfunkfinanzierungsstaatsvertrag sowie die Staatsverträge über ARD, ZDF,
+Deutschlandradio und MDR**. ⚠️ **Das BSW hatte seine Zustimmung vor der Sitzung angekündigt.**
+⚠️ **Stimmenzahlen nicht auffindbar.** ⚠️ **Mit der Abstimmung allein sind die Verträge noch nicht
+gekündigt; eine erneute Befassung im kommenden Jahr ist zu erwarten, der MDR hat rechtliche Schritte
+angekündigt.**
+
+📐 **Damit ist an zwei Gegenständen an einem Tag bestätigt, dass AfD und BSW im Landtag zusammen
+Mehrheiten bilden — bei der Rundfunkkündigung und offenbar beim Kinderförderungsgesetz.**
+📐 **Für den Landeshaushalt 2027 heißt das: Eine parlamentarische Mehrheit für eine Regierungsvorlage ist
+erreichbar. Das Risiko „kein Haushalt mangels Mehrheit" ist kleiner geworden als das Risiko „kein
+Haushalt mangels Zeit".** ❗ **An der Planung der Stadt ändert das nichts: Liquiditätsvorsorge für zwei
+Quartale, Sortierung der Mittelanmeldung nach bewilligt/beantragt/geplant und die Haushaltssperre des
+laufenden Jahres gelten unverändert. Eine erreichbare Mehrheit beschleunigt kein Verfahren, das noch
+nicht begonnen hat.**
+
+📐 **Kommunalbezug der Rundfunkfrage, gering aber nicht null:** **Die Stadt ist als Inhaberin von
+Betriebsstätten selbst Rundfunkbeitragsschuldner.** ⚠️ **Eine Kündigung mit Wirkung Ende 2029 ändert daran
+kurzfristig nichts.** ❌ **Inhaltlich bewertet dieser Kontext die Medienfrage nicht.**
+
 👉 **Testfall am 16.12.2026 um 13.20 Uhr:** ✅ **Seit einer Verfassungsänderung im Mai bedarf die Kündigung
 von Staatsverträgen der Zustimmung des Landtages**; der **AfD-Antrag Drs. 9/184** will **sieben
 Staatsverträge** kündigen, darunter **Medienstaatsvertrag und MDR-Staatsvertrag**, mit **Wirkung zum Ende
@@ -1931,7 +1952,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 16.12.2026)
+## Laufende lokale Vorgänge (Stand 17.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -1994,6 +2015,37 @@ zweistellig in Prozent sein kann, wenn die Landesregelung wegfällt.**
 ⚠️ **Zur Rechtsprechung ausdrücklich:** Zu verwaltungsgerichtlichen Entscheidungen über Kita-Beitragskalkulationen in Sachsen-Anhalt ist **nichts auffindbar** — **das heißt nicht, dass es keine gibt**; die Recherche erreicht die Entscheidungsdatenbanken nicht. Über das Rechtsamt prüfen.
 
 ## KiFöG-Nachfolge: Gesetzgebungslage (neu aufgenommen am 24.10.2026)
+
+❗❗❗ **STAND 17.12.2026: Die Geschwisterregelung ist offenbar verlängert worden — Einzelfundstelle.**
+
+| Befund | Status |
+|---|---|
+| ❗❗❗ **Der Landtag hat am 16.12.2026 eine Änderung des Kinderförderungsgesetzes beschlossen, die den Geschwisterbonus bis Ende 2028 verlängert** | ⚠️ **Einzelfundstelle, politisch positioniertes Portal, beruft sich auf den MDR** |
+| ⚠️ **Eingebracht von AfD und BSW; Teile der CDU-Fraktion stimmten mit; SPD, Grüne und Linke enthielten sich** | ⚠️ |
+| ⚠️ **Ohne die Änderung hätten Familien mit Kindern in Kita und Hort ab Januar höhere Betreuungskosten gehabt** | ⚠️ |
+| ❌ **Amtliche Bestätigung — Beschlussprotokoll, Pressemitteilung, Drucksachennummer des beschlossenen Gesetzes** | ❌ **nicht auffindbar** |
+
+📐 **Die Meldung besteht die Prüfung gegen den eigenen Bestand an drei Stellen:** (1) **Das Enddatum
+31.12.2028 entspricht der Drs. 9/44 und dem gemeinsamen Antrag von AfD und BSW**, wie seit dem 17.11.2026
+geführt. (2) **Das Abstimmungsmuster entspricht dem am 18.11.2026 belegten.** (3) **„Kinder in Kita und
+Hort" entspricht dem am 10.12.2026 belegten Petitionsinhalt.** ❗ **Drei Übereinstimmungen machen eine
+Verwechslung unwahrscheinlich, ersetzen die amtliche Bestätigung aber nicht: Ob das Gesetz beschlossen,
+nur aufgerufen oder in der Schlussabstimmung vertagt wurde, ist aus einer Zeile nicht zu erkennen.**
+
+❗ **Selbstkorrektur: Die Einschätzung vom 16.12.2026 („mit hoher Wahrscheinlichkeit nicht mehr
+verlängert") ist nach heutiger Lage voraussichtlich falsch.** 📐 **Beide Vorbehalte standen im Text — der
+Ausschnitt der Zeitplan-PDF war unvollständig, und eine Tagesordnung kann ergänzt werden. Falsch war
+nicht die Beleglage, sondern der Schluss darauf. Dieselbe Fehlerform wie am 12.12.2026.**
+👉 **Verfahrensregel, zum zweiten Mal in fünf Tagen bestätigt und deshalb verschärft: Eine Negativaussage,
+die auf einem unvollständigen Ausschnitt beruht, wird nicht zur Planungsgrundlage gemacht, sondern als
+Lücke geführt — auch dann nicht, wenn der Vorbehalt danebensteht.**
+
+👉 **Reihenfolge für die Stadt:** **(1) Amtliche Bestätigung einholen (Beschlussprotokoll,
+Pressemitteilung oder Drucksachennummer). (2) Wortlaut der Befristung und Inkrafttreten prüfen — „bis Ende
+2028" kann 31.12.2028 heißen oder ein anderes Datum, und das Inkrafttreten entscheidet, ob am 1. Januar
+eine Lücke besteht. (3) Erst dann die Satzungsfassung bestimmen.** 📐 **Weil beide Fassungen vorliegen,
+kostet Schritt 3 Minuten — die Vorarbeit war nicht umsonst.** ❗ **Von einer Verlängerung der
+Geschwisterregelung sind die 105 Sprachförderstellen nicht erfasst.**
 
 ❗❗❗ **Stand am 16.12.2026, letzter Sitzungstag des Jahres: Der amtliche Zeitplan nennt das
 Kinderförderungsgesetz nicht.**
@@ -2799,6 +2851,27 @@ Allgemeinverfügung?**
 einen Sitzungskalender und die Bekanntmachungen.** 📐 **Damit ist die Frage „welche Sitzungen seit dem
 23.06.2026?" auch von außen beantwortbar — über eine Seite, die eine Suche nicht ausliest.**
 👉 **Aufrufen, nicht suchen.**
+
+❗❗ **Zehnter Verwechslungsfall (17.12.2026) — und der erste, bei dem die Zuordnung in der Recherche
+selbst versagt hat.** Eine Suche nach Hettstedter Haushaltszahlen hat einem Mitteilungsblatt die Zahlen
+**Verwaltungshaushalt 9.543.680 €, Vermögenshaushalt 4.882.560 €, Gesamthaushalt 14.426.240 €** entnommen
+und sie **Hettstedt zugeschrieben**. ❌ **Sie gehören zur Gemeinde Hettstadt — ohne „e" — im Landkreis
+Würzburg, Bayern, die mit Greußenheim eine Verwaltungsgemeinschaft bildet.** ✅ **Durch gezielte
+Nachprüfung aufgeklärt.**
+
+✅ **Zwei Prüfgründe, von denen einer generalisierbar ist:**
+
+| Prüfgrund | Befund |
+|---|---|
+| ✅ **Haushaltsrecht** | **„Verwaltungshaushalt" und „Vermögenshaushalt" sind Begriffe der Kameralistik. Sachsen-Anhalt führt die kommunale Doppik — Ergebnishaushalt und Finanzhaushalt** |
+| 📐 **Größenordnung** | **12.626 Einwohner, rund 21 Mio. € Investitionsstau, Kreishaushalt rund 280 Mio. €** ⚠️ — **ein Gesamthaushalt von 14,4 Mio. € passt dazu nicht** |
+
+👉 **Verfahrensregel ab 17.12.2026 — ein Prüf-Shortcut: Ein kommunaler Haushaltstreffer aus Sachsen-Anhalt
+muss Ergebnis- und Finanzhaushalt nennen. Spricht er von Verwaltungs- und Vermögenshaushalt, stammt er aus
+einem Land mit Kameralistik und betrifft Hettstedt nicht — ohne jede Ortsprüfung erkennbar.**
+📐 **Warum das zählt: Eine falsche Haushaltszahl in einer Vorlage ist schwerer zu korrigieren als ein
+falscher Ortsname, weil sie plausibel aussieht. Die Zahlen der Stadt stehen im Haushaltsplan 2026,
+beschlossen am 24.03.2026 — nicht in Suchtreffern.**
 
 ❌ **Achter Verwechslungsfall (14.12.2026):** `klartext.la`, „So tagt der Stadtrat" mit Sitzungen am 14.
 und 18. Dezember — **betrifft Landshut.** ⚠️ **Richtigstellung zum siebten Fall: Der Treffer
@@ -3645,7 +3718,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 16.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 17.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
