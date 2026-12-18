@@ -1711,6 +1711,18 @@ Konfliktfeld mit unmittelbarer Haushaltswirkung für Hettstedt:
   beschlossenes Jahr".** 📐 **Das ist der Unterschied zwischen einem Prozessrisiko und einer
   Prozessaussicht.**
 
+  ❗ **Erste Größenordnung für die 2017er Rückzahlung (neu am 18.12.2026).** ⚠️ Nach einem
+  **Pressearchiv-Treffer der Mitteldeutschen Zeitung vom 27.06.2017 („Hettstedt beauftragt Kanzlei")**
+  sollte Hettstedt **rund 4,7 Mio. € Kreisumlage** zahlen. 📐 *Eigene Überschlagsrechnung:* **85 Prozent
+  davon wären rund 4,0 Mio. €.** ❗❗ **Nicht als Betrag zu verwenden: Der Vergleich stellt auf die
+  *zuletzt festgesetzte* Kreisumlage ab, und nach den gewonnenen Verfahren musste der Kreis neu
+  bescheiden — die zuletzt festgesetzte Umlage kann erheblich von der ursprünglich geforderten
+  abweichen.** 📐 **Verwendbar als Größenordnung, und als solche wichtig: Es geht um einen einstelligen
+  Millionenbetrag, nicht um eine Randposition.** 👉 **Jetzt präzise stellbare Frage an die Kämmerei:
+  Welcher Betrag wurde für das Haushaltsjahr 2017 zuletzt festgesetzt, und ist er gezahlt?** 📐 **Hat die
+  Stadt 2017 gezahlt und später zurückerhalten, ist die Erstattung von 85 Prozent eine Rückzahlung
+  bereits vereinnahmter Mittel — ein Liquiditätsposten des ersten Halbjahres 2027.**
+
   ⚠️ **Zahlenwiderspruch, nicht aufgelöst (13.12.2026):** Das Lokalmedium zum Vergleich spricht von
   **„den meisten der 54 seit 2017 anhängigen Klageverfahren"**; dieser Kontext führt **zwölf
   Klageverfahren**. 📐 **Naheliegende Auflösung, als Vermutung: Die zwölf sind die Verfahren des
@@ -1952,7 +1964,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 17.12.2026)
+## Laufende lokale Vorgänge (Stand 18.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2015,6 +2027,48 @@ zweistellig in Prozent sein kann, wenn die Landesregelung wegfällt.**
 ⚠️ **Zur Rechtsprechung ausdrücklich:** Zu verwaltungsgerichtlichen Entscheidungen über Kita-Beitragskalkulationen in Sachsen-Anhalt ist **nichts auffindbar** — **das heißt nicht, dass es keine gibt**; die Recherche erreicht die Entscheidungsdatenbanken nicht. Über das Rechtsamt prüfen.
 
 ## KiFöG-Nachfolge: Gesetzgebungslage (neu aufgenommen am 24.10.2026)
+
+✅❗❗ **AMTLICH BESTÄTIGT AM 18.12.2026: Der Geschwisterbonus bleibt bis Ende 2028.**
+
+| Befund | Status |
+|---|---|
+| ✅ **Die Landtagsseite führt einen Artikel „Geschwisterbonus bis Ende 2028 verlängert": Der Geschwisterbonus in der Kita- und Hortbetreuung bleibt bis Ende 2028 bestehen** | ✅ **amtliche Primärquelle** |
+| ✅ **Begründung: Schutz von Familien mit mehreren Kindern vor massiven Zusatzbelastungen, Planungssicherheit, „Brücke zur Beitragsfreiheit ab 2029"** | ✅ |
+| ✅ **Beschlossen wurde Drs. 9/63 — „Achtes Gesetz zur Änderung des KiFöG", Gesetzentwurf von AfD und BSW vom 05.11.2026** | ✅ |
+| ❗❗❗ **Der Entwurf ändert in § 13 Abs. 4 Satz 2 lediglich die Jahresangabe: „31. Dezember 2026" wird „31. Dezember 2028"** | ✅ **die für die Stadt wichtigste Angabe** |
+| ⚠️ **Kosten nach Angabe der CDU: 26,8 Mio. € (2027), 53,8 Mio. € (2028)** | ⚠️ **Fraktionsangabe, keine Regierungsschätzung** |
+| ⚠️ **Beschlusstag nach der Landtagsseite „Dienstag" — damit voraussichtlich der 15.12.2026, nicht der 16.12.** | ⚠️ **für die Akte aus Protokoll oder Gesetzblatt zu nehmen** |
+
+❗❗❗ **Folge für die Stadt — es gibt nur noch eine Frage:** **Der Gesetzgeber hat nur eine Jahreszahl
+geändert, am Mechanismus nichts.**
+
+| Fall | Folge |
+|---|---|
+| **Die Kostenbeitragssatzung nimmt die Landesregelung *dynamisch* in Bezug** („in der jeweils geltenden Fassung", schlichter Verweis auf § 13 KiFöG LSA) | ✅ **Keine Satzungsänderung nötig, keine Lücke zum 1. Januar** |
+| **Die Satzung nennt das Datum „31.12.2026" *statisch* oder bildet die Ermäßigung mit eigenem Wortlaut ab** | ❗❗ **Satzungsänderung nötig — wegen der Verlängerung, nicht wegen des Wegfalls; die Fassung „ohne Landesermäßigung" wird dann nicht gebraucht, sondern eine mit dem neuen Datum** |
+
+👉 **Der seit dem 18.11.2026 offene Punkt „Anlage 1 der Kostenbeitragssatzung" bekommt damit eine neue
+Begründung: Zu prüfen ist die Verweisungstechnik, nicht die Geschwisterklausel für den Wegfall.**
+⚠️ **Die Anlage liegt nur zur Einsicht beim Eigenbetrieb, Fichtestraße 28a — ein Gang, keine Recherche.**
+
+❗ **Vollständige Aufklärung des Irrtums vom 16.12.2026:** **Der Beschluss fiel an einem Dienstag, also am
+ersten Sitzungstag; der ausgewertete Zeitplan betraf den zweiten Tag.** 📐 **Der Fehler war nicht nur ein
+unvollständiger Ausschnitt, sondern präziser: Ein Tagesplan wurde für die ganze Sitzung gehalten.**
+👉 **Ergänzende Verfahrensregel ab 18.12.2026: Bei einer mehrtägigen Sitzung ist zu prüfen, auf welchen
+Tag sich eine Tagesordnung bezieht, bevor aus ihrem Fehlen etwas geschlossen wird.**
+
+❗❗ **Korrektur bei den Drucksachennummern, betrifft den Eintrag vom 21.11.2026:**
+
+| Drucksache | Stand nach heutiger Beleglage | Bisheriger Eintrag |
+|---|---|---|
+| **9/63** | ✅ **Achtes Gesetz zur Änderung des KiFöG (AfD/BSW, 05.11.2026) — beschlossen** | ❌ **bisher nicht geführt** |
+| **9/44** | ⚠️ **anderer Gesetzentwurf, nach dem Landtagsprotokoll abgelehnt**; ⚠️ möglicherweise der Entwurf der Linken (bis 2031), nicht bestätigt | ❌ **hier als „Achtes Gesetz … überwiesen" geführt** |
+| **9/46** | ⚠️ **Entschließungsantrag, ebenfalls abgelehnt** | ❌ **hier als „überwiesen" geführt** |
+
+📐 **Mögliche Auflösung, als Vermutung: am 18.11. überwiesen, in der Dezembersitzung abgelehnt — nicht
+belegt.** ❗ **Fest steht: Die Zuschreibung „9/44 = Achtes Gesetz" war falsch. Dieselbe Fehlerform wie bei
+der CDU-Jahreszahl am 14.12.2026 — eine Zuordnung, die die Quelle nicht hergab.** 👉 **Verifikation an den
+Volltexten unter `padoka.landtag.sachsen-anhalt.de/files/drs/wp9/drs/`.**
 
 ❗❗❗ **STAND 17.12.2026: Die Geschwisterregelung ist offenbar verlängert worden — Einzelfundstelle.**
 
@@ -3718,7 +3772,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 17.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 18.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
