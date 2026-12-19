@@ -1964,7 +1964,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 18.12.2026)
+## Laufende lokale Vorgänge (Stand 19.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2760,6 +2760,36 @@ Stadt unmittelbar.**
 | ❌ **Das Medium hat die Verwaltung gefragt, ob die 19 Prozent direkt auf die Gebührenbescheide aufgeschlagen werden und wann der Rat die Satzung wieder aufruft — eine Antwort ist nicht bekannt** | ❌ |
 | ✅ **Die Stadt führt eine „Friedhof- und Friedhofsgebührensatzung", eine Verwaltungskostensatzung, eine Feuerwehr-Kostenersatzsatzung und eine Satzungsübersicht im Bürgerservice** | ✅ **Primärquellen, als Fundstellen neu** |
 
+✅❗❗ **RECHTSGRUNDLAGE GEKLÄRT AM 19.12.2026: § 2b UStG.**
+
+| Befund | Status |
+|---|---|
+| ✅ **Die Vorschrift ist § 2b UStG; die Übergangsregelung steht in § 27 Abs. 22a UStG und endet nach mehreren Verlängerungen am 31.12.2026. Ab 01.01.2027 ist § 2b UStG für Kommunen grundsätzlich verpflichtend** | ✅ **mehrere übereinstimmende Fachquellen** |
+| ✅ **Zuletzt verlängert mit dem Jahressteuergesetz 2024 bis Ende 2026** | ✅ |
+| ✅ **Grundregel: Kommunen sind im Rahmen der öffentlichen Gewalt keine Unternehmer — außer es entstehen größere Wettbewerbsverzerrungen** | ✅ |
+| ⚠️ **Bagatellgrenze 17.500 € Jahresumsatz aus gleichartigen Tätigkeiten** | ⚠️ **Einzelfundstelle, zitiert eine Übersicht der OFD Frankfurt — für Sachsen-Anhalt nicht bestätigt** |
+| ❗❗ **Eine weitere Verschiebung ist offenbar im Gespräch** | ⚠️ **eine Fachquelle trägt die Überschrift „Wird § 2b UStG nochmal verschoben?"; Stand nicht erkennbar** |
+| ❌ **Etwas Spezifisches für Sachsen-Anhalt — Erlass, Hinweis der Kommunalaufsicht, Handreichung des Städte- und Gemeindebundes** | ❌ **nicht auffindbar** |
+
+❗❗ **Neue Prüfreihenfolge — sie ist wichtiger als die einzelnen Antworten:**
+1. ❗❗ **Ist eine weitere Verschiebung beschlossen oder im Gesetzgebungsverfahren?** 📐 **Wird erneut
+   verschoben, erübrigt sich die Satzungsarbeit vor dem Jahreswechsel. Die Frist ist schon mehrfach
+   verlängert worden — das ist keine theoretische Möglichkeit.**
+2. ❗❗ **Welche Entgelte überschreiten die Bagatellgrenze von ⚠️ 17.500 €?** 📐 **Was darunter bleibt, ist
+   nach der Fundstelle nicht betroffen — das verkleinert die Prüfmenge möglicherweise erheblich.**
+3. ❗❗ **Wo besteht Wettbewerb zu privaten Anbietern?** 📐 **Das ist das gesetzliche Kriterium — beim
+   Bestattungswesen und bei Sporthallen liegt die Frage auf der Hand.**
+4. ❗ **Vorsteuerabzug.** ❗ **Unverändert: Eine reine Erhöhungsrechnung stellt die Lage unvollständig dar.**
+📐 **Wer mit Frage 3 beginnt, prüft möglicherweise Leistungen unter der Bagatellgrenze — oder eine
+Rechtslage, die der Bund in zwei Wochen erneut verschiebt.**
+
+✅ **Neu zur Lage vor Ort (19.12.2026): Die Stadt unterhält sieben Friedhöfe**; ⚠️ **für sie gilt
+weiterhin die bestehende Friedhofsgebührensatzung, eine Neukalkulation vor dem Jahreswechsel ist nach dem
+Bericht nicht in Sicht**; ⚠️ **ab Januar 2027 werde auf viele Leistungen die volle Mehrwertsteuer von
+19 Prozent fällig.** 📐 **Zusammen mit dem Befund vom 15.12.2026 ein konsistentes Bild: Am 08.12. wurde die
+Gebührensatzung für sonstige kommunale Einrichtungen geändert, die Friedhofsgebührensatzung nicht.**
+⚠️ **Ob bewusst oder als offene Flanke, ist von außen nicht erkennbar.**
+
 📐 **Die Verbindung, die keine Quelle nennt — und sie macht den Vorgang größer:** In der am 13.12.2026
 verworfenen Tagesordnung aus **Immenstadt im Allgäu** stand, dass **Parkgebühren auf öffentlichen
 Parkplätzen mit separater Zufahrt „ab 1. Januar" umsatzsteuerpflichtig** werden, Parkbuchten an der
@@ -2905,6 +2935,26 @@ Allgemeinverfügung?**
 einen Sitzungskalender und die Bekanntmachungen.** 📐 **Damit ist die Frage „welche Sitzungen seit dem
 23.06.2026?" auch von außen beantwortbar — über eine Seite, die eine Suche nicht ausliest.**
 👉 **Aufrufen, nicht suchen.**
+
+❗❗ **Elfter Verwechslungsfall (19.12.2026) — zum zweiten Mal in drei Tagen eine falsche Zuschreibung.**
+Ein Treffer **„Stadthaushalt 2027 auf den Weg gebracht"** (Stadtrat **23 Ja gegen 17 Nein**, Minus im
+Finanzausschuss **von zehn auf sechs Millionen Euro** gesenkt) wurde **Hettstedt zugeordnet**.
+❌ **Er stammt von `tourismusbeitrag-so-nicht.de` — seit dem 30.11.2026 gesperrt, sechster Fehltreffer
+derselben Domain.**
+
+📐 **Ein zweiter, unabhängiger Prüfgrund liegt auf der Hand: Ein Rat, in dem 23 Ja- und 17 Nein-Stimmen
+abgegeben werden, hat mindestens 40 Mitglieder.** ⚠️ **Hier stößt die Prüfung auf eine Lücke im eigenen
+Material: Die Mitgliederzahl des Stadtrates Hettstedt ist in diesem Kontext nicht belegt.**
+👉 **Die städtische Seite „Stadtrat" im Bürgerservice enthält nach dem Treffer vom 11.12.2026 die
+Mitgliederliste; die Zahl gehört in die Eckdaten.** 📐 **Dann gäbe es eine zweite Prüfregel von der
+Qualität der Doppik-Regel: Ein Abstimmungsergebnis, dessen Stimmensumme die Mitgliederzahl des
+Stadtrates übersteigt, kann Hettstedt nicht betreffen — ohne Ortsprüfung erkennbar.**
+
+❗ **Zum zweiten Mal in drei Tagen lag die Verwechslung in der Zuschreibung, nicht im Treffer, und beide
+Male betraf es Haushaltszahlen, die plausibel aussahen.** 👉 **Konsequenz ab 19.12.2026: Eine Haushaltszahl
+der Stadt wird nur noch aus dem Haushaltsplan, dem Amtsblatt oder einer Beschlussvorlage übernommen —
+nicht aus Suchtreffern, auch nicht aus plausibel wirkenden. Belegt sind der Haushalt 2026 (Beschluss
+24.03.2026) und das Haushaltskonsolidierungskonzept bis 2034.**
 
 ❗❗ **Zehnter Verwechslungsfall (17.12.2026) — und der erste, bei dem die Zuordnung in der Recherche
 selbst versagt hat.** Eine Suche nach Hettstedter Haushaltszahlen hat einem Mitteilungsblatt die Zahlen
@@ -3772,7 +3822,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 18.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 19.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
