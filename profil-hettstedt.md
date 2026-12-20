@@ -11,6 +11,7 @@ welche Landesvorgänge für **diese** Kommune einschlägig sind und welche nicht
 | Landkreis | Mansfeld-Südharz (MSH) |
 | Einwohner | **12.626** (31.12.2025, Statistisches Landesamt) bzw. **12.783** (31.03.2026, Statistikportal des Bundes) — ✅ **korrigiert am 18.10.2026**; früher stand hier „rund 14.000“ aus der Aufgabenbeschreibung, ungeprüft übernommen. ⚠️ Abweichung der beiden Werte wegen verschiedener Stichtage und Fortschreibungen. Zeitreihe: 1990 **22.171**, 2001 18.516, 2011 15.196, Zensus 2022 13.111, 2025 **12.626**. 📐 *Eigene Überschlagsrechnung:* seit 1990 rund **−43 %**, seit 2011 rund **−17 %**, seit 2022 rund **−3,7 % in drei Jahren**, also grob **160 Einwohner pro Jahr**. **In Vorlagen immer mit Stichtag angeben** |
 | Gemeindetyp | Einheitsgemeinde, kreisangehörig |
+| Stadtrat | ✅ **25 besetzte Sitze** (belegt am 20.12.2026 aus zwei unabhängigen Fundstellen), ⚠️ **28 gesetzliche Sitze** zuzüglich des Bürgermeisters. ⚠️❗ **Grund der Differenz: Die AfD erhielt 2024 acht Sitze, drei blieben unbesetzt, weil nur fünf Kandidaten nominiert waren.** ⚠️ Sitzverteilung 2024: CDU 7, AfD 5, Die Linke 4, SPD 3, Liste für Hettstedt 2, Freie Bürger Mitteldeutschland 2, Freiwillige Feuerwehr Hettstedt 1, Bürger.schafft.Hettstedt 1. ⚠️ Fraktionen (Stand 2026): **CDU/BSH 8 Mandate**, **FBM/FFH 3**, übrige Parteien eigenständig. 2019: 28 Sitze. ❗❗ **Offen: Bemisst sich die Mehrheit nach 28 (dann 15 Stimmen) oder nach 25 (dann 13)?** ⚠️ **Amtliche Bestätigung über die Mitgliederliste der Stadtseite oder das Wahlergebnis 2024 steht aus** |
 | Website | hettstedt.de |
 
 ## Was sich daraus für die Einordnung von Landesvorgängen ergibt
@@ -397,6 +398,33 @@ bildung hängen.**
 | Steuereinnahmen | 1,061 Mrd. € — +0,9 % |
 | **kreisangehörige Gemeinden einschl. VG** | **−178 Mio. €** (rund 52,5 % des Gesamtdefizits) |
 | Kommunen mit Defizit | **189 bzw. 76,5 %** (Vorjahr 60,7 %) |
+
+**Fortschreibung am 20.12.2026 — Kassen- und Schuldenstatistik zum 30.09.2026:** ❗❗ **Die Lage hat sich im
+dritten Quartal nicht stabilisiert, sondern beschleunigt.**
+
+| Angabe | Stand 30.09.2026 | Status |
+|---|---|---|
+| Finanzierungsdefizit der Kommunen | **über 570 Mio. €** | ✅ **Städte- und Gemeindebund, Mitteilung vom 17.12.2026, von mehreren Nachrichtenseiten übernommen** |
+| Liquiditätskredite | **1,735 Mrd. €**, **+7,6 %** gegenüber dem Vorjahreszeitraum | ✅ |
+| Gewerbesteuer | **rund 93 Mio. € bzw. etwa 10 % weniger** als in den ersten drei Quartalen 2025 | ✅ |
+| Schulden der kommunalen Kernhaushalte | **3.977 Mio. €**, **+301 Mio. € bzw. +8,2 %** | ✅ **Statistisches Landesamt, gemeldet am 18.12.2026** |
+| Erfassungsgrenze | **nur Kernhaushalte, keine ausgegliederten Bereiche** | ✅ **ausdrücklich vom Amt angegeben** |
+
+📐 *Eigene Überschlagsrechnung, ausdrücklich als solche:* **570 − 339 = rund 231 Mio. € Defizit allein im
+dritten Quartal — mehr als zwei Drittel des gesamten Halbjahresdefizits in einem einzigen Quartal.**
+📐 **Zur Einordnung der Gewerbesteuer: 278 € je Einwohner × 13.498 Einwohner (Wegweiser-Bericht,
+Indikatorjahr 2023) = rund 3,75 Mio. €; ein landesweiter Rückgang von 10 % entspräche rechnerisch rund
+375.000 €.** ❌ **Das ist keine Prognose für Hettstedt: Ein Landesdurchschnitt verteilt sich nicht
+gleichmäßig, und in einer Stadt mit wenigen großen Zahlern kann der Ausschlag ein Vielfaches betragen
+oder ausbleiben.** ❌ **Eine Umrechnung des Landesdefizits von 570 Mio. € auf die Stadt unterbleibt — es
+entsteht ganz überwiegend bei den Trägern der Sozialausgaben.** ❌ **Ein Pro-Kopf-Vergleich der
+Verschuldung unterbleibt ebenfalls: Die Einwohnerzahl des Landes zum 30.09.2026 ließ sich nicht
+belegen; die jüngste belastbare Zahl ist der Zensus 2022 mit 2.146.443 Personen.**
+👉 **Was daraus für die Stadt folgt: Der Gewerbesteuereinbruch ist die erste Zahl dieser Reihe mit
+unmittelbarem Bezug zur eigenen Ertragsseite. Das eigene Ist 2026 gehört gegen den Planansatz gestellt,
+bevor der Vorbericht 2027 geschrieben wird.** 📐 **Die eigene Veränderung der Liquiditätskredite lag nach
+dem Wegweiser-Bericht bei +11,2 % (Indikatorjahr 2023) und damit über dem heutigen Landeswert von
++7,6 % — ob das noch gilt, ist aus eigenen Zahlen zu beantworten.**
 
 📐 *Eigene Überschlagsrechnungen, keine Quelle:* Von der Verschlechterung um 215 Mio. € entfallen
 rund **73 % auf die Einnahmeseite** (−156 Mio. € Einzahlungen gegenüber +58 Mio. € Auszahlungen). Der
@@ -1964,7 +1992,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 19.12.2026)
+## Laufende lokale Vorgänge (Stand 20.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2816,6 +2844,24 @@ den Vorsteuerabzug für die Stadt.** ⚠️ **Ob und in welcher Höhe, ist eine 
 hier nicht zu beantworten.** ❗ **Beides gehört in dieselbe Vorlage, weil eine reine Erhöhungsrechnung die
 Lage unvollständig darstellt.**
 
+✅❗❗ **PRÄZISIERUNG AM 20.12.2026 — die erste Prüffrage ist weitgehend beantwortet.**
+
+| Befund | Status |
+|---|---|
+| ✅❗❗ **Der Regierungsentwurf des Jahressteuergesetzes 2026 sieht keine Änderung des § 27 Abs. 22a UStG vor; mehrere Fachquellen schreiben übereinstimmend, eine weitere Verlängerung sei nicht vorgesehen** | ✅ **mehrere unabhängige Fachkanzleien** |
+| ✅ **Die Verlängerung durch das Jahressteuergesetz 2024 bis Ende 2026 wurde ausdrücklich als letztmalig bezeichnet** | ✅ |
+| ✅❗❗ **Die kursierende Jahreszahl 2029/2030 betrifft nicht den § 2b UStG, sondern die umsatzsteuerliche Organschaft: § 2 Abs. 2 Nr. 2 UStG alter Fassung gilt bis 31.12.2029 weiter, die Neuregelung ab 01.01.2030** | ✅ **große Prüfungsgesellschaft; im Referentenentwurf stand noch 2029** |
+| ⚠️ **Bundestagsbeschluss zum Jahressteuergesetz 2026 am 12.11.2026** | ⚠️ **Einzelfundstelle, Datierung im Treffer nicht eindeutig** |
+| ❗ **Zustimmung des Bundesrates** | ❗ **nicht nachweisbar — der verbleibende Teil der Frage** |
+
+📐 *Eigene Einordnung, offen gesagt:* **Die Überschrift „Wird § 2b UStG nochmal verschoben?“, die am
+19.12. die Prüfreihenfolge umgestellt hat, lässt sich jetzt wahrscheinlich erklären — in der
+Fachdiskussion zirkuliert eine Verschiebung auf 2029/2030, sie betrifft aber die Organschaft.**
+⚠️ **Das bleibt eine Vermutung: Der Volltext jenes Beitrags liegt nicht vor.**
+👉 **Korrektur der eigenen Empfehlung vom 19.12.2026, und sie geht in die unbequemere Richtung:** **Es
+gibt keinen belegten Grund mehr, die Satzungsarbeit auf eine erwartete Verschiebung hin aufzuschieben.**
+**Mit Frage 2 — der Bagatellgrenze — kann begonnen werden, ohne die Antwort auf Frage 1 abzuwarten.**
+
 ## Bekanntmachungswesen
 
 ❗❗ **Befund vom 06.12.2026 — die Listung der amtlichen Bekanntmachungen endet im Juni.** Nach mehreren
@@ -2950,6 +2996,31 @@ Mitgliederliste; die Zahl gehört in die Eckdaten.** 📐 **Dann gäbe es eine z
 Qualität der Doppik-Regel: Ein Abstimmungsergebnis, dessen Stimmensumme die Mitgliederzahl des
 Stadtrates übersteigt, kann Hettstedt nicht betreffen — ohne Ortsprüfung erkennbar.**
 
+✅ **Die Lücke ist am 20.12.2026 geschlossen: Der Stadtrat hat 25 besetzte und ⚠️ 28 gesetzliche
+Sitze; mehr als 29 abgegebene Stimmen — 28 Sitze zuzüglich des Bürgermeisters — sind ausgeschlossen.**
+✅ **Die 40 Stimmen des Fehltreffers sind damit nicht nur unplausibel, sondern rechnerisch widerlegt.**
+📐 **Zwei unabhängige Rechenproben gehen auf: 7+5+4+3+2+2+1+1 = 25 und 28 − 3 = 25 — drei Sitze sind
+unbesetzt, weil die AfD für acht errechnete Sitze nur fünf Kandidaten nominiert hatte.** ⚠️ **Das bleibt
+bis zur amtlichen Bestätigung eine Rekonstruktion aus einer einzigen Quelle, die aber an zwei Stellen
+rechnerisch aufgeht.**
+
+> ✅ **ZWEITE PRÜFREGEL, in Kraft ab 20.12.2026 (Stimmenzahl-Regel):** **Ein Abstimmungsergebnis,
+> dessen Stimmensumme 29 übersteigt, kann den Stadtrat Hettstedt nicht betreffen; bei mehr als 25
+> abgegebenen Stimmen ist der Treffer erklärungsbedürftig.** 📐 **Sie prüft — wie die Doppik-Regel —
+> nicht die Glaubwürdigkeit der Quelle, sondern die innere Möglichkeit ihres Inhalts.**
+
+❗❗ **Rechtsfrage, die daraus folgt (20.12.2026):** **Bemisst sich die Mehrheit im Stadtrat nach der
+gesetzlichen Mitgliederzahl (28, dann 15 Stimmen) oder nach den besetzten Sitzen (25, dann 13)?**
+📐 **Zwei Mandate sind in einem Rat mit einer Acht-Mandate-Fraktion die Differenz zwischen Gestaltung und
+Blockade.** ❗ **§ 55 ff. KVG LSA und die Geschäftsordnung sind hier nicht geprüft; ebenso offen, ob für
+Beschlussfähigkeit und qualifizierte Mehrheiten dieselbe Bezugszahl gilt.** 👉 **Ans Rechtsamt — und es
+ist die Vorfrage zu jeder Bewertung eines Abstimmungsergebnisses, etwa zum Kreisumlage-Vergleich.**
+
+❗ **Nebenbefund, ausdrücklich festgehalten:** Am 08.12.2026 war die eigene Behauptung zu korrigieren,
+im Landtag seien acht von 83 Sitzen nicht zugeordnet — sie war falsch. 📐 **Dass ausgewiesene, aber
+unbesetzte Sitze im eigenen Stadtrat tatsächlich vorliegen, macht die damalige Behauptung nicht
+nachträglich richtig; sie zeigt nur, dass der Fall existiert — er lag bloss nicht dort.**
+
 ❗ **Zum zweiten Mal in drei Tagen lag die Verwechslung in der Zuschreibung, nicht im Treffer, und beide
 Male betraf es Haushaltszahlen, die plausibel aussahen.** 👉 **Konsequenz ab 19.12.2026: Eine Haushaltszahl
 der Stadt wird nur noch aus dem Haushaltsplan, dem Amtsblatt oder einer Beschlussvorlage übernommen —
@@ -3067,6 +3138,14 @@ gebracht" (27.11.) — ❌ **alle betreffen eine andere Kommune.** 📐 **Das Mu
 behandelt den Haushalt einer fremden Kommune und erscheint bei jeder Suche nach einem Hettstedter
 Haushaltsbeschluss, weil die Wortwahl identisch ist.** 👉 **Treffer dieser Domain sind für
 Hettstedt-Recherchen zu ignorieren, ohne sie erneut zu prüfen.**
+❌ **Vierter Sperrgrund, neu am 20.12.2026 — sachfremde Domain mit kommunalpolitischem Text:** Ein
+Treffer „Haushalt 2026 Landkreis Mansfeld-Südharz“ stammte von `hubwagen-vergleich.de`. 📐 **Eine
+Domain, die ihrem Namen nach Flurförderzeuge vergleicht und kommunalpolitische Texte führt, übernimmt
+Inhalte automatisiert; die Übernahme kann korrekt, gekürzt, veraltet oder vermischt sein, und von
+außen ist das nicht unterscheidbar.** ✅ **Hier ging nichts verloren: Derselbe Sachverhalt liegt als
+Pressemitteilung des Landesverwaltungsamtes vom 20.03.2026 vor.** 👉 **Regel: Eine Domain ohne
+erkennbaren Sachbezug wird nicht verwendet, auch wenn der Inhalt zutrifft.** 📐 **Die vier Sperrgründe
+sind damit: Ausleitung von Staatsmedien, fremde Kommune, unkontrollierte Drittkopie, Sachfremdheit.**
 📐 **Zusammen mit dem Groß-Gerau-Fall vom 29.11.2026: Bei Haushalts- und Umlagezahlen ist die
 Verwechslungsgefahr mit fremden Kommunen hoch, weil die Begriffe überall gleich lauten. Die beiden
 Prüfungen, die beide Fälle aufgedeckt haben, bleiben: Herkunft der Fundstelle und Plausibilität gegen
@@ -3822,7 +3901,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 19.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 20.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
@@ -3938,7 +4017,7 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | Wie hoch sind **tatsächliche Inanspruchnahme und Zinsaufwand der Liquiditätskredite des Landkreises**? | Genehmigter Höchstbetrag 250 Mio. €; der Höchstbetrag sagt nichts über die Inanspruchnahme. Der Zinsaufwand belastet den Ergebnishaushalt und damit mittelbar den Umlagebedarf. Stelle: Kämmerei des Landkreises, hilfsweise Bürgerinformationsdienst. |
 | Ist die Besetzung der **Ausschüsse des Stadtrates spiegelbildlich** zu den Fraktionsstärken? | Streit um die Ausschussbesetzung im Landtag vor der Konstituierung am 06.10.2026 macht auf eine Pflicht aufmerksam, die in der laufenden Wahlperiode leicht aus dem Blick gerät. Drei Prüffragen: (1) entspricht die tatsächliche Besetzung den aktuellen Fraktionsstärken, (2) welches Zuteilungsverfahren schreibt die Geschäftsordnung des Stadtrates vor (d’Hondt, Sainte-Laguë/Schepers, Hare/Niemeyer) und wird es angewandt, (3) haben sich die Fraktionsstärken seit der Kommunalwahl 2024 durch Wechsel, Austritte oder Mandatsniederlegungen verändert, ohne dass die Ausschüsse neu besetzt wurden? Maßgeblich sind **KVG LSA und die Geschäftsordnung des Stadtrates**; die zur Spiegelbildlichkeit zitierte Rechtsprechung des OVG NRW betrifft anderes Landesrecht und ist nur Argumentationsmuster. **Es liegt kein Anhaltspunkt für einen Verstoß in Hettstedt vor** — der Prüfpunkt steht vorsorglich hier, weil eine fehlerhafte Besetzung im Kommunalverfassungsstreit angreifbar ist und vorberatene Beschlüsse in Frage stellen kann. |
 | Welche Stelle führt die **überörtliche Prüfung** der Stadt, und welche ihrer **Zweckverbände** unterliegen dem **Landesrechnungshof**? | § 137 KVG LSA: Landesrechnungshof ab **mehr als 20.000 Einwohnern** und für **Zweckverbände**. Drei Fragen: (1) zuständige Stelle für die Stadt und Datum der letzten überörtlichen Prüfung, (2) für welche Verbände mit städtischer Mitgliedschaft der Landesrechnungshof zuständig ist, (3) ob dort Prüfungsmitteilungen vorliegen, die über Umlagen, Nachschüsse oder Verlustausgleiche den städtischen Haushalt berühren. Zusätzlich: hat die KVG-Änderung vom 17.12.2025 daran etwas geändert? ⚠️ |
-| **Ist der 30.11.2026 als Antragsfrist der Städtebauförderung bestätigt?** | Die Listung, aus der dieses Briefing die Frist übernommen hat, nennt in derselben Fassung **30.11.2025** und gleichzeitig „laufend“ ⚠️ — sie widerspricht sich selbst. Die Städtebauförderung ist derzeit die **einzige für 2027 noch offene Frist**; der Termin ist bei der zuständigen Stelle (Servicebereich Landesverwaltungsamt) **schriftlich** bestätigen zu lassen, bevor weitere Antragsarbeit anfällt |
+| ✅ **ERLEDIGT am 20.12.2026: Der 30.11. ist als Antragsfrist bestätigt** | Die Listung, aus der dieses Briefing die Frist übernommen hat, nennt in derselben Fassung **30.11.2025** und gleichzeitig „laufend“ ⚠️ — sie widerspricht sich selbst. Die Städtebauförderung ist derzeit die **einzige für 2027 noch offene Frist**; der Termin ist bei der zuständigen Stelle (Servicebereich Landesverwaltungsamt) **schriftlich** bestätigen zu lassen, bevor weitere Antragsarbeit anfällt. ✅ **AM 20.12.2026 ERLEDIGT — aus zwei unabhängigen Fundstellen bestätigt:** Förderdatenbank des Bundes — Anträge vor Beginn der Maßnahme bis zum **30.11.** an das **Landesverwaltungsamt**, jeweils für das **folgende Programmjahr**; eine zweite Darstellung bestätigt dasselbe Verfahren für die erstmalige Aufnahme. ⚠️ **Rechtsgrundlage: Städtebauförderungsrichtlinien, Runderlass vom 20.09.2021 — eine Nachfolgefassung ist nicht auffindbar.** ✅ **Ein vorzeitiger Maßnahmebeginn ist förderschädlich.** ⚠️❗❗ **Neu und unbequem: Nach der Darstellung einer anderen Kommune erfolgt die Förderung bei Aufnahme frühestens im Jahr 2028.** 👉 **Die schriftliche Anfrage beim Servicebereich bleibt sinnvoll — jetzt mit den beiden verbleibenden Fragen: Was geschieht mit fristgerechten Anträgen ohne freigegebene Verpflichtungsermächtigung, und wann fällt die Bewilligung?** |
 | **In welchem der drei Programmbereiche der Städtebauförderung ist Hettstedt aufgenommen — und seit wann?** | Drei Fragen ans Bauamt: (1) **Programmbereich** (Lebendige Zentren / Sozialer Zusammenhalt / Wachstum und nachhaltige Erneuerung) und Aufnahmejahr; (2) läuft dort die **jährliche Fortsetzungsbeantragung**, und wer führt sie; (3) gibt es ein **integriertes städtebauliches Entwicklungskonzept**, und von wann. 📐 Ohne diese Antwort ist nicht entscheidbar, ob der 30.11. die Stadt überhaupt betrifft — die Aufnahmefrist gilt nur für die **erstmalige** Aufnahme |
 | **Welche Anlagen verlangt das Anmeldeformular des Servicebereichs — und ist eine Anmeldung bis 30.11.2026 noch bearbeitbar?** | Ein Anruf beim **Servicebereich Städtebauförderung des Landesverwaltungsamtes**. 📐 *Eigene Einschätzung:* Ein Formularvorgang mit vorhandenen Unterlagen ist in der verbleibenden Zeit leistbar; ein **neu zu erstellendes integriertes Konzept** nicht. **Die Antwort entscheidet, ob das Programmjahr 2027 noch eine Option ist.** Zweiter, billiger Weg: **kollegialer Anruf in Lutherstadt Eisleben** — wie ist die Nachbarstadt vorgegangen |
 | **Gibt es ein städtisches Kulturdenkmal mit Sanierungsbedarf im Planjahr 2028?** | 📐 Eine Aktenfrage von einer halben Stunde, die entscheidet, ob das Außerkrafttreten der Denkmalpflegerichtlinie zum **30.06.2027** dieses Haus betrifft. Nur wenn ja, ist ein zweiter Finanzierungsweg zu suchen, solange keine Nachfolgerichtlinie vorliegt |
