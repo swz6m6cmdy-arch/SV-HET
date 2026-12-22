@@ -1354,6 +1354,10 @@ Konsolidierungsauflage, die auf Ausgabendisziplin zielt, adressiert damit nicht 
 | ✅ **Die Linke prüft eine Klage (Eva von Angern); die Grünen sprechen vom „ganz großen Stillstand"** | ✅ |
 | ⚠️ **Nach einer Aggregatorquelle reiche ein Regierungsbeschluss nicht aus, der Landtag müsse zustimmen** | ⚠️ **ungeprüfte Rechtsbehauptung** |
 | ⚠️ **Kurth wird hier als „parteilos" bezeichnet, am 09.12.2026 lag „früher CDU-Finanzsenator in Berlin" vor** | ⚠️ **kein zwingender Widerspruch; festzuhalten** |
+| ✅ **Das Finanzministerium hat den Erlass am 10.12.2026 angekündigt** | ✅ **neu am 22.12.2026** |
+| ✅ **Inhalt: grundsätzlich nur noch Pflichtausgaben bis zum Haushaltsplan 2027; Einstellungs- und Übernahmestopp für den gesamten Landesdienst; keine Beförderungen, keine Höhergruppierungen; freiwillige Leistungen dürfen nicht neu bewilligt werden; Ausnahmen im Einzelfall möglich** | ✅ **zwei Fundstellen, eine davon ein rechtswissenschaftliches Fachportal** |
+| ✅❗❗ **Sperre noch nicht genutzter Verpflichtungsermächtigungen** | ✅ **der für die Stadt entscheidende Punkt — er erfasst die Städtebauförderung 2027** |
+| ⚠️❗ **Der Erlass nennt keine Gründe und legt nicht fest, welche Mittel später im regulären Haushalt stehen** | ⚠️ **ausdrückliche Feststellungen der Fundstellen — berührt die ungeprüfte Rechtsbehauptung zur Zustimmung des Landtages** |
 
 ❗❗ **Das ist mehr als die hier seit dem 15.11.2026 geführte vorläufige Haushaltsführung: Es gibt zwei
 Regime hintereinander — eine Haushaltssperre im laufenden Jahr 2026 und ab 01.01.2027 die vorläufige
@@ -1419,6 +1423,24 @@ nicht begonnen hat.**
 📐 **Kommunalbezug der Rundfunkfrage, gering aber nicht null:** **Die Stadt ist als Inhaberin von
 Betriebsstätten selbst Rundfunkbeitragsschuldner.** ⚠️ **Eine Kündigung mit Wirkung Ende 2029 ändert daran
 kurzfristig nichts.** ❌ **Inhaltlich bewertet dieser Kontext die Medienfrage nicht.**
+
+✅❗❗ **ENTSCHIEDEN — belegt am 22.12.2026:** **Der Landtag hat im Dezemberplenum die Kündigung der
+Rundfunkstaatsverträge zum 31.12.2029 beschlossen; eine Expertenkommission soll bis dahin alle nötigen
+Sach- und Rechtsfragen klären** *(Landtagsseite — amtliche Primärquelle).* 📐 **Für die Stadt mittelbar:
+Sie ist mit ihren Betriebsstätten selbst Rundfunkbeitragsschuldnerin. Bis 2029 ändert sich nichts; die
+Expertenkommission ist der Ort, an dem sich etwas entscheidet.**
+
+✅❗ **Ebenfalls im Dezemberplenum, belegt am 22.12.2026:** **Volker Buchloh wurde zum Vizepräsidenten des
+Landesverfassungsgerichts gewählt, Dr. Heidi Völker-Clausen als neues Mitglied** *(Landtagsseite).*
+✅ **Damit ist die seit dem 17.12.2026 offene Frage nach den neu zu besetzenden Richterstellen
+beantwortet.** ❗ **Das ist kein Randthema: Der Rechtsweg einer Gemeinde gegen einen Umlagebescheid und
+gegen den Finanzausgleich führt zu diesem Gericht.**
+
+✅ **Dazu die amtliche Bestätigung des Sitzungsverlaufs:** **Der Zeitplan des Landtages (Stand 10.12.2026)
+weist für die Dezembersitzung zwei Sitzungstage und 21 Tagesordnungspunkte aus, darunter die
+Kinderförderung und eine Änderung des Abgeordnetengesetzes.** ✅ **Das bestätigt die Korrektur vom
+18.12.2026: zwei Sitzungstage, Beschluss am ersten.** ⚠️ **Inhalt und Ergebnis der Änderung des
+Abgeordnetengesetzes sind nicht belegt; ein Kommunalbezug ist nicht erkennbar.**
 
 👉 **Testfall am 16.12.2026 um 13.20 Uhr:** ✅ **Seit einer Verfassungsänderung im Mai bedarf die Kündigung
 von Staatsverträgen der Zustimmung des Landtages**; der **AfD-Antrag Drs. 9/184** will **sieben
@@ -1992,7 +2014,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 20.12.2026)
+## Laufende lokale Vorgänge (Stand 22.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2284,6 +2306,24 @@ Laufzeit? Was gilt ab 01.01.2027 für Arbeitsverhältnis und Betreuungsleistung?
 **Das ist eine andere Art von Problem als die Beitragsfrage — jene ist eine Satzungs- und Kassenfrage,
 eine wegfallende Personalförderung ist eine arbeitsrechtliche und betriebliche Frage mit eigener
 Vorlaufzeit.**
+
+❗❗❗ **GEGENLÄUFIGE EINZELFUNDSTELLE, 22.12.2026 — die folgenreichste ungeprüfte Angabe dieses Kontextes:**
+⚠️ **Nach einem Sekundärportal verschiebt der Gesetzentwurf Drs. 9/63 nicht nur die Frist des
+§ 13 Abs. 4 Satz 2 KiFöG LSA auf den 31.12.2028, sondern auch die Frist für die Sprachförderstellen in
+§ 23.** ⚠️ **Dieselbe Quelle beziffert den Entwurf nach CDU-Angaben auf 26,8 Mio. € (2027) und
+53,8 Mio. € (2028)** — ⚠️ **nicht nachgerechnet.**
+
+| Lage | Folge für die Stadt |
+|---|---|
+| **A — § 23 ist mitverlängert** | ✅ **Keine Maßnahme nötig; die Stellen laufen bis 31.12.2028 weiter** |
+| **B — nur § 13 Abs. 4 Satz 2 ist verlängert** | ❗❗❗ **Die Sprachförderstellen enden am 31.12.2026** |
+
+❗❗❗ **Bis zur Prüfung am Gesetzestext gilt für die Planung weiterhin Lage B — die ungünstigere.**
+📐 **Begründung: Eine Entlastung aus einer Einzelfundstelle wird nicht zur Planungsgrundlage. Das ist
+dieselbe Regel, die am 17.12.2026 nach dem umgekehrten Fehler verschärft wurde — damals war eine
+Negativaussage aus einem unvollständigen Ausschnitt zur Grundlage gemacht worden.**
+👉 **Die Prüfung dauert Minuten, sobald der Text vorliegt: § 23 KiFöG LSA in der neuen Fassung
+aufrufen und die Jahreszahl lesen.**
 
 👉 **Verfahrensfolge für die Stadt:** ❗❗ **Die Entscheidung fällt 16 Tage vor dem Stichtag und fünf
 Arbeitstage vor Weihnachten. Beide Satzungsfassungen — mit und ohne Landesermäßigung — müssen am
@@ -2862,6 +2902,25 @@ Fachdiskussion zirkuliert eine Verschiebung auf 2029/2030, sie betrifft aber die
 gibt keinen belegten Grund mehr, die Satzungsarbeit auf eine erwartete Verschiebung hin aufzuschieben.**
 **Mit Frage 2 — der Bagatellgrenze — kann begonnen werden, ohne die Antwort auf Frage 1 abzuwarten.**
 
+✅❗❗ **ENTSCHIEDEN AM 22.12.2026 — der Bundesrat hat zugestimmt.**
+
+| Befund | Status |
+|---|---|
+| ✅❗❗ **Der Bundesrat hat am 18.12.2026 dem Jahressteuergesetz 2026 in der vom Bundestag am 12.11.2026 beschlossenen Fassung zugestimmt** | ✅ **mehrere unabhängige Fachquellen, übereinstimmend im Datum** |
+| ✅ **Der Bundestagsbeschluss vom 12.11.2026 ist damit bestätigt** | ✅ **am 20.12. noch Einzelfundstelle mit unklarer Datierung** |
+| ✅❗❗ **Das Gesetz enthält keine Verlängerung des § 27 Abs. 22a UStG** | ✅ |
+| ❗ **Verkündung im Bundesgesetzblatt** | ⚠️ **nicht belegt; eine Quelle schreibt, sie solle noch 2026 erfolgen — Formalschritt ohne Einfluss auf das Ergebnis** |
+| ⚠️ **Eine Fundstelle datiert ihren Beitrag auf den 19.12.2026, die Sitzung selbst auf den 18.12.** | ⚠️ **Artikeldatum gegen Sitzungsdatum; die übrigen Quellen nennen den 18.12.** |
+
+> ✅ **Ab dem 1. Januar 2027 gilt § 2b UStG für Kommunen. Eine weitere Verschiebung findet nicht statt.**
+
+📐 **Zwei Klarstellungen gegen Fehlschlüsse:** 📐 **§ 2b UStG wirkt unmittelbar und verlangt keine
+Satzungsänderung zum Stichtag. Ob die Stadt die Steuer brutto weiterreicht, die Gebühr netto senkt oder
+zunächst nichts ändert, ist eine Entscheidung des Rates, keine Frist.** ❗❗ **Die Buchhaltung trifft es
+dagegen sofort: Ab dem 01.01.2027 ist jeder Gebührenbescheid steuerlich einzuordnen.**
+👉 **Die vier Prüffragen vom 19.12. rücken um eine Position auf: zuerst die Bagatellgrenze, dann die
+Wettbewerbsfrage, zuletzt der Vorsteuerabzug.**
+
 ## Bekanntmachungswesen
 
 ❗❗ **Befund vom 06.12.2026 — die Listung der amtlichen Bekanntmachungen endet im Juni.** Nach mehreren
@@ -3008,6 +3067,12 @@ rechnerisch aufgeht.**
 > dessen Stimmensumme 29 übersteigt, kann den Stadtrat Hettstedt nicht betreffen; bei mehr als 25
 > abgegebenen Stimmen ist der Treffer erklärungsbedürftig.** 📐 **Sie prüft — wie die Doppik-Regel —
 > nicht die Glaubwürdigkeit der Quelle, sondern die innere Möglichkeit ihres Inhalts.**
+> ❗ **BEGRENZUNG, festgehalten am 22.12.2026 nach dem ersten Grenzfall:** **Die Regel erfasst nur
+> Beschlüsse des Gesamtrates.** **Ein Ausschussergebnis ist von ihr nicht erfasst, weil Ausschüsse
+> kleiner sind als der Rat.** 👉 **Für Ausschusstreffer bleibt es bei Domain- und Ortsprüfung.**
+> 📐 **Konkret: Der Treffer „Finanzausschuss beschließt den Stadthaushalt für 2027 mit 11 Ja- gegen
+> 6 Neinstimmen“ hat 17 Stimmen — die Regel schließt ihn nicht aus; hier trugen Domainsperre und
+> Ortsprüfung. Der Treffer mit 40 Stimmen dagegen ist von ihr ausgeschlossen.**
 
 ❗❗ **Rechtsfrage, die daraus folgt (20.12.2026):** **Bemisst sich die Mehrheit im Stadtrat nach der
 gesetzlichen Mitgliederzahl (28, dann 15 Stimmen) oder nach den besetzten Sitzen (25, dann 13)?**
@@ -3120,6 +3185,22 @@ Ergebnis als „nicht indexiert" gedeutet.** 📐 **Das ist kein Quellenproblem,
 Anwendungsfehler: Der Kontext wird fortgeschrieben, aber bei der Tagesrecherche nicht konsequent
 gegengelesen.** 👉 **Verfahrensregel ab 22.11.2026: Bevor ein Suchergebnis als „nichts auffindbar"
 vermerkt wird, ist zu prüfen, ob dieser Kontext die Erklärung schon enthält.**
+✅ **Erste und zweite Anwendung mit positivem Ergebnis, 22.12.2026:** **Die Recherche warf zwei
+Widersprüche aus — Peter Kurth gegen Michael Richter als Finanzminister und Ulrich Siegmund gegen
+Sven Schulze als Ministerpräsident.** ✅ **Beide sind keine Widersprüche, sondern Amtswechsel: Richter
+bis zum Regierungswechsel, Kurth seit dem 08.12.2026; Siegmund seit dem 08.12.2026, während die
+Gegenfundstelle nach Angabe der Trefferliste rund 570 Tage alt ist.**
+👉 **Zusatzregel ab 22.12.2026: Bei Personenangaben ist zuerst das Alter der Fundstelle zu prüfen,
+nicht ihre Glaubwürdigkeit. Ein Regierungswechsel macht jede ältere Quelle zwangsläufig falsch, ohne
+dass sie je falsch war.** 📐 **Das betrifft auch Zahlen aus solchen Quellen: Die Personenangabe ist
+überholt, die Zahlen können gültig bleiben — beides ist getrennt zu bewerten.**
+
+❗ **Ausfall festgehalten, 22.12.2026:** **Am 21.12.2026 ist keine Ausgabe erschienen.** **Sie war
+recherchiert, aber nicht fertiggestellt: Die Arbeitsumgebung wurde während der Erstellung neu gestartet,
+und die bereits geschriebenen Teile lagen in einem temporären Verzeichnis, das dabei verloren ging.**
+✅ **Die Rechercheergebnisse jenes Tages sind in der Ausgabe vom 22.12.2026 vollständig enthalten.**
+👉 **Verfahrensregel ab 22.12.2026: Eine Ausgabe wird früh in das Projektverzeichnis geschrieben und
+dort fortgeschrieben, statt erst am Ende aus temporären Teilen zusammengesetzt zu werden.**
 
 ⚠️ **Widerspruch in den Pfadangaben, sichtbar geworden am 22.11.2026:** Dieser Kontext führt
 **`hettstedt.de/neuigkeiten/bekanntmachungen/`**, eine Fundstelle vom 22.11.2026 nennt
@@ -3511,7 +3592,8 @@ steht, ist beantwortet.** ❌ **Es war nicht STARK V und keine Entschuldung**, s
 | Zwei Formen | **Bedarfszuweisung** (Zuschuss, senkt die Schulden) oder **Liquiditätshilfe** (zinsloses Darlehen, verschiebt sie zinsfrei) — jeweils **auf Antrag** |
 | ❗ **Nachrangigkeit** | **nachrangig gegenüber anderen Finanzierungsquellen der Kommune** |
 | Voraussetzungen ⚠️ | u. a. **dauernde Leistungsfähigkeit** nach dem **Haushaltskonsolidierungskonzept (HKS)** |
-| **Volumen 2026** | **40,9 Mio. €** |
+| **Volumen 2026** | **40,9 Mio. €** — ✅ **am 22.12.2026 an der Seite des Finanzministeriums bestätigt** |
+| **Bezugsgröße, neu am 22.12.2026** | ✅ **Finanzausgleichsmasse 2026 rund 2,136 Mrd. €** (Haushaltsplan, über eine Landesmitteilung). 📐 *Eigene Überschlagsrechnung:* **Der Ausgleichsstock ist rund 1,9 % der Finanzausgleichsmasse.** 📐 **Das ordnet die Größenordnung ein und relativiert nichts: Für eine einzelne Kommune unter Konsolidierungsauflage kann ein Anteil daran den Unterschied machen.** ⚠️ **Beide Werte betreffen 2026; für 2027 liegt nichts vor, weil der Haushalt nicht beschlossen ist** |
 | Antragsfrist | ⚠️ **nicht auffindbar** |
 
 **Bewilligungen 2026** ⚠️: **Oberharz am Brocken knapp 10 Mio. €** (PM 13.03.2026, Anlass unbekannt);
@@ -3624,6 +3706,17 @@ Wahl der sachsen-anhaltischen Mitglieder der 18. Bundesversammlung. ⚠️ **Ein
 aus den Ankündigungen für den ersten Tag nicht hervor** — am zweiten Sitzungstag erneut zu prüfen.
 
 ## Landeshaushalt 2027 und kommunale Folgekette (belegt am 21.11.2026)
+
+✅❗❗ **TERMIN, erstmals belegt am 22.12.2026:** ⚠️ **Nach dem Redemanuskript der Regierungserklärung
+will die Landesregierung den Haushalt 2027 im April oder Mai beschließen** *(Nachrichtenportal, das aus
+dem Manuskript zitiert — einzige Fundstelle für die Terminangabe).* ✅ **Das deckt sich mit der
+Einschätzung des Präsidenten des Landesrechnungshofs vom 18.12.2026, die vorläufige Haushaltsführung
+werde bis etwa Mitte 2027 dauern — zwei unabhängige Wege, dasselbe Ergebnis.**
+❌ **Die Annahme „Entwurf im Januar“ ist damit gegenstandslos.**
+👉 **Folge für die Stadt: Die Liquiditätsvorsorge ist für zwei Quartale aufzustellen, ein drittes als
+Reserve zu denken.** ⚠️ **Haushaltslücke rund 1 Mrd. € nach Angaben der Ministerien; der Rechnungshof
+spricht von deutlich mehr — Angaben variieren je nach Quelle und werden hier nicht als Zahl geführt.**
+
 
 **Dieser Kontext hat die vorläufige Haushaltsführung des Landes seit dem 15.11.2026 als eines von
 mehreren Szenarien geführt. Sie ist es nicht mehr.**
@@ -3758,6 +3851,30 @@ zitierfähig — nur als Hinweis)*.
 Städte und Gemeinden Sachsen-Anhalts appellieren gemeinsam an Landesregierung und Landtag, die im
 Landeshaushalt vorgesehene Verpflichtungsermächtigung für die Städtebauförderung des Jahres 2027
 unverzüglich freizugeben** — ⚠️ andernfalls seien **Millionen-Investitionen** gefährdet.
+
+❗❗❗ **BEZIFFERT AM 22.12.2026 — der Vorgang hat jetzt einen Betrag:**
+
+| Befund | Status |
+|---|---|
+| ❗❗ **Den Städten und Gemeinden des Landes droht der Verlust von rund 90 Mio. € aus der Städtebauförderung für 2027 bis 2032** | ✅ **Warnung des Städte- und Gemeindebundes, aufgegriffen von der CDU-Landtagsfraktion** |
+| ❗❗ **Damit stehen rund 180 Mio. € Investitionen in Innenstädte, Ortskerne und Wohnquartiere auf dem Spiel** | ✅ **dieselbe Quellenlage** |
+| ❗❗ **Mechanismus: Bleibt das Land seinen Beitrag schuldig, kann der Bund die für Sachsen-Anhalt vorgesehenen Mittel auf andere Länder verteilen** | ✅ **Darstellung der CDU-Fraktion** |
+| ✅ **Landesgeschäftsführer Bernward Küper: Wer die Verpflichtungsermächtigung nicht freigibt, gefährdet Investitionen von morgen** | ✅ **namentlich zugeordnet, neu** |
+| ✅ **Der Abgeordnete Tannert (CDU) richtet den Vorwurf an Ministerpräsident Siegmund persönlich** | ✅ **Fraktionsmitteilung — als Vorgang notiert, nicht als Bewertung** |
+| ⚠️ **Die Beträge stammen aus Verbands- und Fraktionsmitteilung** | ⚠️ **nicht unabhängig geprüft; die Zuordnung auf einzelne Jahre ist nicht erkennbar** |
+
+📐 **Der Mechanismus, zusammengesetzt aus drei Befunden:** **(1)** ✅ **Die Verpflichtungsermächtigung ist nicht
+bloß nicht freigegeben, sondern vom Haushaltssperre-Erlass ausdrücklich erfasst — er sperrt noch nicht
+genutzte Verpflichtungsermächtigungen.** **(2)** ✅ **Ohne Landesanteil kann der Bund die Mittel anderen
+Ländern zuteilen — der Verlust wäre endgültig, nicht aufgeschoben.** **(3)** ⚠️ **Der Landeshaushalt 2027
+wird erst im April oder Mai beschlossen — eine Heilung über den regulären Haushalt käme für Zusagen, die
+2026 hätten erteilt werden müssen, zu spät.** ⚠️ **Die Verknüpfung der drei Bausteine ist eine eigene
+Schlussfolgerung aus der Funktionsweise des Instruments, keine Aussage einer Quelle.**
+❗ **Dazu der Satz aus dem Erlass, der mehr erklärt als jede Absichtsvermutung:** ✅ **Freiwillige Leistungen
+dürfen nicht neu bewilligt werden.** 📐 **Die Städtebauförderung ist für das Land keine Pflichtausgabe.**
+👉 **Praktische Folge für die Stadt: Betroffen ist nur, wer einen Antrag gestellt hat. Die seit dem
+21.11.2026 offene Frage, ob zum 30.11.2026 eingereicht wurde, ist damit die Frage mit dem höchsten
+Geldwert — ohne Antrag ist jede Eingabe gegenstandslos.**
 
 ❗ **Das betrifft unmittelbar die Frist 30.11.2026 für die erstmalige Aufnahme in das Programmjahr
 2027.** 👉 **Trotzdem fristgerecht beantragen: ein nicht gestellter Antrag ist in jedem Szenario
@@ -3901,7 +4018,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 20.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 22.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
