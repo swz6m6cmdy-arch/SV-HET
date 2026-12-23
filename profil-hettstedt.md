@@ -1358,6 +1358,35 @@ Konsolidierungsauflage, die auf Ausgabendisziplin zielt, adressiert damit nicht 
 | ✅ **Inhalt: grundsätzlich nur noch Pflichtausgaben bis zum Haushaltsplan 2027; Einstellungs- und Übernahmestopp für den gesamten Landesdienst; keine Beförderungen, keine Höhergruppierungen; freiwillige Leistungen dürfen nicht neu bewilligt werden; Ausnahmen im Einzelfall möglich** | ✅ **zwei Fundstellen, eine davon ein rechtswissenschaftliches Fachportal** |
 | ✅❗❗ **Sperre noch nicht genutzter Verpflichtungsermächtigungen** | ✅ **der für die Stadt entscheidende Punkt — er erfasst die Städtebauförderung 2027** |
 | ⚠️❗ **Der Erlass nennt keine Gründe und legt nicht fest, welche Mittel später im regulären Haushalt stehen** | ⚠️ **ausdrückliche Feststellungen der Fundstellen — berührt die ungeprüfte Rechtsbehauptung zur Zustimmung des Landtages** |
+| ❗❗ **WIDERSPRUCH, 23.12.2026: Ein Kommunalfachportal schreibt, auf Landesebene gebe es nach Angaben des Ministeriums keine förmliche Haushaltssperre** | ⚠️ **Einzelfundstelle, aber Fachportal — steht gegen die detaillierte Darstellung des rechtswissenschaftlichen Portals** |
+
+❗❗ **Der Widerspruch wird nicht geglättet: Beides sind seriöse Fachquellen, und beides kann nicht zugleich
+in demselben Sinn gelten.** 📐 *Eigene Lesart, ausdrücklich als solche gekennzeichnet und nicht belegt:*
+📐 **Der Widerspruch löst sich wahrscheinlich in der Begrifflichkeit auf. Eine Haushaltssperre im
+haushaltsrechtlichen Sinn ist ein förmlicher Akt mit eigener Rechtsfolge. Ein Erlass, der die
+Bewirtschaftung einschränkt — nur Pflichtausgaben, keine neuen freiwilligen Leistungen, gesperrte
+Verpflichtungsermächtigungen — kann dieselbe praktische Wirkung haben, ohne dieser förmliche Akt zu sein.**
+⚠️ **Welche Darstellung das Ministerium meint, ist von außen nicht zu entscheiden.**
+❗ **Warum das nicht Begriffsklauberei ist: An dieser Unterscheidung hängt die seit dem 16.12.2026 geführte,
+ungeprüfte Rechtsbehauptung, der Landtag müsse einer Haushaltssperre zustimmen — ist es kein förmlicher
+Akt, läuft sie ins Leere, und auch die angekündigte Klageprüfung träfe einen anderen Gegenstand.**
+✅ **An der praktischen Wirkung für die Städtebauförderung ändert es nichts: Die Verpflichtungsermächtigung
+ist nach beiden Darstellungen nicht nutzbar.**
+
+❗❗ **Und ein Befund mit unmittelbarem Bezug zur Stadt — ein drittes Notregime:** ⚠️ **Kommunale
+Haushaltssperren bestehen in Sachsen-Anhalt sehr wohl, und sie werden hier 2026 von der Aufsichtsbehörde
+angeordnet, anders als in den meisten anderen Ländern, wo die Kommune selbst entscheidet** *(Einzelfundstelle,
+Kommunalfachportal — in diesem Kontext neu).* 📐 **Dieses Profil führt seit dem 09.11.2026 zwei
+Haushaltsnotregime: Art. 94 Verf LSA für das Land und § 104 KVG LSA für die Stadt. Hier kommt ein drittes
+hinzu.** ❗ **Für eine Stadt unter Haushaltskonsolidierungskonzept mit Laufzeit bis 2034 ist das kein
+theoretischer Fall.**
+👉 **Drei Prüffragen:** **(1)** ❗❗ **Auf welcher Rechtsgrundlage kann die Kommunalaufsicht der Stadt eine
+Haushaltssperre anordnen, und unter welchen Voraussetzungen?** *(Rechtsamt)* **(2)** ❗❗ **Ist gegen eine
+Kommune im Landkreis Mansfeld-Südharz 2026 eine solche Anordnung ergangen?** *(Kämmerei, Hauptamt)*
+**(3)** ❗ **Welche Folgen hätte sie für laufende Förderanträge und für die Verrechnung aus dem
+Kreisumlage-Vergleich?** *(Kämmerei)*
+⚠️ **Ausdrücklich: Die Fundstelle nennt keine betroffene Kommune in Mansfeld-Südharz. Es gibt keinen
+Anhaltspunkt für eine Betroffenheit Hettstedts. Die Fragen dienen der Vorsorge, nicht der Reaktion.**
 
 ❗❗ **Das ist mehr als die hier seit dem 15.11.2026 geführte vorläufige Haushaltsführung: Es gibt zwei
 Regime hintereinander — eine Haushaltssperre im laufenden Jahr 2026 und ab 01.01.2027 die vorläufige
@@ -2014,7 +2043,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 22.12.2026)
+## Laufende lokale Vorgänge (Stand 23.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2324,6 +2353,43 @@ dieselbe Regel, die am 17.12.2026 nach dem umgekehrten Fehler verschärft wurde 
 Negativaussage aus einem unvollständigen Ausschnitt zur Grundlage gemacht worden.**
 👉 **Die Prüfung dauert Minuten, sobald der Text vorliegt: § 23 KiFöG LSA in der neuen Fassung
 aufrufen und die Jahreszahl lesen.**
+
+✅❗❗ **§ 23 IDENTIFIZIERT AM 23.12.2026 — der Vorgang ist größer als bisher geführt:**
+
+| Befund | Status |
+|---|---|
+| ✅❗❗ **§ 23 KiFöG LSA regelt die Förderung von „Tageseinrichtungen mit besonderen Bedarfen“ — das Land finanziert dafür 255 Vollzeitäquivalente** | ✅ **mehrere Fundstellen, darunter eine Darstellung des Sozialministeriums** |
+| ✅ **Die sprachliche Förderung soll einen Schwerpunkt dieser Bedarfskita-Förderung bilden** | ✅ |
+| ✅❗❗ **Ehemalige Sprach-Kitas können seit dem 01.08.2025 im Rahmen der Bedarfskitas nach § 23 gefördert werden; auch die Stellen der Sprachberaterinnen und Sprachberater aus dem früheren Bundesprogramm sind eingeflossen** | ✅ **der Befund, der die Lage erklärt** |
+| ✅ **Die Befristung auf den 31.12.2026 geht auf eine Fortführung vom 17.12.2024 zurück** | ✅ **nach einer Mitteilung des Landtages** |
+| ⚠️ **Ein Bericht des Landesrechnungshofs bezieht sich auf eine ältere Absatzstruktur (§ 23 Abs. 5)** | ⚠️ **nicht als geltender Stand verwendbar** |
+
+⚠️ **Zahlenwiderspruch 105 gegen 255, nicht aufgelöst:** 📐 **Lesart A — die 105 sind die aus dem früheren
+Sprach-Kita-Programm übernommenen Stellen, die 255 der gesamte Bedarfskita-Topf; das passt zu der Angabe,
+die Programmstellen seien eingeflossen.** 📐 **Lesart B — beide Zahlen zählen Verschiedenes, etwa Personen
+gegen Vollzeitäquivalente.** ❗ **Von außen nicht entscheidbar. Erheblich ist schon jetzt: Läuft die
+Befristung aus, steht nicht eine Förderung von 105 Stellen zur Disposition, sondern die
+Bedarfskita-Förderung insgesamt.**
+
+❗❗ **Die Frage ans eigene Haus ändert sich damit — vier Fragen statt einer:** **(1)** ❗❗❗ **Ist eine
+Kindertageseinrichtung der Stadt oder des Eigenbetriebs als Tageseinrichtung mit besonderem Bedarf nach
+§ 23 anerkannt und gefördert?** **(2)** ❗❗ **Wenn ja: wie viele Vollzeitäquivalente, mit welcher
+Bewilligungsdauer, und ist die Bewilligung auf den 31.12.2026 befristet?** **(3)** ❗❗ **War eine
+Einrichtung früher Sprach-Kita im Bundesprogramm und ist seit dem 01.08.2025 in § 23 überführt worden?**
+**(4)** ❗ **Gibt es eine übernommene Sprachberaterstelle?**
+📐 **Der Unterschied zur bisherigen Frage: Die alte konnte „nein“ ergeben, obwohl die Stadt betroffen ist —
+nämlich dann, wenn die Förderung nicht mehr „Sprachförderstelle“ heißt, sondern „Bedarfskita“.**
+
+❗ **Selbstkorrektur am 23.12.2026 zur Formulierung vom 22.12.:** **Dort stand, eine Einzelfundstelle sage,
+Drs. 9/63 verschiebe „auch die Frist für die Sprachförderstellen in § 23“.** ⚠️ **Die heutige Auswertung
+derselben Quelle lautet anders: Die Stellen würden nicht in einem separaten Verfahren entschieden, sondern
+hängen am selben Gesetz wie die Geschwisterregelung; die Paragrafenangabe § 23 ließ sich heute nicht
+bestätigen.** ❗ **Der Widerspruch zwischen zwei Auswertungen derselben Fundstelle wird nicht geglättet.**
+📐 **Übereinstimmend und deshalb belastbarer: Die Stellen hängen am selben Gesetz, und der Entwurf sieht
+eine Verlängerung bis 31.12.2028 vor. Dieses Gesetz ist am 15.12.2026 beschlossen worden.** ❗❗ **Die
+Wahrscheinlichkeit spricht damit für Lage A; Planungsgrundlage bleibt trotzdem Lage B, weil die Quelle auf
+den 06.12.2026 datiert und den Entwurf beschreibt — und Entwürfe werden im Ausschuss geändert, wie Drs.
+9/44 und 9/46 zeigen, die abgelehnt wurden.**
 
 👉 **Verfahrensfolge für die Stadt:** ❗❗ **Die Entscheidung fällt 16 Tage vor dem Stichtag und fünf
 Arbeitstage vor Weihnachten. Beide Satzungsfassungen — mit und ohne Landesermäßigung — müssen am
@@ -3175,6 +3241,24 @@ Rechercheproblem.**
 2014** indexiert. 📐 **Das heißt nicht, dass neuere Sitzungen fehlen — nur dass die Suchmaschine sie
 nicht erfasst.** 👉 **Direkt aufrufen, nicht über eine Suchmaschine.**
 
+✅❗❗ **ZUGANG, neu am 23.12.2026 — die amtliche Lesefassung des Landesrechts:** **Das Land führt unter
+`landesrecht.sachsen-anhalt.de` eine amtliche Lesefassung des KiFöG mit stabilen Dokumenten-Kennungen.**
+**Das Gesetz trägt `jlr-NNLST00004156`, § 23 die Kennung `NNLST00004156NN00000000087`; ein verlinktes
+Inhaltsverzeichnis führt zu den einzelnen Paragrafen.** ✅ **Letzte dort eingearbeitete Änderung: Gesetz
+vom 16.02.2026, GVBl. LSA S. 46, mit dem die §§ 12d und 12e neu eingefügt wurden; Fassung gültig ab
+01.01.2026.** ❗❗ **Die Änderung vom 15.12.2026 ist dort noch nicht eingearbeitet — das erklärt die
+erfolglose Suche nach dem Gesetzestext seit dem 18.12.2026.**
+👉 **Verfahrensregel ab 23.12.2026: Für eine Frage des Landesrechts ist zuerst die amtliche Lesefassung im
+Landesrecht-Portal zu suchen, nicht die Nachrichtenlage.** 📐 **Dieselbe Korrektur wie am 24.11.2026 für
+kommunale Vorgänge — damals Ratsinformationssystem statt Nachrichten, heute Lesefassung statt
+Pressemeldung.**
+⚠️ **Einschränkung, die dazugehört: Eine Lesefassung hinkt der Verkündung nach. Wer die Dezemberänderung
+dort nicht findet, darf daraus nicht schließen, dass sie nicht beschlossen wurde — sie ist amtlich
+belegt.** ❗ **Genau dieser Fehler wurde am 16.12.2026 schon einmal gemacht: aus einem unvollständigen
+Ausschnitt eine Negativaussage abzuleiten.** 👉 **Der schnellste Weg zum Wortlaut ist die Drucksache 9/63
+selbst im Dokumentensystem des Landtages — sie enthält den Änderungsbefehl im Klartext und ist seit dem
+05.11.2026 öffentlich.**
+
 👉 **Verfahrensregel ab 24.11.2026: Für eine Kommune ist zuerst nach Ratsinformationssystem,
 Sitzungskalender, Beschlussvorlagen und Satzungssammlung zu suchen — nicht nach Nachrichten über die
 Kommune.** 📐 **Dritte Verfahrenskorrektur in drei Tagen, alle mit derselben Ursache: zu enges Suchen.**
@@ -4018,7 +4102,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 22.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 23.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
