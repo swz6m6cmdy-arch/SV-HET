@@ -2043,7 +2043,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 23.12.2026)
+## Laufende lokale Vorgänge (Stand 24.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2391,6 +2391,30 @@ Wahrscheinlichkeit spricht damit für Lage A; Planungsgrundlage bleibt trotzdem 
 den 06.12.2026 datiert und den Entwurf beschreibt — und Entwürfe werden im Ausschuss geändert, wie Drs.
 9/44 und 9/46 zeigen, die abgelehnt wurden.**
 
+✅❗❗ **FUNDSTELLE GEFUNDEN AM 24.12.2026:** **Die Drucksache 9/63 liegt im Dokumentensystem des Landtages
+unter `padoka.landtag.sachsen-anhalt.de/files/drs/wp9/drs/d0063rge.pdf`.** ✅ **Sie ändert zwei Vorschriften:
+§ 13 Abs. 4 Satz 2 und § 23 Abs. 1 Satz 1 KiFöG LSA.** ✅ **Die Befristung der Bedarfskita-Förderung steht
+damit in Absatz 1 Satz 1 — nicht in Absatz 5, wie der ältere Rechnungshofbericht nahelegte.**
+❌ **Der Volltext ist in dieser Umgebung nicht abrufbar; im Rathaus ist es ein Klick.**
+
+❗❗ **Drei Auswertungen derselben Sekundärquelle, drei Fassungen — der eigentliche Befund:**
+
+| Tag | Ergebnis der Auswertung |
+|---|---|
+| **22.12.** | ⚠️ **§ 13 Abs. 4 Satz 2 auf das Jahr 2028; auch die Frist in § 23 solle verschoben werden** |
+| **23.12.** | ⚠️ **Die Stellen hängen am selben Gesetz; die Paragrafenangabe § 23 nicht bestätigt** |
+| **24.12.** | ⚠️ **§ 13 Abs. 4 Satz 2 auf 31.12.2027 und § 23 Abs. 1 Satz 1 auf „31. …“ (abgeschnitten) — bei gleichzeitiger Zusammenfassung „Verlängerung bis 31.12.2028“** |
+
+📐 *Eigene Bewertung:* **Die Jahreszahl 2028 ist die belastbarere, nicht nach Mehrheit der Auswertungen,
+sondern weil die Landtagsseite selbst schreibt, der Geschwisterbonus bleibe bis Ende 2028. Die „2027“ ist
+aller Wahrscheinlichkeit nach ein Artefakt eines abgeschnittenen Zitats.** ⚠️ **Als Einschätzung geführt,
+nicht als Befund.**
+
+> ❗ **VERFAHRENSREGEL AB 24.12.2026:** **Eine Detailfrage am Normtext — Paragraf, Absatz, Satz, Jahreszahl —
+> wird nicht über Suchzusammenfassungen geklärt, sondern nur am Normtext selbst.** 📐 **Zusammenfassungen
+> kürzen, und bei Normtexten steckt die Aussage genau in dem, was gekürzt wird.** 👉 **Was dieses Briefing
+> beitragen kann, ist die Fundstelle.**
+
 👉 **Verfahrensfolge für die Stadt:** ❗❗ **Die Entscheidung fällt 16 Tage vor dem Stichtag und fünf
 Arbeitstage vor Weihnachten. Beide Satzungsfassungen — mit und ohne Landesermäßigung — müssen am
 15.12.2026 fertig sein, einschließlich Bekanntmachungsweg.** 📐 **Für eine Satzungsänderung mit
@@ -2690,6 +2714,7 @@ Bekanntmachungen der Stadt; für Vorlagen ist stets die Beschlussniederschrift m
 
 | Sitzung | Beschluss | Status |
 |---|---|---|
+| **13. Stadtrat, 10.02.2026** | ✅ **Beschlüsse amtlich bekanntgemacht** *(Inhalt nicht ausgewertet; neu am 24.12.2026 — füllt eine Lücke im Sitzungszyklus)* | ✅ |
 | **14. Stadtrat, 24.03.2026** | ❗❗ **Änderung der Kostenbeitragssatzung Kinderbetreuung** — mehrheitlich | ⚠️ |
 | **14. Stadtrat, 24.03.2026** | ✅ **„Neubau Kunstrasenplatz" für den FC Hettstedt einschließlich Nutzungsvertrag und Durchführungsregeln** — mehrheitlich, ⚠️ nach emotionaler Debatte | ⚠️ |
 | **HWV-Ausschuss, 13. Sitzung, 22.04.2026** | Beschluss amtlich bekanntgemacht | ✅ |
@@ -2979,6 +3004,24 @@ gibt keinen belegten Grund mehr, die Satzungsarbeit auf eine erwartete Verschieb
 | ⚠️ **Eine Fundstelle datiert ihren Beitrag auf den 19.12.2026, die Sitzung selbst auf den 18.12.** | ⚠️ **Artikeldatum gegen Sitzungsdatum; die übrigen Quellen nennen den 18.12.** |
 
 > ✅ **Ab dem 1. Januar 2027 gilt § 2b UStG für Kommunen. Eine weitere Verschiebung findet nicht statt.**
+
+✅❗❗ **VERKÜNDET — belegt am 24.12.2026; die Kette ist lückenlos:**
+
+| Schritt | Datum | Status |
+|---|---|---|
+| **Gesetzesbeschluss des Bundestages** | **12.11.2026** | ✅ |
+| **Zustimmung des Bundesrates** | **18.12.2026** | ✅ |
+| **Ausfertigung** | **Berlin, 21.12.2026** | ✅ **Bundesgesetzblatt selbst** |
+| **Verkündung: BGBl. Teil I 2026, Nr. 408, ausgegeben zu Bonn** | **22.12.2026** | ✅ **Primärquelle `recht.bund.de`** |
+| **Inkrafttreten: vorbehaltlich der Absätze 2 bis 8 am Tag nach der Verkündung; viele Einzelregelungen ab 01.01.2027** | **23.12.2026 bzw. 01.01.2027** | ✅ |
+| ⚠️ **Seitenzahl im Bundesgesetzblatt** | — | ⚠️ **aus dem Treffer nicht erkennbar** |
+
+👉 **Diese Fundstelle gehört in jede Vorlage und ersetzt sämtliche Fachportalverweise:**
+**Jahressteuergesetz 2026 vom 21. Dezember 2026, BGBl. I 2026 Nr. 408.**
+📐 **Einordnung: Vom ersten Hinweis am 15.12.2026 — einem Lokalmedium ohne Rechtsgrundlage — bis zur
+Verkündungsfundstelle am 24.12.2026 hat die Klärung neun Tage gedauert.**
+❌ **Landesseitig ist sieben Tage vor Inkrafttreten weiterhin nichts auffindbar: kein Erlass, kein Hinweis
+der Kommunalaufsicht, keine Handreichung des Städte- und Gemeindebundes — neunter Tag.**
 
 📐 **Zwei Klarstellungen gegen Fehlschlüsse:** 📐 **§ 2b UStG wirkt unmittelbar und verlangt keine
 Satzungsänderung zum Stichtag. Ob die Stadt die Steuer brutto weiterreicht, die Gebühr netto senkt oder
@@ -4102,7 +4145,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 23.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 24.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
@@ -4372,6 +4415,6 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | Denkmalrecht vor Ort (untere Denkmalschutzbehörde) | **Landkreis Mansfeld-Südharz** ⚠️ aus § 4 DSchG LSA gefolgert |
 | Verbandsarbeit (kreisangehörige Städte) | Städte- und Gemeindebund Sachsen-Anhalt, Präsident Andreas Dittmann |
 | Städtebauförderung (Programm und Erlass) | Ministerium für Infrastruktur und Digitales (MID) |
-| **Kandidatenliste kommunaler Förderprogramme** | ⚠️ **„Fördermöglichkeiten für Kommunalakteure in Sachsen-Anhalt", LVG LSA, Stand Oktober 2025** — **neu am 07.12.2026.** 📐 **Ein Jahr alt und damit keine Fristenquelle, aber als Abgleichliste gegen die eigene Programmliste nützlich.** ❌ **Fristen daraus nicht übernehmen** |
+| **Kandidatenliste kommunaler Förderprogramme** | ✅ **„Fördermöglichkeiten für Kommunalakteure in Sachsen-Anhalt", LVG LSA** — **neu am 07.12.2026, korrigiert am 24.12.2026.** ✅ **Es gibt neuere Stände: März 2026 und August 2026; der hier geführte Stand Oktober 2025 war überholt.** 📐 **Die Reihe erscheint offenbar mehrmals jährlich und ist damit ein wiederkehrend zu prüfender Zugang, kein einmaliger Fund.** ⚠️ **Herausgeber ist die Landesvereinigung für Gesundheit; der Schwerpunkt dürfte auf gesundheits- und sozialbezogenen Programmen liegen.** ⚠️❗ **In der Fassung März 2026 steht eine Projektförderung mit Bewerbungsfrist 31.12.2026, Förderumfang bis 150.000 €, Eigenmittel mindestens 10 %, Förderdauer bis 31.12.2028 — der Programmname ist im Auszug nicht erkennbar.** 👉 **Die Fassung August 2026 aufrufen und nachsehen, welches Programm das ist.** ❌ **Fristen werden aus dieser Liste weiterhin nicht übernommen, sondern nur zum Anlass genommen, beim Programmgeber nachzufragen** |
 | **⚠️ Nicht verwendbare Quelle** | **Förderdatenbank des Bundes, Seite „EFRE/JTF — nachhaltige, multimodale Mobilität"**: nennt **auf derselben Seite 31.12.2027 und 15.02.2028** als letzten Antragstermin — ❗ **Selbstwiderspruch, festgestellt am 07.12.2026; nicht verwenden, bevor er geklärt ist.** 📐 **Dritter Fall dieser Art; die Regel vom 30.11.2026 gilt: bei jeder Zahl zuerst die Herkunft prüfen** |
 | Städtebauförderung (Aufnahme, Formulare, Bewilligung) | **Servicebereich Städtebauförderung, Landesverwaltungsamt** · Frist **30.11.** für das folgende Programmjahr |
