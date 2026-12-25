@@ -1388,6 +1388,52 @@ Kreisumlage-Vergleich?** *(Kämmerei)*
 ⚠️ **Ausdrücklich: Die Fundstelle nennt keine betroffene Kommune in Mansfeld-Südharz. Es gibt keinen
 Anhaltspunkt für eine Betroffenheit Hettstedts. Die Fragen dienen der Vorsorge, nicht der Reaktion.**
 
+❗ **SELBSTKORREKTUR AM 25.12.2026 zum vorstehenden Absatz:** **Der Satz war formal richtig und sachlich
+unvollständig.** ✅ **Dieser Kontext führt seit Wochen die Pressemitteilung des Landesverwaltungsamtes vom
+20.03.2026: Bei der Genehmigung des Kreishaushalts 2026 wurde dem Landkreis Mansfeld-Südharz eine
+Haushaltssperre zur Reduzierung des Defizits angeordnet. Der Landkreis ist also selbst ein Fall genau
+dieser Praxis — und das stand bereits im eigenen Material.**
+👉 **Erweiterung der Regel vom 22.11.2026: Sie gilt nicht nur für den Vermerk „nichts auffindbar“,
+sondern auch für „kein Anhaltspunkt“. Eine Negativaussage über die eigene Umgebung ist erst zulässig,
+wenn der eigene Kontext dagegen geprüft wurde.**
+
+✅❗❗ **KONKRETISIERUNG AM 25.12.2026 — drei namentliche Fälle:** **Das Landesverwaltungsamt hat 2026
+mehreren Kommunen bei der Genehmigung ihrer Haushalte Haushaltssperren auferlegt, darunter der
+Landeshauptstadt Magdeburg, dem Landkreis Harz und dem Burgenlandkreis** *(Kommunalfachportal).*
+📐 **Der Mechanismus ist damit benannt: Die Sperre wird bei der Haushaltsgenehmigung auferlegt — derselbe
+Vorgang, aus dem beim Landkreis Mansfeld-Südharz die Auflagen vom 20.03.2026 stammen.**
+👉 **Drei Fragen statt der bisherigen zwei:** **(1)** ❗❗ **Wirkt die dem Landkreis auferlegte
+Haushaltssperre auf die Verrechnung aus dem Kreisumlage-Vergleich im Haushaltsjahr 2027?** **(2)** ❗❗
+**Hat die Kommunalaufsicht bei der Genehmigung eines Hettstedter Haushalts jemals eine Haushaltssperre
+angeordnet, und mit welchem Inhalt?** **(3)** ❗ **Welche Auflagen enthielt die Genehmigung des Haushalts
+2026 der Stadt?**
+
+✅❗❗ **EINGRENZUNG DER LANDESSPERRE, belegt am 25.12.2026 — die praktisch wichtigste Aussage:**
+
+| Was gesperrt ist | Was nicht gesperrt ist |
+|---|---|
+| ❗❗ **Neue Zusagen: noch nicht genutzte Verpflichtungsermächtigungen, neu zu bewilligende freiwillige Leistungen, Einstellungen, Beförderungen** | ✅ **Bestehende Zahlungsverpflichtungen und bereits zugesagte Fördermittel — das Ministerium betont, das Land werde alle Zahlungsverpflichtungen erfüllen** |
+
+📐 **Damit ist der Befund vom 22.12.2026 nicht nur bestätigt, sondern begründet: Eine
+Verpflichtungsermächtigung ist das Instrument für eine *neue* Zusage im Folgejahr — genau das, was
+gesperrt ist.** 👉 **Für Vorlagen heisst das: Besitzstand und Erwartung sind zu trennen. Was die Stadt an
+Bewilligungen in der Hand hält, ist nach Darstellung des Ministeriums nicht in Gefahr; was noch nicht
+zugesagt ist, hängt an der Freigabeentscheidung.**
+✅ **Erlassdatum präzisiert: Finanzminister Kurth hat die Sperre am Donnerstag, dem 10.12.2026, erlassen,
+einen Tag nach seinem Amtsantritt; Begründung ist ein absehbarer Fehlbetrag für 2026.** ⚠️ **Datumsfrage:
+Dieser Kontext führt die Vereidigung des Kabinetts am 08.12.2026. 📐 Naheliegende Auflösung als Vermutung:
+Vereidigung 08.12., Geschäftsübernahme 09.12. — nicht belegt.**
+
+⚠️❗❗ **UND DER PUNKT MIT DEM GRÖSSTEN GELDWERT, noch ungeprüft:** ⚠️ **Die SPD-Fraktionsvorsitzende Katja
+Pähle befürchtet Auswirkungen auch auf Städte und Gemeinden; auch Maßnahmen, die vom Sondervermögen des
+Bundes für Infrastruktur profitieren sollten, könnten auf Eis liegen** *(Befürchtung einer
+Oppositionspolitikerin, keine Feststellung — und sie steht neben der gegenteiligen Zusage des Ministeriums).*
+❗❗ **Bezug zur Stadt: Hettstedt ist beim Sondervermögen Infrastruktur unmittelbar eigener Empfänger eines
+Pauschalbudgets im Kommunalarm.** 👉 **Zwei Fragen, schriftlich zu stellen:** **(1)** ❗❗ **Ist das
+Pauschalbudget der Stadt von der Haushaltssperre berührt, und in welcher Weise?** **(2)** ❗ **Gilt die
+Zusage „alle Zahlungsverpflichtungen werden erfüllt“ auch für Bundesmittel, die das Land nur
+durchleitet?** 📐 **Die Antwort ist in beiden Richtungen verwertbar.**
+
 ❗❗ **Das ist mehr als die hier seit dem 15.11.2026 geführte vorläufige Haushaltsführung: Es gibt zwei
 Regime hintereinander — eine Haushaltssperre im laufenden Jahr 2026 und ab 01.01.2027 die vorläufige
 Haushaltsführung. Die Einschränkung beginnt nicht zum Jahreswechsel, sie läuft bereits.**
@@ -1466,6 +1512,8 @@ beantwortet.** ❗ **Das ist kein Randthema: Der Rechtsweg einer Gemeinde gegen 
 gegen den Finanzausgleich führt zu diesem Gericht.**
 
 ✅ **Dazu die amtliche Bestätigung des Sitzungsverlaufs:** **Der Zeitplan des Landtages (Stand 10.12.2026)
+liegt in zwei Fassungen vor — Stand 10.12.2026 und Stand 15.12.2026; die zweite führt den Punkt „Gesetz
+zur Änderung des Kinderförderungsgesetzes“ für die Sitzung *(ergänzt am 25.12.2026).* Der Zeitplan
 weist für die Dezembersitzung zwei Sitzungstage und 21 Tagesordnungspunkte aus, darunter die
 Kinderförderung und eine Änderung des Abgeordnetengesetzes.** ✅ **Das bestätigt die Korrektur vom
 18.12.2026: zwei Sitzungstage, Beschluss am ersten.** ⚠️ **Inhalt und Ergebnis der Änderung des
@@ -1966,7 +2014,8 @@ Auszahlung und in der vorläufigen Haushaltsführung nach § 104 KVG LSA nicht g
   eine Entschuldigung des Landkreises?** 📐 „Finanzielle Mindestausstattung" ist in beiden Verfahren
   derselbe Maßstab, nur eine Ebene versetzt.
   ⚠️ **Erste Größenordnung der eigenen Umlagelast, mit Vorbehalt:** Eine mehrere Jahre alte
-  Pressefundstelle nennt **rund 5,3 Mio. € Umlage insgesamt, davon rund 2,5 Mio. € streitig**, nach
+  Pressefundstelle — ✅ **am 25.12.2026 zugeordnet: ein Bericht der regionalen Tageszeitung unter dem Titel
+  „Es geht um 2,5 Millionen Euro: Hettstedt will erneut gegen Kreisumlage klagen“** — nennt **rund 5,3 Mio. € Umlage insgesamt, davon rund 2,5 Mio. € streitig**, nach
   einem **Änderungsantrag** im Stadtrat. ⚠️ **Das Jahr ist nicht belegt.** 📐 Überschlag: **rund
   420 €/EW**, streitiger Anteil **rund 47 %**. ❌ **Eine Rückrechnung auf die Umlagegrundlagen
   unterbleibt — sie bräuchte den Umlagesatz desselben Jahres; die am 13.11.2026 aus dem
@@ -2043,7 +2092,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 24.12.2026)
+## Laufende lokale Vorgänge (Stand 25.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2404,6 +2453,7 @@ damit in Absatz 1 Satz 1 — nicht in Absatz 5, wie der ältere Rechnungshofberi
 | **22.12.** | ⚠️ **§ 13 Abs. 4 Satz 2 auf das Jahr 2028; auch die Frist in § 23 solle verschoben werden** |
 | **23.12.** | ⚠️ **Die Stellen hängen am selben Gesetz; die Paragrafenangabe § 23 nicht bestätigt** |
 | **24.12.** | ⚠️ **§ 13 Abs. 4 Satz 2 auf 31.12.2027 und § 23 Abs. 1 Satz 1 auf „31. …“ (abgeschnitten) — bei gleichzeitiger Zusammenfassung „Verlängerung bis 31.12.2028“** |
+| **25.12.** | ⚠️❗ **Der Entwurf würde „nur dieses Datum ändern“, nämlich das in § 13 Abs. 4 Satz 2, auf den 31.12.2028 — das spräche gegen eine Mitverlängerung des § 23 und damit für die hier geführte ungünstigere Annahme.** 📐 **Keine Bestätigung, sondern eine vierte Variante: Die Formulierung kann auch heißen, dass sich die Auswertung auf § 13 beschränkt hat** |
 
 📐 *Eigene Bewertung:* **Die Jahreszahl 2028 ist die belastbarere, nicht nach Mehrheit der Auswertungen,
 sondern weil die Landtagsseite selbst schreibt, der Geschwisterbonus bleibe bis Ende 2028. Die „2027“ ist
@@ -4145,7 +4195,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 24.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 25.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
