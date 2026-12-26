@@ -162,7 +162,22 @@ Differenz:** Die **Förderdatenbank des Bundes** nennt auf der Programmseite „
 eine Geltung **„bis Ende Juni 2027"** ⚠️. 📐 **Zwei mögliche Auflösungen, keine belegt:** (1) **Zwei
 Fristen werden verwechselt** — Außerkrafttreten der Richtlinie gegen letzten Antragstermin; derselbe
 Fehlertyp wie bei der Städtebauförderung, wo Aufnahme- und Antragsfrist zu trennen waren. (2) **Die
-Richtlinie ist verlängert worden**, und der Stand vom 21.10.2026 ist überholt. ❗ **Bis zur Klärung gilt
+Richtlinie ist verlängert worden**, und der Stand vom 21.10.2026 ist überholt. ❗❗ **NEUBEWERTUNG AM 26.12.2026 — der Widerspruch ist zweifelhaft geworden:** **Eine erneute Auswertung
+derselben Programmseite der Förderdatenbank ergibt heute die Daten der Ursprungsfassung: in Kraft
+01.01.2022, außer Kraft mit Ablauf des 31.12.2026.** 📐 **Es ist gut möglich, dass die Angabe „bis Ende
+Juni 2027“ vom 07.12.2026 ein Auswertungsartefakt war und den Widerspruch nie gab.** ⚠️ **Gesichert ist
+auch das nicht: Die Seite könnte beides an verschiedenen Stellen enthalten.** ✅ **An der
+Planungsgrundlage ändert sich nichts — sie ist nur besser begründet.**
+⚠️ **Zweiter, neuer Widerspruch: Die Förderdatenbank nennt als letzte Änderung einen RdErl. vom
+21.12.2023, die Landesseite dagegen 25.07.2023, 16.01.2024 und 25.06.2024. Beides lässt sich nicht
+zugleich halten; die Landesseite ist näher an der Quelle und deshalb vorzuziehen — als Einschätzung.**
+⚠️ **Fassungsunterschied, neu notiert: Eine Vorläuferrichtlinie vom 07.12.2020 nennt die
+Abrechnungsfrist 2041, die geltende Fassung den 31.12.2040.**
+👉 **Die Frage an die Investitionsbank ist damit neu zu fassen und wird einfacher: nicht „gilt der
+31.12.2026 oder der 30.06.2027?“, sondern „Welche Geltungsdauer hat die aktuell gültige Fassung, und wie
+werden Projektanmeldungen behandelt, die über den Jahreswechsel hinausreichen?“ — zusammen mit der seit
+dem 21.10.2026 offenen Fördersatzfrage: ein Vorgang, drei Antworten.**
+❗ **Bis zur Klärung gilt
 in diesem Kontext der ungünstigere Stand, der 31.12.2026** — 📐 **ein Irrtum zugunsten des späteren
 Datums kostet einen Förderjahrgang, der umgekehrte nur Vorarbeit.** 👉 **Schriftliche Auskunft der
 Investitionsbank einholen, in derselben Anfrage wie der seit dem 21.10.2026 offene Fördersatz — ein
@@ -2092,7 +2107,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 25.12.2026)
+## Laufende lokale Vorgänge (Stand 26.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -3352,6 +3367,18 @@ Ausschnitt eine Negativaussage abzuleiten.** 👉 **Der schnellste Weg zum Wortl
 selbst im Dokumentensystem des Landtages — sie enthält den Änderungsbefehl im Klartext und ist seit dem
 05.11.2026 öffentlich.**
 
+✅❗❗ **ERGÄNZUNG AM 26.12.2026 — das Gegenstück für Verwaltungsvorschriften:** **Dasselbe Portal führt
+unter `landesrecht.sachsen-anhalt.de/bsst/document/VVST-VVST_VIS00002` die Verwaltungsvorschriften-
+sammlung VIS.LSA Teil II mit der konsolidierten Fassung von Richtlinien und Runderlassen.**
+📐 **Damit ist die Aufteilung klar: Gesetze in der Gesetzes-Lesefassung, Förderrichtlinien und
+Runderlasse in VIS.LSA.**
+👉 **Verfahrensregel ab 26.12.2026: Für eine Frage zu einer Förderrichtlinie oder einem Runderlass ist
+zuerst VIS.LSA zu suchen, nicht die Programmseite einer Förderdatenbank.** 📐 **Programmseiten sind
+Sekundärdarstellungen; sie fassen zusammen, und beim Zusammenfassen gehen Fassungsstände verloren.**
+❗ **Erweiterung der Regel vom 24.12.2026: Sie galt für Normtexte — Paragraf, Absatz, Satz, Jahreszahl.
+Sie gilt ab heute ebenso für Richtlinienfristen. Zwei Quellengattungen haben denselben Fehler gezeigt:
+wiederholte Auswertungen einer Seite liefern verschiedene Daten. Das ist kein Zufall mehr.**
+
 👉 **Verfahrensregel ab 24.11.2026: Für eine Kommune ist zuerst nach Ratsinformationssystem,
 Sitzungskalender, Beschlussvorlagen und Satzungssammlung zu suchen — nicht nach Nachrichten über die
 Kommune.** 📐 **Dritte Verfahrenskorrektur in drei Tagen, alle mit derselben Ursache: zu enges Suchen.**
@@ -3389,6 +3416,11 @@ Wirksamkeit elektronischer Bekanntmachungen ist der maßgebliche Pfad aber kein 
 2026, darunter die **15. Sitzung des Stadtrates am 05.05.2026**. ⚠️ Zum Haushalt 2027 enthält sie nichts.
 ⚠️ **Prüfhinweis:** Ein Verlagsportal für amtliche Mitteilungsblätter führt einen **Hettstedt-Eintrag**;
 ob darüber Bekanntmachungen laufen, ist **nicht belegt**.
+❌ **Regel ab 26.12.2026:** **Bewegtbild ohne Datumsangabe ist für dieses Briefing keine Quelle — weder
+zur Bestätigung noch zur Widerlegung.** 📐 **Anlass: Ein Videoportal-Beitrag „Stadtrat Hettstedt
+beschließt Haushalt“ ist am 19.12. und erneut am 26.12.2026 in den Treffern erschienen, ohne Datum und
+ohne erkennbares Haushaltsjahr. Ein solcher Treffer kann jedes Jahr seit 2014 meinen.**
+
 ❌ **Verfahrensregel ab 30.11.2026, nach dem dritten Treffer derselben Domain binnen einer Woche:**
 Dieselbe Website lieferte „Stadthaushalt 2026 soll am 20.11. verabschiedet werden" (22.11.),
 „Finanzausschuss beschließt den Stadthaushalt für 2027" (06.11.) und „Stadthaushalt 2027 auf den Weg
@@ -4195,7 +4227,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 25.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 26.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
