@@ -2107,7 +2107,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 26.12.2026)
+## Laufende lokale Vorgänge (Stand 27.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2431,9 +2431,39 @@ aufrufen und die Jahreszahl lesen.**
 ⚠️ **Zahlenwiderspruch 105 gegen 255, nicht aufgelöst:** 📐 **Lesart A — die 105 sind die aus dem früheren
 Sprach-Kita-Programm übernommenen Stellen, die 255 der gesamte Bedarfskita-Topf; das passt zu der Angabe,
 die Programmstellen seien eingeflossen.** 📐 **Lesart B — beide Zahlen zählen Verschiedenes, etwa Personen
-gegen Vollzeitäquivalente.** ❗ **Von außen nicht entscheidbar. Erheblich ist schon jetzt: Läuft die
-Befristung aus, steht nicht eine Förderung von 105 Stellen zur Disposition, sondern die
-Bedarfskita-Förderung insgesamt.**
+gegen Vollzeitäquivalente.** ✅❗❗ **AUFGELÖST AM 27.12.2026 — Lesart A trifft zu, und die Einschätzung vom 23.12. ist
+zurückzunehmen:**
+
+| Befund | Status |
+|---|---|
+| ✅❗❗ **Von den 255 Vollzeitäquivalenten sind 150 dauerhaft, die übrigen 105 bis zum 31.12.2026 befristet** | ✅ **150 + 105 = 255** |
+| ✅❗❗ **Die 105 sind die früheren Stellen des Bundesprogramms „Sprach-Kitas“** | ✅ |
+| ✅ **Das Bundesprogramm endete im Juli 2025; Überführung in die Bedarfskitas ab August 2025 über die örtlichen Jugendämter** | ✅ **Bund-Land-Vertrag zum KiTa-Qualitäts- und -Teilhabeverbesserungsgesetz** |
+| ✅ **Die Sprachberaterstellen sind in die reguläre Fachberatungsstruktur eingegliedert** | ✅ **derselbe Vertrag** |
+| ✅ **Die GEW Sachsen-Anhalt bestätigt die Befristung der 105 Stellen und der Mittel für zusätzliche pädagogische Fachberatung bis Ende 2026** | ✅ **nur für die Befristungsangabe verwendet** |
+| ⚠️ **Ein CDU-Änderungsantrag auf eine Verlängerung nur bis 2027 sei abgelehnt worden** | ⚠️ **Einzelfundstelle, nicht bestätigt** |
+
+❗ **Rücknahme einer eigenen Einschätzung:** **Am 23.12.2026 stand hier, bei Auslaufen der Befristung stehe
+„die Bedarfskita-Förderung insgesamt zur Disposition“. Das war zu weit gegriffen — 150 Vollzeitäquivalente
+sind dauerhaft und nicht betroffen.** ✅ **Die damalige Lesart A — 105 als Teilmenge von 255 — trifft dagegen
+genau zu, einschließlich der Begründung, die Programmstellen seien „eingeflossen“.**
+
+⚠️ **Neuer rechnerischer Widerspruch, nicht geglättet:** **Dieselbe Quellenlage nennt „drei
+Vollzeitäquivalente je örtlichem Jugendamt ab August 2025“.** 📐 *Eigene Überschlagsrechnung:* **Bei
+⚠️ 14 örtlichen Jugendämtern — elf Landkreise und drei kreisfreie Städte, eigene ungeprüfte Annahme —
+ergäben drei Stellen je Amt 42 statt 105; umgekehrt entfielen auf jedes Amt rund 7,5 Stellen.**
+📐 **Drei mögliche Auflösungen, keine belegt: (1) die „drei je Jugendamt“ betreffen nur die Fachberatung,
+(2) die Verteilung ist bedarfsabhängig und nicht gleichmäßig, (3) die Zahl der Jugendämter ist eine andere.**
+
+❗❗ **Die Frage ans eigene Haus wird damit präziser — und sie hat einen anderen Adressaten:**
+**(1)** ❗❗❗ **Ist eine Kita der Stadt oder des Eigenbetriebs als Tageseinrichtung mit besonderem Bedarf nach
+§ 23 anerkannt?** *(Eigenbetrieb)* **(2)** ❗❗❗ **Wenn ja: Entfällt die Förderung auf den dauerhaften Anteil
+(150) oder auf den befristeten (105)?** *(Jugendamt des Landkreises — die entscheidende Unterscheidung)*
+**(3)** ❗❗ **War eine Einrichtung vor Juli 2025 Sprach-Kita im Bundesprogramm?** *(Eigenbetrieb)*
+**(4)** ❗ **Wie viele der 105 befristeten Stellen entfallen auf den Landkreis Mansfeld-Südharz?**
+*(Jugendamt des Landkreises)*
+👉 **Der Adressat ist das Jugendamt des Landkreises, nicht das Land — die Überführung lief über die
+örtlichen Jugendämter.**
 
 ❗❗ **Die Frage ans eigene Haus ändert sich damit — vier Fragen statt einer:** **(1)** ❗❗❗ **Ist eine
 Kindertageseinrichtung der Stadt oder des Eigenbetriebs als Tageseinrichtung mit besonderem Bedarf nach
@@ -3416,6 +3446,34 @@ Wirksamkeit elektronischer Bekanntmachungen ist der maßgebliche Pfad aber kein 
 2026, darunter die **15. Sitzung des Stadtrates am 05.05.2026**. ⚠️ Zum Haushalt 2027 enthält sie nichts.
 ⚠️ **Prüfhinweis:** Ein Verlagsportal für amtliche Mitteilungsblätter führt einen **Hettstedt-Eintrag**;
 ob darüber Bekanntmachungen laufen, ist **nicht belegt**.
+❗ **Zwölfter Verwechslungsfall (27.12.2026) — zweiter hessischer Landkreis.** Ein Treffer nannte eine
+Senkung des Kreisumlagesatzes für 2027 **von 39,135 auf 38,799 Prozent** und **14 von 23 Gemeinden** ohne
+vollständig ausgeglichenen Haushalt. ❌ **Er stammt von einer Kreisverbandsseite im Landkreis
+Darmstadt-Dieburg und betrifft Hessen.** ⚠️ **Die Rechercheauswertung hatte ihn als möglicherweise
+Mansfeld-Südharz betreffend eingeordnet.**
+📐 **Drei unabhängige Prüfgründe, darunter ein neuer:** **(1)** 📐 **Nachkommastellen — ein Satz von
+39,135 bzw. 38,799 Prozent ist auf drei Stellen genau festgesetzt; Mansfeld-Südharz hat 2026 glatte
+40 Prozent festgesetzt** ✅ *(Landesverwaltungsamt, 20.03.2026).* **(2)** ⚠️ **Gemeindezahl — 23 Gemeinden;
+Darmstadt-Dieburg hat 23 Städte und Gemeinden. Die Zahl für Mansfeld-Südharz ist hier nicht belegt.**
+**(3)** ✅ **Domain — dieselbe Quelle war schon am 25.12.2026 in den Treffern und wurde als ortsfremd
+verworfen.**
+📐 **Zusammen mit dem Groß-Gerau-Fall vom 29.11.2026 ist es der zweite hessische Landkreis, dessen
+Umlagezahlen bei einer Suche nach der Hettstedter Kreisumlage erscheinen — kein Zufall, sondern eine
+Eigenschaft des Themas.**
+👉 **Daraus eine konkrete Lücke: Die Zahl der kreisangehörigen Gemeinden des Landkreises Mansfeld-Südharz
+gehört in die Eckdaten.** 📐 **Dann gäbe es eine dritte Prüfregel von der Qualität der Doppik- und der
+Stimmenzahl-Regel: Ein Bericht über „14 von 23 Gemeinden“ wäre ohne Ortsprüfung als fremd erkennbar.**
+
+❗ **Regel erweitert am 27.12.2026 — Quellenalter gilt auch für Zahlen:** **Die Regel vom 22.12.2026, bei
+Personenangaben zuerst das Alter der Fundstelle zu prüfen, gilt ab sofort auch für Zahlenangaben.**
+📐 **Anlass: Am 26.12. wurde die Größenordnung „5,3 Mio. € Umlage, davon 2,5 Mio. € streitig“ einer
+benannten Regionalzeitung zugeordnet und dies als Gewinn an Belastbarkeit beschrieben. Die heutige
+Auswertung desselben Treffers gibt dessen Alter mit rund 2.124 Tagen an und bezieht ihn auf die Klage
+gegen die Kreisumlage 2021.** ✅ **Das könnte zugleich die seit dem 23.11.2026 offene Frage nach dem
+Bezugsjahr beantworten — Umlagejahr 2021.** ⚠️ **Ungesichert: Die Altersangaben der Suchmetadaten waren
+hier schon am 20.12.2026 nachweislich unzuverlässig.** 👉 **Eine Quellenzuordnung ersetzt keine
+Datumsangabe; bei Haushalts- und Umlagezahlen ist das Alter der Fundstelle Teil der Angabe.**
+
 ❌ **Regel ab 26.12.2026:** **Bewegtbild ohne Datumsangabe ist für dieses Briefing keine Quelle — weder
 zur Bestätigung noch zur Widerlegung.** 📐 **Anlass: Ein Videoportal-Beitrag „Stadtrat Hettstedt
 beschließt Haushalt“ ist am 19.12. und erneut am 26.12.2026 in den Treffern erschienen, ohne Datum und
@@ -4227,7 +4285,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 26.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 27.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
