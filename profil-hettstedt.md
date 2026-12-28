@@ -2107,7 +2107,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 27.12.2026)
+## Laufende lokale Vorgänge (Stand 28.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2679,6 +2679,16 @@ welcher Form?**
 Ausgleichsregelung — und in welcher Höhe?** 📐 Das kann ein Verband beantworten, eine Kommune allein
 nicht.
 
+⚠️❗❗ **Ergänzt am 28.12.2026 — zwei unsichere Größen zugleich:** ⚠️ **Nach einer Einzelfundstelle erwartet
+die Landesregierung, dass 2027 wieder Bundesmittel für die Kita-Finanzierung fließen — eine Erwartung,
+keine gesicherte Finanzierung.** 📐 **Dann hängt die Finanzierung an der Verlängerung im KiFöG *und* an den
+Bundesmitteln; beides gehört in dieselbe Vorlage.**
+⚠️ **Vergleichsfall zur Größenordnung, trotz seines Alters notiert: Magdeburg erwägt in seinem
+Haushaltsentwurf für 2027 einen Fehlbetrag von rund 47 Mio. € und eine Erhöhung der Kita-Beiträge um
+44 Prozent** *(Quelle rund 100 Tage alt, Entwurfsstand).* ❗ **Keine Prognose für Hettstedt — aber ein
+Maßstab dafür, was auf die Elternschaft zukommen kann, wenn Geschwisterregelung und Bundesmittel
+zugleich wegfallen.**
+
 ❗ **Vollständige Beitragsfreiheit ab 2029 — neuer Posten der mittelfristigen Planung.** 📐 Sie entzieht
 dem Eigenbetrieb **die gesamten Elternbeiträge**; ⚠️ **die Kompensation ist unbekannt**, und derselbe
 Satz „die Finanzierung ist offen“ gilt hier erst recht. → **Drei Fragen:** (1) **Jahressumme der
@@ -3013,6 +3023,7 @@ Stadt unmittelbar.**
 | ❗❗ **Die Tagesordnung der Stadtratssitzung vom 08.12.2026 enthielt eine Änderung der Gebührensatzung für sonstige kommunale Einrichtungen (Sporthallen, Gemeindezentren) — aber keine Anpassung der Friedhofsgebührensatzung** | ⚠️ **dasselbe Medium** |
 | ❌ **Das Medium hat die Verwaltung gefragt, ob die 19 Prozent direkt auf die Gebührenbescheide aufgeschlagen werden und wann der Rat die Satzung wieder aufruft — eine Antwort ist nicht bekannt** | ❌ |
 | ✅ **Die Stadt führt eine „Friedhof- und Friedhofsgebührensatzung", eine Verwaltungskostensatzung, eine Feuerwehr-Kostenersatzsatzung und eine Satzungsübersicht im Bürgerservice** | ✅ **Primärquellen, als Fundstellen neu** |
+| ✅❗❗ **Satzungsliste für die §-2b-Bestandsaufnahme, Stand 28.12.2026 — mindestens sechs Satzungen:** Friedhof- und Friedhofsgebührensatzung; Gebührensatzung für sonstige kommunale Einrichtungen (Sporthallen, Gemeindezentren, geändert am 08.12.2026); Verwaltungskostensatzung; Feuerwehr-Kostenersatzsatzung; Kostenbeitragssatzung Kinderbetreuung; **Benutzungs- und Gebührensatzung des Mansfeld-Museums** *(neu am 28.12.2026)* | ✅ **Arbeitsgrundlage für die Kämmerei** |
 
 ✅❗❗ **RECHTSGRUNDLAGE GEKLÄRT AM 19.12.2026: § 2b UStG.**
 
@@ -3124,6 +3135,49 @@ zunächst nichts ändert, ist eine Entscheidung des Rates, keine Frist.** ❗❗
 dagegen sofort: Ab dem 01.01.2027 ist jeder Gebührenbescheid steuerlich einzuordnen.**
 👉 **Die vier Prüffragen vom 19.12. rücken um eine Position auf: zuerst die Bagatellgrenze, dann die
 Wettbewerbsfrage, zuletzt der Vorsteuerabzug.**
+
+## Wohngeld-Mietenstufen: geplante Herabstufung zum 01.01.2027 (neu aufgenommen am 28.12.2026)
+
+**Ein Vorgang mit Wirkung zum Jahreswechsel, den dieser Kontext bisher nicht geführt hat. Er trifft die
+Einwohner der Stadt unmittelbar, den städtischen Haushalt nicht.**
+
+| Befund | Status |
+|---|---|
+| ⚠️❗❗ **Hettstedt soll zum Januar 2027 von Mietenstufe III auf Mietenstufe I herabgestuft werden** | ⚠️ **Datendienst-Seite zum Gemeindeschlüssel 15087220 — Einzelfundstelle, nicht amtlich** |
+| ⚠️❗ **Der Landkreis Mansfeld-Südharz steht in einer Übersicht der geplanten Herabstufungen von Stufe II auf Stufe I, zusammen mit Anhalt-Bitterfeld, Börde, Burgenlandkreis, Jerichower Land, Saalekreis, Salzlandkreis, Stendal und Wittenberg** | ⚠️ **Sozialrechtsportal, rund 51 Tage alt** |
+| ❗ **Die Verordnung befindet sich nach derselben Quelle noch im parlamentarischen Verfahren** | ❗ **also nicht in Kraft — der entscheidende Vorbehalt** |
+| ✅ **Bestandsschutz: Bereits bewilligtes Wohngeld für Januar 2027 bleibt grundsätzlich bis zum Ende des laufenden Bewilligungszeitraums gesichert** | ⚠️ **dieselbe Quelle** |
+| ⚠️ **Weitere Beispiele: Burg, Genthin, Zeitz, Thale, Hohe Börde, Braunsbedra von II auf I; Leuna von III auf II; Köthen (Anhalt) von III auf I** | ⚠️ **dieselbe Datendienst-Reihe** |
+| ❌ **Eine amtliche Veröffentlichung der Verordnung** | ❌ **nicht auffindbar** |
+
+📐 *Eigene Einordnung:* **Dass der Landkreis von II und die Stadt von III herabgestuft wird, ist kein
+Widerspruch: Gemeinden ab einer bestimmten Einwohnerzahl erhalten eine eigene Mietenstufe, kleinere
+übernehmen die des Landkreises. Hettstedt liegt mit 12.626 Einwohnern plausibel darüber.** ⚠️ **Die
+Schwelle selbst ist nicht belegt.** ❗❗ **Erheblich ist die Fallhöhe: Die Stadt verlöre zwei Stufen, ihr
+Umland eine — sie wäre also stärker betroffen.**
+
+📐 *Eigene Überschlagsrechnung mit fremdem Beispiel:* **Für Thale nennt dieselbe Quellenreihe den
+Höchstbetrag der monatlichen Kaltmiete eines Zweipersonenhaushalts mit 493 € in Stufe II und 437 € in
+Stufe I — 56 € im Monat, 672 € im Jahr. Für einen Sprung über zwei Stufen wäre der Abstand größer.**
+❌ **Eine Hochrechnung auf Hettstedt unterbleibt: Die Zahl der Wohngeldhaushalte ist nicht belegt.**
+
+❗❗ **Was folgt — und was nicht:** 📐 **Betroffen sind zuerst die Haushalte, nicht der Haushalt: Wohngeld ist
+eine Leistung von Bund und Land, keine kommunale Aufgabe; die Stadt zahlt es nicht und spart nichts.**
+❗ **Mittelbar steigt die Beratungsnachfrage, und eine Herabstufung ist ein Signal zur örtlichen
+Mietenlage — eine Information auch für die Wohnungswirtschaft.** ✅ **Für den Haushalt 2027 der Stadt
+folgt unmittelbar nichts; das wird ausdrücklich festgehalten, damit der Vorgang nicht größer gemacht
+wird, als er ist.**
+
+👉 **Drei Prüffragen an die Wohngeldstelle des Landkreises:** **(1)** ❗❗ **Ist die Verordnung beschlossen
+und veröffentlicht, und mit welchem Inhalt für Hettstedt?** **(2)** ❗ **Wie viele Wohngeldhaushalte gibt
+es in Hettstedt, mit welcher durchschnittlichen Leistungshöhe?** **(3)** ❗ **Rechnet die Stelle mit einem
+Anstieg der Antrags- und Beratungsfälle zum Jahreswechsel?**
+
+⚠️ **Zur Quellenlage:** **Die Hauptfundstelle stellt die Änderung als feststehend dar, obwohl die zweite
+Quelle sie als Entwurf im Verfahren beschreibt — genau die Konstellation, vor der die Regel vom
+17.12.2026 warnt.** 👉 **Der Vorgang wird deshalb als Entwurf geführt, nicht als geltende Rechtslage.**
+❗ **Und er ist eine Lücke dieses Kontextes: Eine Änderung zum 01.01.2027 ist erst drei Tage vorher
+aufgefallen.**
 
 ## Bekanntmachungswesen
 
@@ -4285,7 +4339,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 27.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 28.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
@@ -4336,7 +4390,7 @@ unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrec
 | ❗ **Ratsvorlage Kreisumlage 2027 jetzt vorbereiten** *(neu 23.11.2026)* | ❗ **Der Beschluss vom 05.05.2026 betrifft 2026 und deckt 2027 nicht.** Konstruktion wie 2026: **Schwellenwert plus Auffangklausel „oder der Bescheid insgesamt rechtlich angreifbar ist".** 📐 **Ein Bescheid ohne rechtssicheren Kreishaushalt ist eher angreifbar, nicht weniger.** **Die Vorlage kann liegen, bis der Bescheid kommt; sie kann nicht in der Frist erst geschrieben werden** |
 | ❗ **Rechtsfrage: Übertragbarkeit der Mindestausstattungsargumente** *(neu 23.11.2026)* | 📐 „Finanzielle Mindestausstattung" ist derselbe verfassungsrechtliche Maßstab, mit dem die **Landkreise gegen das Land** vorgehen — die Stadt argumentiert eine Ebene tiefer auf derselben Linie. 👉 **Nutzbar? Und ist die fehlende Landesfinanzierung Argument der Stadt oder Entschuldigung des Landkreises?** |
 | ❗ **Mandatslage klären** *(neu 23.11.2026)* | **Ist das Mandat an Prof. Dr. Gundlach erteilt?** ⚠️ **Und was wurde aus dem Mandat Dombert Rechtsanwälte (Beschluss 2023)?** |
-| ⚠️ **Humboldt-Schloss** *(neu 23.11.2026)* | In der 15. Stadtratssitzung behandelt; **Inhalt nicht belegt.** **Neuer Vorgang für diesen Kontext — in einem Satz im Haus zu klären** |
+| ✅ **Humboldt-Schloss — ERLEDIGT am 28.12.2026** | ✅ **Der Tagesordnungspunkt betraf das Mansfeld-Museum im Humboldt-Schloss: Die Änderung der Benutzungs- und Gebührensatzung wurde einstimmig beschlossen** *(Lokalmedium, Bericht rund 236 Tage alt — passend zum Sitzungstermin 05.05.2026).* ✅ **Kein neues Vorhaben, sondern eine Satzungsänderung.** ❗❗ **Praktische Folge: Die Benutzungs- und Gebührensatzung des Mansfeld-Museums gehört in die Bestandsaufnahme nach § 2b UStG — Museumseintritte sind ein Bereich mit denkbarem Wettbewerb zu privaten Anbietern** |
 | **Netzentgelte 2027 der Netzgesellschaft im Blick behalten** *(neu 23.11.2026)* | ✅ Entgelte gelten bis **31.12.2026**; 📐 neue üblicherweise im Dezember veröffentlicht. **Ausfall- und Sperrfragen an Vertrieb und Wärme richten, nicht an das Netz** |
 |---|---|
 | ❗ **Maßgeblichen Pfad der Bekanntmachungsseite klären** *(neu 22.11.2026)* | ⚠️ Zwei Pfade im Umlauf: `…/neuigkeiten/bekanntmachungen/` und `…/aktuelles/bekanntmachungen`. ❗ **Daran hängt die Wirksamkeit elektronisch bekanntgemachter Satzungen** — bei Abgabensatzungen mit unmittelbarer Haushaltswirkung. **Welcher Pfad ist in der Bekanntmachungssatzung bezeichnet?** |
