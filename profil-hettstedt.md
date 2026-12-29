@@ -1736,6 +1736,26 @@ Konfliktfeld mit unmittelbarer Haushaltswirkung für Hettstedt:
   sah rechtlichen Anpassungsbedarf. Genehmigung im zweiten Anlauf mit der **Auflage, das
   Finanzplanungsergebnis um 9,6 Mio. € zu verbessern**, und mit **angeordneter Haushaltssperre**
   (nur notwendige Ausgaben, bis die Verbesserung erreicht ist).
+- ✅❗❗ **Zahl ergänzt am 29.12.2026: In der Pressemitteilung 17/2026 vom 19.01.2026 hat das
+  Landesverwaltungsamt die Haushaltssatzung 2026 und die Festsetzung der Kreisumlage **beanstandet**, eine
+  **Neuberatung** verlangt und kritisiert, der Landkreis schöpfe seine rechtlichen Möglichkeiten bei der
+  Kreisumlage **nicht aus** — dabei wurde ein **Umlagesatz von 35 Prozent** genannt.** 📐 *Eigene
+  Einordnung:* **Festgesetzt wurden am Ende 40 Prozent, also mehr als die von der Aufsicht genannte Zahl.**
+  ❗ **Für die Klageargumentation erheblich: Wenn die Aufsicht selbst 35 Prozent in den Raum gestellt hat
+  und der Kreistag auf 40 Prozent ging, ist die Frage nach der Abwägung der Finanzkraft der Gemeinden
+  anders zu stellen als bei einer Festsetzung, die der Aufsichtsvorgabe entspricht.** ⚠️ **Ob die
+  35 Prozent Vorgabe, Rechengröße oder Beispiel waren, geht aus dem Treffer nicht hervor — und genau das
+  entscheidet über die Verwendbarkeit.** 👉 **Die Pressemitteilung im Wortlaut lesen.**
+- ⚠️ **Zeitreihe der Umlagesätze, erste Zahlen am 29.12.2026 — unter Quellenvorbehalt:** ⚠️ **Ein
+  Lokalmedium berichtet (April 2025), der Kreistag habe den Satz zunächst auf **19,2 Prozent** begrenzt und
+  ihn auf Druck der Aufsicht auf **30,59 Prozent** angehoben.** 📐 *Eigene Rechenprobe:* **19,2 × 1,59 =
+  30,53 — die Überschrift „59-ige Erhöhung“ passt rechnerisch.** ⚠️ **Vorbehalt: Die Domain schreibt die
+  Region „Mansfeller“ statt „Mansfelder“; dieser Kontext führt dieselbe Quelle allerdings seit einem
+  Bezug von Dezember 2023 als Lokalmedium. Ob etablierte Schreibweise oder abweichende Domain, ist nicht
+  geprüft.** ❌ **Die Zahlen werden nicht als Zeitreihe übernommen.** 👉 **Prüfauftrag: Umlagesätze 2024,
+  2025 und 2026 aus den Haushaltssatzungen des Landkreises belegen.** 📐 **Träfe die Reihe zu — 19,2, dann
+  30,59, dann 40 Prozent —, läge binnen zweier Jahre eine Verdopplung vor; das wäre der Kern jeder
+  Klagebegründung.**
 - ⚠️ **Die Kommunalaufsicht hat die Umlageerhöhung selbst angeregt (neu am 05.11.2026).** In einer **Pressemitteilung des Landesverwaltungsamtes vom 19.01.2026** zur Haushaltslage des Landkreises ist als Teil der angestrebten Lösung die **„Neuberatung der Kreisumlage im Kreistag, um die Einnahmesituation zu verbessern“** genannt ⚠️ *(Einzelfundstelle über einen Suchtreffer, Wortlaut an der Primärquelle zu prüfen)*. 📐 **In beide Richtungen zu verwenden:** Es erklärt, warum eine Erhöhung 2027 kommen kann — **und es entlastet den Kreis nicht von der Abwägungspflicht.** Eine Anregung der Aufsichtsbehörde ersetzt keine dokumentierte Abwägung der Finanzkraft der einzelnen Gemeinde; genau daran sind die Festsetzungen 2017, 2018 und 2020 gescheitert. **Beides in denselben Vermerk.**
 - ⚠️ **Vergleichsfall Sangerhausen: die Nachzahlung aus der Festsetzung 2026 (neu am 10.11.2026).**
   Nach dem städtischen Mitteilungsblatt **Ausgabe 07/2026** ⚠️ *(Darstellung einer Stadt, kein Dokument
@@ -2107,7 +2127,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 28.12.2026)
+## Laufende lokale Vorgänge (Stand 29.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -3179,6 +3199,40 @@ Quelle sie als Entwurf im Verfahren beschreibt — genau die Konstellation, vor 
 ❗ **Und er ist eine Lücke dieses Kontextes: Eine Änderung zum 01.01.2027 ist erst drei Tage vorher
 aufgefallen.**
 
+✅❗❗ **VERKÜNDET — belegt am 29.12.2026; der Vorbehalt vom 28.12. ist überholt:**
+
+| Schritt | Datum | Status |
+|---|---|---|
+| **Beschluss des Bundestages** | **11.12.2026** | ✅ **mehrere Fachportale** |
+| **Zustimmung des Bundesrates** | **18.12.2026** | ✅ |
+| **Verkündung** | **23.12.2026** | ✅ **mehrere übereinstimmende Quellen; die amtliche Fundstelle selbst nicht erreicht** |
+| **Inkrafttreten** | **01.01.2027** | ✅ |
+| ✅❗❗ **Die reguläre Wohngelderhöhung zum 01.01.2027 entfällt; nächste reguläre Anpassung 01.01.2029** | — | ✅ **für die Haushalte ebenso erheblich wie die Mietenstufe** |
+| ✅ **Die geplante Halbierung des dauerhaften Heizkostenanteils wurde fallen gelassen; Pauschalbetrag für eine Person 110,40 € im Monat** | — | ✅ |
+| ⚠️ **Umstufungszahlen: 1.076 unverändert, 415 höher, 133 niedriger; früherer Entwurfsstand 1.065/411/126** | — | ⚠️ **Entwurfs- gegen Endstand, nicht aufgelöst** |
+
+⚠️ **Ein Widerspruch, der zu benennen ist:** **Eine Quelle schreibt zur vom Bundesrat gebilligten Fassung,
+es finde „keine Anpassung der Mietenstufen“ statt.** 📐 *Eigene Lesart:* **Gemeint sind wahrscheinlich zwei
+verschiedene Dinge — der Verzicht auf die Erhöhung der Höchstbeträge gegen die Neuzuordnung der
+Gemeinden zu den Stufen. Beides kann nebeneinander zutreffen.** ⚠️ **Nicht belegt.**
+
+✅ **Der amtliche Prüfweg steht fest:** **Die Zuordnung der einzelnen Gemeinde zu ihrer Mietenstufe steht in
+der Anlage zur Wohngeldverordnung; die Zahlen der Höher- und Herabstufungen in Bundestagsdrucksache
+21/8284, Seite 69.** ⚠️ **Die Angabe „Hettstedt von III auf I“ stammt weiterhin nur von der
+Datendienst-Seite; die Suchen lieferten für Halle, Dessau, Hettstedt, Sangerhausen und Eisleben keine
+Einträge.** 👉 **Schnellster Weg: Auskunft der Wohngeldstelle des Landkreises.**
+
+❗ **SELBSTKORREKTUR AM 29.12.2026 zur Quellenbewertung:** **Am 28.12. wurde das Sozialrechtsportal als
+„die belastbarere der beiden Quellen zum Verfahrensstand“ eingestuft. Das war falsch herum: Der
+Portalbeitrag war ausdrücklich als rund 51 Tage alt ausgewiesen und beschrieb den Stand von Anfang
+November; die undatierte Datendienst-Seite hatte in der Sache recht.** 📐 **Die Regel vom 22. und
+27.12.2026 wurde angewandt, aber auf die falsche Seite — sie diente dazu, die undatierte Quelle zu
+entwerten, statt die datierte als überholt zu erkennen.**
+👉 **Schärfung der Regel ab 29.12.2026: Bei zwei widersprechenden Quellen entscheidet nicht, welche
+seriöser aussieht, sondern welche jünger ist — und eine Quelle ohne Datum ist nicht automatisch die
+schlechtere. Richtig ist, beide als unbestätigt zu führen und den Verfahrensstand gezielt
+nachzuschlagen.**
+
 ## Bekanntmachungswesen
 
 ❗❗ **Befund vom 06.12.2026 — die Listung der amtlichen Bekanntmachungen endet im Juni.** Nach mehreren
@@ -3510,7 +3564,15 @@ Mansfeld-Südharz betreffend eingeordnet.**
 40 Prozent festgesetzt** ✅ *(Landesverwaltungsamt, 20.03.2026).* **(2)** ⚠️ **Gemeindezahl — 23 Gemeinden;
 Darmstadt-Dieburg hat 23 Städte und Gemeinden. Die Zahl für Mansfeld-Südharz ist hier nicht belegt.**
 **(3)** ✅ **Domain — dieselbe Quelle war schon am 25.12.2026 in den Treffern und wurde als ortsfremd
-verworfen.**
+verworfen.** **(4)** ✅❗❗ **Ergänzt am 29.12.2026: Dasselbe Dokument nennt einen Schulumlage-Hebesatz von
+23,945 Prozent und verweist auf eine „Ergänzungsvorlage 0416-2026/DaDi“.** 📐 **Die Schulumlage ist ein
+Institut des hessischen Kommunalabgabenrechts; im Kommunalabgabenrecht Sachsen-Anhalts kommt sie nicht
+vor** ⚠️ *(eigene rechtliche Einordnung, nicht am Normtext geprüft — aber ein starkes Indiz).*
+✅ **Der Fall ist damit abgeschlossen.**
+👉 **Verallgemeinerbare Prüfung am Rechtsbegriff, neu am 29.12.2026: Nennt ein Treffer eine Umlageart, die
+es im Landesrecht Sachsen-Anhalts nicht gibt — etwa eine Schulumlage —, betrifft er ein anderes Land.**
+📐 **Dieselbe Art von Prüfung wie die Doppik-Regel vom 30.11.2026, nur an der Rechtsgrundlage statt an
+der Haushaltssystematik.**
 📐 **Zusammen mit dem Groß-Gerau-Fall vom 29.11.2026 ist es der zweite hessische Landkreis, dessen
 Umlagezahlen bei einer Suche nach der Hettstedter Kreisumlage erscheinen — kein Zufall, sondern eine
 Eigenschaft des Themas.**
@@ -4339,7 +4401,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 28.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 29.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
