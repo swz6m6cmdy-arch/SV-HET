@@ -2127,7 +2127,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 29.12.2026)
+## Laufende lokale Vorgänge (Stand 30.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2240,6 +2240,31 @@ Volltexten unter `padoka.landtag.sachsen-anhalt.de/files/drs/wp9/drs/`.**
 | ❗❗❗ **Der Landtag hat am 16.12.2026 eine Änderung des Kinderförderungsgesetzes beschlossen, die den Geschwisterbonus bis Ende 2028 verlängert** | ⚠️ **Einzelfundstelle, politisch positioniertes Portal, beruft sich auf den MDR** |
 | ⚠️ **Eingebracht von AfD und BSW; Teile der CDU-Fraktion stimmten mit; SPD, Grüne und Linke enthielten sich** | ⚠️ |
 | ⚠️ **Ohne die Änderung hätten Familien mit Kindern in Kita und Hort ab Januar höhere Betreuungskosten gehabt** | ⚠️ |
+| ✅❗❗ **Die Gesetzesänderung tritt zum 1. Januar 2027 in Kraft — zum Jahreswechsel besteht keine Lücke** | ✅ **belegt am 30.12.2026** |
+| ✅❗❗ **Mehrere Kommunen des Landes hatten ihre Eltern zuvor über das Auslaufen informiert — Naumburg, Oebisfelde-Weferlingen und die Stadt Halle (Saale); Halle wies darauf hin, dass ohne Verlängerung ab Januar 2027 keine Rechtsgrundlage bestünde** | ✅ **amtliche Informationsseiten bzw. Schreiben dieser Kommunen** |
+| ✅❗❗ **Ein Amtsblatt in Quedlinburg musste seine im Dezember erschienene Januarausgabe richtigstellen, weil sie noch vom Auslaufen zum Jahreswechsel ausging** | ✅ **der praktisch aufschlussreichste Befund** |
+
+❗❗❗ **DARAUS DIE FRAGE AN DAS EIGENE HAUS, neu am 30.12.2026:** **Hat die Stadt Hettstedt ihre Eltern über
+das Auslaufen der erweiterten Geschwisterkindermäßigung informiert — in einer Bekanntmachung, im Amtsblatt,
+auf der Website oder mit den Beitragsbescheiden? Und wenn ja: Ist eine Richtigstellung veranlasst?**
+📐 **Dass gleich mehrere Kommunen solche Hinweise herausgegeben haben, war zu erwarten — bis zum 15.12.2026
+war das Auslaufen die geltende Rechtslage.** ❗ **Genau deshalb ist die Richtigstellung jetzt eine eigene
+Aufgabe mit Frist: Die Januarbescheide gehen in den nächsten Tagen hinaus.**
+👉 **Vier Teilfragen in einem Vorgang:** **(1)** ❗❗❗ **Gab es eine Information über das Auslaufen?**
+**(2)** ❗❗❗ **Ist eine Richtigstellung erfolgt oder veranlasst, und auf welchem Weg?** **(3)** ❗❗ **Wie
+werden die Januarbeiträge erhoben — mit oder ohne erweiterte Ermäßigung?** **(4)** ❗❗ **Nimmt die
+Kostenbeitragssatzung die Landesregelung dynamisch oder statisch in Bezug?** 📐 **Die vierte Frage
+entscheidet die übrigen drei: dynamisch heißt Richtigstellung der Information, statisch heißt
+Satzungsänderung.**
+
+⚠️❗❗ **WIDERSPRUCH ZUM HORT, neu am 30.12.2026 — er betrifft die Bescheide unmittelbar:** **Die
+Landtagsseite nennt Krippe, Kindergarten und Hort; ein kommunales Amtsblatt und ein weiterer Bericht sagen
+dagegen, Hortbeiträge blieben von der Geschwisterkindermäßigung unberührt.** 📐 *Eigene Lesart, nicht
+belegt:* **Wahrscheinlich sind zwei Regelungen gemeint — die reguläre Ermäßigung nur für
+Kindertageseinrichtungen und die erweiterte befristete Regelung einschließlich Hort. Dafür spricht der
+Anlass der Gesetzgebung: Ohne die Änderung hätten gerade Familien mit Kindern zugleich in Kita und Hort
+mehr gezahlt.** 👉 **Ein Blick in § 13 Abs. 4 KiFöG LSA klärt es — und er entscheidet, ob Hortbeiträge im
+Januar ermäßigt werden.**
 | ❌ **Amtliche Bestätigung — Beschlussprotokoll, Pressemitteilung, Drucksachennummer des beschlossenen Gesetzes** | ❌ **nicht auffindbar** |
 
 📐 **Die Meldung besteht die Prüfung gegen den eigenen Bestand an drei Stellen:** (1) **Das Enddatum
@@ -3233,6 +3258,35 @@ seriöser aussieht, sondern welche jünger ist — und eine Quelle ohne Datum is
 schlechtere. Richtig ist, beide als unbestätigt zu führen und den Verfahrensstand gezielt
 nachzuschlagen.**
 
+## Bebauungsplan Nr. 12 „Wohngebiet Waldviertel“ (neu aufgenommen am 30.12.2026)
+
+**Ein Bauleitplanverfahren der Stadt, das dieser Kontext bisher nicht geführt hat. Der Verfahrensstand
+lässt sich aus den amtlichen Bekanntmachungen vollständig rekonstruieren.**
+
+| Verfahrensschritt | Beschluss / Bekanntmachung | Status |
+|---|---|---|
+| ✅ **Aufstellungsbeschluss** | **Stadtrat 18.02.2025 (6. Sitzung), öffentlich bekanntgemacht 2025** | ✅ **amtliche Bekanntmachung** |
+| ✅ **Beteiligung der Behörden nach § 4 Abs. 1 BauGB** | **Stadtrat 16.09.2025 (10. Sitzung)** | ✅ |
+| ✅ **Förmliche Öffentlichkeitsbeteiligung nach § 3 Abs. 2 BauGB** | **Stadtrat 05.05.2026 (15. Sitzung), Bekanntmachung im Amtsblatt vom 08.05.2026** | ✅ |
+| ⚠️❗ **Eine weitere Bekanntmachung gleichen Titels trägt das Datum 09.10.2026** | **erneute Auslegung oder Datumsangabe — aus den Treffern nicht unterscheidbar** | ⚠️ **offen, in einem Satz im Haus zu klären** |
+| ❌ **Auslegungszeitraum und Einsichtsstellen** | — | ❌ **nicht erkennbar; steht im Volltext der Bekanntmachung** |
+
+❗ **Warum das erheblich ist:** **Ein laufendes Bauleitplanverfahren für ein Wohngebiet bindet Personal im
+Bauamt und hat eigene Fristen — und es belegt, dass die Stadt trotz Konsolidierungsauflage Bauleitplanung
+betreibt.** 📐 **Für die Städtebauförderung ist es relevant, weil ein Entwicklungskonzept und ein laufendes
+Planverfahren einander stützen können.** ⚠️ **Ob zwischen beiden ein Zusammenhang besteht, ist nicht belegt.**
+
+📐 **Nebenbefund 1 — der Sitzungsrhythmus lässt sich jetzt rechnen:** **Bekannt sind die 6. Sitzung am
+18.02.2025, die 10. am 16.09.2025, die 13. am 10.02.2026, die 14. am 24.03.2026, die 15. am 05.05.2026 und
+die 16. am 23.06.2026.** 📐 *Eigene Überschlagsrechnung:* **Zehn Sitzungen in rund 16 Monaten, also etwa
+eine Sitzung alle sieben Wochen.** ✅ **Das bestätigt den seit dem 24.11.2026 geführten Rhythmus „etwa alle
+sechs bis acht Wochen“ erstmals rechnerisch statt nur als Annahme.**
+
+📐 **Nebenbefund 2 — praktisch nützlich:** **Bei diesem Rhythmus lägen zwischen dem 23.06.2026 und dem
+08.12.2026 etwa drei bis vier weitere Sitzungen; die Sitzung vom 08.12.2026 wäre damit etwa die 19. oder
+20.** ⚠️ **Eine Schätzung, kein Befund** — 👉 **aber eine, die die Aktensuche im Haus abkürzt: Man weiß,
+nach welcher Sitzungsnummer zu fragen ist.**
+
 ## Bekanntmachungswesen
 
 ❗❗ **Befund vom 06.12.2026 — die Listung der amtlichen Bekanntmachungen endet im Juni.** Nach mehreren
@@ -3594,6 +3648,15 @@ Datumsangabe; bei Haushalts- und Umlagezahlen ist das Alter der Fundstelle Teil 
 zur Bestätigung noch zur Widerlegung.** 📐 **Anlass: Ein Videoportal-Beitrag „Stadtrat Hettstedt
 beschließt Haushalt“ ist am 19.12. und erneut am 26.12.2026 in den Treffern erschienen, ohne Datum und
 ohne erkennbares Haushaltsjahr. Ein solcher Treffer kann jedes Jahr seit 2014 meinen.**
+
+✅ **DIAGNOSE PRÄZISIERT AM 30.12.2026 — die Rede von „die neueren Dateien stehen nicht im Suchindex“ ist
+so nicht mehr haltbar:** ✅ **Ein Amtsblatt der Stadt vom 09.10.2026 ist im Index erreichbar (bisher galt
+das Amtsblatt vom 08.05.2026 als jüngster Stand), die Startseite führt eine Meldung vom 14.12.2026, und
+die Jahresordner 2025 und 2026 der Bekanntmachungen sind erschlossen.** 📐 **Die Website wird also aktuell
+gepflegt und ist indexiert. Was fehlt, sind gezielt die Beschlussbekanntmachungen der Sitzungen nach dem
+23.06.2026.** ❗ **Damit ist es keine Recherchefrage mehr, sondern eine Verfahrensfrage — und die seit dem
+07.12.2026 gestellte Frage nach der Bekanntmachung der Sitzungen vom August und vom 08.12.2026 gewinnt an
+Gewicht.**
 
 ❌ **Verfahrensregel ab 30.11.2026, nach dem dritten Treffer derselben Domain binnen einer Woche:**
 Dieselbe Website lieferte „Stadthaushalt 2026 soll am 20.11. verabschiedet werden" (22.11.),
@@ -4401,7 +4464,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 29.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 30.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|

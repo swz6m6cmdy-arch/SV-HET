@@ -168,3 +168,4 @@ die von den installierten Schriften nicht gedeckt sind.
 - [27.12.2026](briefings/2026-12-27-kommunalbriefing-sachsen-anhalt.md)
 - [28.12.2026](briefings/2026-12-28-kommunalbriefing-sachsen-anhalt.md)
 - [29.12.2026](briefings/2026-12-29-kommunalbriefing-sachsen-anhalt.md)
+- [30.12.2026](briefings/2026-12-30-kommunalbriefing-sachsen-anhalt.md)
