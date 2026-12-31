@@ -2127,7 +2127,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 30.12.2026)
+## Laufende lokale Vorgänge (Stand 31.12.2026)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -3180,6 +3180,40 @@ zunächst nichts ändert, ist eine Entscheidung des Rates, keine Frist.** ❗❗
 dagegen sofort: Ab dem 01.01.2027 ist jeder Gebührenbescheid steuerlich einzuordnen.**
 👉 **Die vier Prüffragen vom 19.12. rücken um eine Position auf: zuerst die Bagatellgrenze, dann die
 Wettbewerbsfrage, zuletzt der Vorsteuerabzug.**
+
+✅❗❗❗ **KERNFRAGE BEANTWORTET AM 31.12.2026 — und die Antwort dreht die Aufgabe um:**
+
+| Befund | Status |
+|---|---|
+| ✅❗❗❗ **Nach einem Schreiben des Deutschen Städtetages müssen Gebührensätze für umsatzsteuerpflichtige Benutzungsgebühren die gesetzlich anfallende Umsatzsteuer bereits enthalten; ein bloßer Hinweis, dass auf die Gebühr noch zusätzlich Umsatzsteuer erhoben wird, genügt nicht** | ✅ **Fachquelle, die das Schreiben wiedergibt** |
+| ✅❗❗ **Die Anpassung der Gebührensatzungen hat spätestens bis zur tatsächlichen Anwendung des § 2b UStG zu erfolgen** | ✅ **die Frist war damit der 31.12.2026** |
+| ✅❗❗ **Ab 2027 gilt der allgemeine Unternehmerbegriff des § 2 Abs. 1 UStG; § 2b UStG nimmt nur noch hoheitliches Handeln aus. Bisher war die Stadt nur mit ihren Betrieben gewerblicher Art Unternehmerin** | ✅ **mehrere Fachquellen — der eigentliche Systemwechsel** |
+| ✅ **Jede Tätigkeit wird einzeln betrachtet; hoheitliches Handeln bleibt ausgenommen, solange keine größeren Wettbewerbsverzerrungen entstehen** | ✅ |
+| ✅ **Zur Bagatellgrenze gestützt: Es kommt auf den Gesamtumsatz der Gemeinde an, nicht auf die einzelne Einrichtung** | ✅ **bezogen auf gleichartige Tätigkeiten** |
+
+📐 *Eigene Schlussfolgerung, ausdrücklich als solche und nicht belegt:* **Wo eine Satzung die Steuer nicht
+enthält, ist der ausgewiesene Satz wirtschaftlich der Bruttobetrag; die Steuer geht dann zulasten der
+Stadt, nicht der Gebührenschuldner.** ❗❗ **Eine rückwirkende Erhöhung von Benutzungsgebühren ist
+regelmäßig unzulässig.** 👉 **Beides gehört vor jeder Verwendung an Rechtsamt und Steuerberatung.**
+👉 **Die Frage ans Haus lautet damit nicht mehr „welche Satzungen sind betroffen“, sondern: **Enthalten die
+ausgewiesenen Sätze der sechs Satzungen die Steuer — und wenn nicht, wer trägt sie?**
+
+✅ **Drei brauchbare Muster anderer Kommunen (31.12.2026):** **(1)** ✅ **Artikelsatzung — eine Satzung, die
+mehrere Gebührensatzungen in einem Beschluss ändert.** 📐 **Bei sechs betroffenen Satzungen die naheliegende
+Technik: ein Beschluss statt sechs.** **(2)** ✅ **Ausweis von Netto- und Bruttopreisen nebeneinander —
+Beispiel einer Halle: 330 € netto, 392,70 € brutto.** 📐 *Eigene Rechenprobe:* **330 × 1,19 = 392,70, der
+Regelsteuersatz von 19 Prozent ist damit bestätigt.** **(3)** ✅ **Eine Kommune hat eine eigene Bürger-
+information „Neues Umsatzsteuerrecht ab 01. Januar 2027“ veröffentlicht — ein Muster für die Information
+der Nutzerinnen und Nutzer von Sporthallen und Gemeindezentren.**
+
+⚠️❗ **Zwei Betroffenheitsfelder, die bisher fehlten:** **Gemeindefeste in eigener Regie — der Verkauf von
+Getränken und Speisen kann umsatzsteuerpflichtig sein — und Feuerwehren in kommunaler Hand; es kommt auf
+die Rechtsform des Veranstalters und den Gesamtumsatz der Gemeinde an** *(Einzelfundstelle).*
+
+📐 **Rückblick auf die Fundstelle, die am 19.12.2026 die Prüfreihenfolge umgestellt hat:** **Die Überschrift
+„§ 2b UStG soll nochmal verschoben werden“ stammt aus einem früheren Planungsstand; die Verschiebung ist
+nicht gekommen.** ✅ **Die Umstellung war trotzdem richtig — sie hat zwei Tage gekostet und Gewissheit
+gebracht.** 👉 **Lehre, festgehalten: Eine Überschrift im Futur ist kein Rechtsstand.**
 
 ## Wohngeld-Mietenstufen: geplante Herabstufung zum 01.01.2027 (neu aufgenommen am 28.12.2026)
 
@@ -4464,7 +4498,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 30.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 31.12.2026)
 
 | Prüfpunkt | Anlass |
 |---|---|
