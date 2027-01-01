@@ -1704,7 +1704,10 @@ nur mit einer Frage:
 | **Haushaltsseite des Landkreises** (`mansfeldsuedharz.de/de/kreishaushalt.html`) | Einstieg für die **Zeitreihe der Umlagesätze seit 2010** aus den Haushaltssatzungen — der seit dem 21.10.2026 offene Punkt |
 
 ❗❗ **Folge für die Klageermächtigung vom 05.05.2026.** Der Stadtrat hat den Bürgermeister ermächtigt, bei
-einem **Umlagesatz über 30 %** oder einem angreifbaren Bescheid Klage zu erheben. 📐 Bei **40 % im Jahr
+einem **Umlagesatz über 30 %** oder einem angreifbaren Bescheid Klage zu erheben. ✅ **Abstimmungsverhältnis
+ergänzt am 01.01.2027: Der Beschluss erging „mehrheitlich bei zwei Enthaltungen“** ⚠️ *(Lokalmedium,
+nichtamtlich).* ❗ **Für eine Klage gegen den Umlagebescheid 2027 erheblich: Der Rat hat sie nicht knapp,
+sondern ohne Gegenstimmen beschlossen.** 👉 **Bestätigung aus der Beschlussniederschrift bleibt nötig.** 📐 Bei **40 % im Jahr
 2026** ist die Schwelle für 2027 aller Wahrscheinlichkeit nach wieder überschritten; die Ermächtigung ist
 dann **nicht mehr Vorsorge, sondern Auftrag**. 👉 **Offene Frage ans eigene Haus: Gilt der Beschluss
 jahresbezogen (nur 2026) oder fortlaufend? Das steht im Beschlusstext, den die Stadt selbst hat.**
@@ -2127,7 +2130,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 31.12.2026)
+## Laufende lokale Vorgänge (Stand 01.01.2027)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -2265,6 +2268,16 @@ Kindertageseinrichtungen und die erweiterte befristete Regelung einschließlich 
 Anlass der Gesetzgebung: Ohne die Änderung hätten gerade Familien mit Kindern zugleich in Kita und Hort
 mehr gezahlt.** 👉 **Ein Blick in § 13 Abs. 4 KiFöG LSA klärt es — und er entscheidet, ob Hortbeiträge im
 Januar ermäßigt werden.**
+
+❗❗ **BEFUND ZUR INFORMATIONSLAGE, 01.01.2027 — er verstärkt die Aufgabe vom 30.12.2026:** **Eine Suche
+nach dem, was sich zum 1. Januar ändert, liefert fast ausschließlich Material aus der Zeit vor dem
+Landtagsbeschluss: Mehrere Quellen beschreiben die Geschwisterregelung weiterhin als auslaufend, eine sagt
+ausdrücklich, ob sich die Betreuungskosten zum 01.01.2027 änderten, hänge „von der weiteren Gesetzgebung
+ab“.** 📐 **Die öffentliche Auskunftslage hinkt der Rechtslage um zwei Wochen hinterher; Eltern, die heute
+nachschlagen, finden überwiegend die alte Auskunft.**
+❗❗ **Daraus ein zusätzliches Argument: Eine Richtigstellung der eigenen Information ist nicht nur eine
+Korrektur, sie ist im Augenblick die verlässlichste Quelle, die Hettstedter Eltern zur Verfügung steht.**
+👉 **Und sie kostet wenig: ein Absatz auf der Website und ein Hinweis mit den Januarbescheiden.**
 | ❌ **Amtliche Bestätigung — Beschlussprotokoll, Pressemitteilung, Drucksachennummer des beschlossenen Gesetzes** | ❌ **nicht auffindbar** |
 
 📐 **Die Meldung besteht die Prüfung gegen den eigenen Bestand an drei Stellen:** (1) **Das Enddatum
@@ -3642,6 +3655,31 @@ Wirksamkeit elektronischer Bekanntmachungen ist der maßgebliche Pfad aber kein 
 2026, darunter die **15. Sitzung des Stadtrates am 05.05.2026**. ⚠️ Zum Haushalt 2027 enthält sie nichts.
 ⚠️ **Prüfhinweis:** Ein Verlagsportal für amtliche Mitteilungsblätter führt einen **Hettstedt-Eintrag**;
 ob darüber Bekanntmachungen laufen, ist **nicht belegt**.
+❗ **Dreizehnter Verwechslungsfall (01.01.2027) — erstmals durch eine Verhältnisrechnung aufgehalten.**
+Ein Dokument, bezeichnet als Haushaltsrede einer Stadtkämmerin zur Einbringung des Haushaltsplanentwurfs,
+wurde der Stadt zugeordnet. Es nennt die **Einbringung am 25.11.2026**, geplante **Fehlbeträge von
+48,8 Mio. € für 2027 bis 2030** und einen **Kreisumlage-Hebesatz von 42,9 Prozent gegenüber 36,0 Prozent
+im laufenden Jahr**. ❌ **Es betrifft Hettstedt nicht.**
+📐 **Vier Prüfungen, zwei davon zwingend:** **(1)** ✅❗❗ **Der Treffer nennt 36,0 Prozent für das laufende
+Jahr; für Mansfeld-Südharz sind 40 Prozent für 2026 belegt** *(Landesverwaltungsamt, 20.03.2026).*
+**(2)** 📐❗❗ **48,8 Mio. € auf vier Jahre sind rund 12,2 Mio. € jährlich — rund zwei Drittel der laufenden
+Einzahlungen der Stadt von ⚠️ rund 18,37 Mio. € (Indikatorjahr 2023). Das wäre kein Haushalt, sondern ein
+Zusammenbruch, und es stünde in keinem Verhältnis zu den 8,34 Mio. € Verrechnung, die hier als größter
+Einzelposten geführt werden.** **(3)** ⚠️ **Die Fundstelle liegt unter einer anonymen Datei-Schnittstelle;
+weder Domain noch Pfad nennen eine Kommune.** **(4)** ⚠️ **Die Amtsbezeichnung passt nicht zur hier seit dem
+21.10.2026 geführten Verwaltungsorganisation.**
+
+> ✅ **DRITTE PRÜFREGEL, in Kraft ab 01.01.2027 (Größenordnungsregel):** **Eine Haushaltszahl, die zu den
+> bekannten Eckwerten der Stadt in keinem plausiblen Verhältnis steht, kann Hettstedt nicht betreffen.**
+> **Maßstab sind die laufenden Einzahlungen von rund 18,37 Mio. € im Jahr** ⚠️ *(Indikatorjahr 2023).*
+> 📐 **Ein Jahresdefizit von mehr als einem Viertel dieser Summe ist erklärungsbedürftig, eines von zwei
+> Dritteln ausgeschlossen.**
+📐 **Warum das die nützlichste der drei Regeln sein dürfte: Die Doppik-Regel greift nur bei
+Haushaltssystematik, die Stimmenzahl-Regel nur bei Abstimmungsergebnissen. Die Größenordnungsregel greift
+bei jeder Geldzahl — und Geldzahlen landen in Vorlagen.** ❗ **Sie setzt voraus, dass die eigenen Eckwerte
+bekannt sind; genau dafür steht die Eckdatentabelle dieses Kontextes.**
+⚠️ **Welche Kommune das Dokument betrifft, ist nicht ermittelt und wird nicht weiterverfolgt.**
+
 ❗ **Zwölfter Verwechslungsfall (27.12.2026) — zweiter hessischer Landkreis.** Ein Treffer nannte eine
 Senkung des Kreisumlagesatzes für 2027 **von 39,135 auf 38,799 Prozent** und **14 von 23 Gemeinden** ohne
 vollständig ausgeglichenen Haushalt. ❌ **Er stammt von einer Kreisverbandsseite im Landkreis
@@ -4498,7 +4536,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 31.12.2026)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 01.01.2027)
 
 | Prüfpunkt | Anlass |
 |---|---|
