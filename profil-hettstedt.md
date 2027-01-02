@@ -906,7 +906,31 @@ Profils ist ein Ministerium.**
 | Adressat | Vom Regierungswechsel betroffen? |
 |---|---|
 | **Investitionsbank Sachsen-Anhalt** (REVIER 2038, REGIO, ENERGIE) | ❌ **Nein — Förderbank.** Die Anfrage zu Geltungsdauer und Fördersatz läuft unverändert |
-| **Landesverwaltungsamt** (Kommunalaufsicht, Städtebauförderung, Denkmalpflege, Brandschutz) | ❌ **Nein — Landesoberbehörde** |
+| **Landesverwaltungsamt** (Kommunalaufsicht über den Landkreis, Städtebauförderung, Denkmalpflege, Brandschutz) | ❌ **Nein — Landesoberbehörde** |
+| ✅❗❗ **Landkreis Mansfeld-Südharz als untere Kommunalaufsichtsbehörde — belegt am 02.01.2027** | ✅ **Die Haushaltssatzung der Stadt wird vom Landkreis genehmigt: „Genehmigungsverfügung des Landkreises Mansfeld-Südharz vom 29.03.2019“ zum Ratsbeschluss vom 30.01.2019** *(Amtliches Mitteilungsblatt der Stadt).* ❗ **Dieser Kontext führte bisher nur das Landesverwaltungsamt als Kommunalaufsicht und das Innenministerium als oberste Kommunalaufsicht — die untere Ebene fehlte** |
+
+❗❗ **STRUKTURELLE SPANNUNG, festgehalten am 02.01.2027:** **Derselbe Landkreis, dessen Umlagebescheid die
+Stadt angreift und gegen den der Stadtrat eine Klageermächtigung erteilt hat, genehmigt die
+Haushaltssatzung der Stadt.** 📐 *Eigene Einordnung:* **Das ist die gesetzliche Zuständigkeitsordnung und
+gilt für alle kreisangehörigen Gemeinden — kein Vorwurf und keine Rechtsbehauptung.** ❗ **Erheblich ist es
+in drei Richtungen:** **(1)** ❗❗ **Zeitliche Abhängigkeit — die Stadt braucht für ihren Haushalt 2027 die
+Genehmigung eben der Behörde, deren Umlagesatz sie bestreitet.** **(2)** ❗❗ **Inhaltliche Abhängigkeit —
+die Kreisumlage ist der größte Aufwandsposten; ein Haushalt, der mit einem bestrittenen Umlagebetrag
+kalkuliert, ist genehmigungsbedürftig bei der Behörde, die ihn festgesetzt hat.** **(3)** ⚠️ **Verfahren —
+ob und wie diese Konstellation aufgelöst wird, etwa durch Zuständigkeitsübergang auf das
+Landesverwaltungsamt bei Interessenkollision, ist nicht geprüft.** 👉 **Erste Frage ans Rechtsamt.**
+
+📐 *Eigene Überschlagsrechnung zur Genehmigungsdauer:* **Zwischen dem Ratsbeschluss vom 30.01.2019 und der
+Genehmigungsverfügung vom 29.03.2019 lagen rund zwei Monate. Auf 2026 übertragen — Beschluss am
+24.03.2026 — wäre die Genehmigung etwa im Mai oder Juni 2026 ergangen.** ⚠️ **Abgeleitet aus einem
+einzigen Jahr; ersetzt keine Akteneinsicht.** 👉 **Die seit dem 30.11.2026 offene Frage nach den Beschluss-
+und Genehmigungsdaten der Haushaltssatzungen 2024 bis 2026 hat damit ein Muster und einen klaren
+Adressaten.**
+
+⚠️ **Abgrenzung, damit kein neuer Fehler entsteht:** **Die Zuständigkeit des Landesverwaltungsamtes bleibt
+unberührt — Kreishaushalt, Städtebauförderung, Denkmalpflege, Brandschutz.** ✅ **Die Pressemitteilungen
+vom 19.01. und 20.03.2026 betrafen folgerichtig den Haushalt des Landkreises. Für den Kreis ist das Land
+die Aufsicht, für die kreisangehörige Stadt der Kreis.**
 | **Landkreis Mansfeld-Südharz** | ❌ **Nein** |
 | **Ministerien** (FAG, KiFöG, Verpflichtungsermächtigung, Richtlinien) | ✅ **Ja — alle vier relevanten Häuser haben seit dem 08.12.2026 neue Leitungen.** 📐 *Eigene Einschätzung:* **längere Bearbeitungszeiten und Prüfungen laufender Vorhaben zu erwarten; Zuständigkeitsangaben in Briefköpfen und Formularen können veralten** |
 
@@ -2130,7 +2154,7 @@ geltend macht, kann sie gegenüber seinen kreisangehörigen Gemeinden schwerlich
 → Jede Änderung der Kreisumlage und jede kommunalaufsichtliche Maßnahme gegenüber dem
 Landkreis ist für Hettstedt berichtspflichtig.
 
-## Laufende lokale Vorgänge (Stand 01.01.2027)
+## Laufende lokale Vorgänge (Stand 02.01.2027)
 
 - ⚠️ **§ 105 Abs. 1 KVG LSA ist in diesem Haus eingeübt (neu am 15.11.2026).** Eine Beschlussvorlage
   vom **11.06.2025** betraf eine **außerplanmäßige Auszahlung gemäß § 105 Abs. 1 KVG LSA im
@@ -4536,7 +4560,7 @@ zugeordnet**, und eine Fundstelle nennt **die Grünen** als abstimmende Fraktion
 unbelegt, dass die fehlenden acht Sitze dort liegen. ✅ **Für die Mehrheitsrechnung ändert sich nichts**
 (44 von 83 liegt über der Mehrheit von 42). 👉 **Amtliche Sitzverteilung der 9. WP beschaffen.**
 
-## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 01.01.2027)
+## Offene Prüfaufträge an Kämmerei und Rechtsamt (Stand 02.01.2027)
 
 | Prüfpunkt | Anlass |
 |---|---|
